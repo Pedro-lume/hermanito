@@ -52,9 +52,15 @@ const FACIL = { tatica: p => !/mate/.test(p.temas), calculo: p => !/mate/.test(p
 const fonte = async (modo, tudo) => { const a = await csv(ARQ[modo]); return FACIL[modo] && (tudo || basico()) ? [...a, ...(await csv('facil')).filter(FACIL[modo])] : a; };
 export const achar = async (modo, id) => (await csv(ARQ[modo])).find(p => p.id === id) || (await fonte(modo, true)).find(p => p.id === id);
 
+// Dificuldade escolhida: desloca o alvo. Pela conta da nota, dá uns 3 acertos em 4, 1 em 2 ou 1 em 3.
+export const DIF = { leve: -190, justa: 0, puxada: 110 };
+// Nota por tema de tática: cada problema mexe em todos os temas que ele tem.
+function pontuaTemas(p, acerto, base) { for (const t of p.temas.split(' ')) if (TEMAS[t]) { const x = S.notas['t:' + t] || { r: base, n: 0 }, d = (x.n < 15 ? 32 : 16) * (acerto - 1 / (1 + 10 ** ((p.rating - x.r) / 400))); S.notas['t:' + t] = { r: Math.round(x.r + d), n: x.n + 1, t: Date.now() }; } salva('notas'); }
+export const temasNota = () => Object.keys(TEMAS).map(t => ({ ...S.notas['t:' + t], t })).filter(x => x.n >= 3).sort((a, b) => a.r - b.r);
+export const temasFracos = () => temasNota().filter(x => x.r < nota('tatica').r - 25).slice(0, 3);
 // Escolhe perto da sua nota, sem repetir os últimos vistos.
 export async function escolhe(modo, filtro = () => true, ajuste = 0) {
-  const l = (await fonte(modo)).filter(filtro), v = new Set(S.vistos[modo] || []), alvo = nota(modo).r + ajuste;
+  const l = (await fonte(modo)).filter(filtro), v = new Set(S.vistos[modo] || []), alvo = nota(modo).r + ajuste + (DIF[S.prefs.dif?.v] || 0);
   let c = l.filter(p => !v.has(p.id)); if (!c.length) c = l; if (!c.length) return null;
   for (let r = 75; r < 1600; r += 75) { const q = c.filter(p => Math.abs(p.rating - alvo) <= r); if (q.length >= 6 || (r > 1500 && q.length)) return q[Math.random() * q.length | 0]; }
   return c[Math.random() * c.length | 0];
@@ -93,7 +99,7 @@ export async function abreProblema(modo, p, tela, { aoFim, revisao, titulo, tipo
   const encerra = () => {
     fim = true; ocupado = true; const h = jogo(ini); sans.length = 0; fens.length = 0; fens.push({ fen: ini, ult: [m0.from, m0.to] });
     for (const u of seq.slice(1)) { const m = joga(h, u); if (!m) break; sans.push(m.san); fens.push({ fen: h.fen(), ult: [m.from, m.to] }); }
-    const d = pontua(modo, p.rating, limpo ? (espiou ? .5 : 1) : 0); visto(modo, p.id); marca(modo); agenda(modo + ':' + p.id, { modo, id: p.id, tipo, ...(p.vivo ? { p } : {}) }, limpo && !espiou);
+    const base = nota(modo).r, d = pontua(modo, p.rating, limpo ? (espiou ? .5 : 1) : 0); if (modo === 'tatica') pontuaTemas(p, limpo ? (espiou ? .5 : 1) : 0, base); visto(modo, p.id); marca(modo); agenda(modo + ':' + p.id, { modo, id: p.id, tipo, ...(p.vivo ? { p } : {}) }, limpo && !espiou);
     const s = Math.round((Date.now() - t0) / 1000); msg = `${msg ? msg + ' ' : ''}Problema ${p.rating} · sua nota ${nota(modo).r} (${d >= 0 ? '+' : '−'}${Math.abs(d)}) · ${s} s${limpo && espiou ? ' · com espiada' : ''}${!limpo ? ' · volta em 3 dias na revisão' : ''}`; if (limpo) cls = 'bom';
     vai(limpo && tipo !== 'parado' ? sans.length : 0);
   };
@@ -139,7 +145,7 @@ export async function relampago(tela, aoFim) {
   const rel = setInterval(() => { const r = resta(), x = $('#rl-t', painel); if (!x) return clearInterval(rel); x.textContent = `${r / 60 | 0}:${String(Math.floor(r % 60)).padStart(2, '0')}`; if (r <= 0) encerra(); }, 250);
   let v2 = vez; const sub = { tab, painel, vez: () => v2, vale: x => !fim && tela.vale(vez) };
   const prox = () => {
-    if (fim || !tela.vale(vez)) return clearInterval(rel); const alvo = (inicial() ? 650 : 1000) + certos * 45, c = l.filter(p => !usados.has(p.id) && Math.abs(p.rating - alvo) < 90), p = (c.length ? c : l.filter(p => !usados.has(p.id)))[Math.random() * (c.length || l.length - usados.size) | 0]; usados.add(p.id);
+    if (fim || !tela.vale(vez)) return clearInterval(rel); const alvo = Math.max(450, Math.min(1300, Math.round(650 + (nota('tatica').r - 1050) * .44))) + certos * 45, c = l.filter(p => !usados.has(p.id) && Math.abs(p.rating - alvo) < 90), p = (c.length ? c : l.filter(p => !usados.has(p.id)))[Math.random() * (c.length || l.length - usados.size) | 0]; usados.add(p.id);
     $('#rl-q', painel).textContent = `Jogam as ${p.fen.split(' ')[1] === 'w' ? 'pretas' : 'brancas'}.`;
     abreProblema('relampago', p, sub, { aoVivo: true, aoFim: async ok => { if (fim) return; ok ? certos++ : (erros++, falhas.push(p)); $('#rl-c', painel).textContent = certos; $('#rl-e', painel).textContent = erros; tab.el.classList.add(ok ? 'pisca-ok' : 'pisca-mau'); await espera(220); tab.el.classList.remove('pisca-ok', 'pisca-mau'); if (erros >= 3) return encerra(); prox(); } });
   };

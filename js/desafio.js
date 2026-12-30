@@ -1,12 +1,12 @@
 // Desafios contra o Stockfish: ganhar a posição ganha, segurar a ruim, partida livre e a escalada contra o relógio.
-import { $, esc, fig, jogo, joga, uci, legais, completaLance, motor, json, csv, S, salva, marca, conta, nota, espera, aoTopo, quem, inicial, INI_FEN } from './nucleo.js';
+import { $, esc, fig, jogo, joga, uci, legais, completaLance, motor, json, csv, S, salva, marca, conta, nota, minhaNota, espera, aoTopo, quem, inicial, INI_FEN } from './nucleo.js';
 import { partidas, chance } from './partidas.js';
 import { abreProblema, lancesMeus } from './problemas.js';
 import { analisar, julgaLance } from './analise.js';
 
 export const FORCAS = [1320, 1500, 1700, 1900, 2100, 2300, 2600, 0]; // 0 = força total
 export const nomeForca = i => FORCAS[i] ? String(FORCAS[i]) : 'força total';
-const parte = () => ({ ini: 0, med: 1 }[quem()?.nivel] ?? 3), VIDAS = 3;
+const parte = () => FORCAS.slice(0, -1).reduce((m, f, i, l) => Math.abs(f - minhaNota()) < Math.abs(l[m] - minhaNota()) ? i : m, 0), VIDAS = 3;
 const est = t => S.prefs['desafio:' + t]?.v || { nivel: parte(), v: 0, seq: 0 };
 export const estado = est;
 const grava = (t, v) => { S.prefs['desafio:' + t] = { v, t: Date.now() }; salva('prefs'); };

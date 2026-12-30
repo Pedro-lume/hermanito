@@ -51,10 +51,10 @@ export async function abreFinal(id, tela, aoFim, como = {}) {
   const lista = await json('finais'), orig = lista.find(p => p.id === id), { tab, painel } = tela, exame = como.exame;
   const outra = como.posicao || (exame || S.finais[id]?.acertos >= 1 ? await varia(orig) : null), pos = outra ? { ...orig, linha: undefined, ...outra } : orig, regra = outra ? (await json('teoria')).finais[id]?.regra : '';
   const treinar = extra => abreFinal(id, tela, aoFim, { direto: true, posicao: outra, ...extra });
-  if (!como.direto && !exame && !S.finais[id]?.n && !lida(id)) return teoriaFinal(orig, tela, ['Treinar agora', () => treinar()], ['Ir direto ao treino', () => treinar()]);
+  if (!como.direto && !exame && !S.finais[id]?.n && !lida(id)) return teoriaFinal(orig, tela, ['Treinar agora', () => treinar()], ['Já sei: testar sem ajuda', () => treinar({ prova: true })]);
   aoTopo(); const vez = tela.vez();
   let g = jogo(pos.fen); const lado = g.turn(); let limpo = !como.ajuda, meus = 0, acabou = false, ocupado = true, falhou = null; const prog = S.finais[id] || {};
-  const mostraIdeia = !prog.n && !exame; let certo = false, ideia = mostraIdeia, ult = null, linha = [];
+  const mostraIdeia = !prog.n && !exame && !como.prova; let certo = false, ideia = mostraIdeia, ult = null, linha = [];
   const vivo = () => tela.vale(vez);
   const desenha = (msg = '', cls = '') => {
     if (!vivo()) return;
@@ -67,17 +67,17 @@ export async function abreFinal(id, tela, aoFim, como = {}) {
       <div class="acoes">${falhou && !acabou ? '<button id="volta" class="pri">Voltar o lance</button>' : ''}${acabou ? '<button id="prox" class="pri">Continuar</button>' : ''}
       ${exame && !acabou ? '' : `${!ideia && !acabou ? '<button id="ver">Ver a ideia</button>' : ''}<button id="teo">Teoria</button>${exame ? '' : '<button id="denovo">Recomeçar</button>'}`}${acabou && tela.desvio ? '<button id="fan">Analisar</button>' : ''}</div>`;
     const c = (i, f) => { const x = $('#' + i, painel); if (x) x.onclick = f; };
-    c('ver', () => { ideia = true; limpo = false; desenha(msg, cls); }); c('denovo', () => treinar({ ajuda: como.ajuda })); c('teo', () => { if (exame) return teoriaFinal(orig, tela, ['Continuar o exame', () => aoFim(certo)], ['Continuar o exame', () => aoFim(certo)]); const ajuda = !acabou; teoriaFinal(orig, tela, ['Treinar agora', () => treinar({ ajuda })], ['Voltar ao treino', () => treinar({ ajuda })]); }); c('prox', () => aoFim(certo));
+    c('ver', () => { ideia = true; limpo = false; desenha(msg, cls); }); c('denovo', () => treinar({ ajuda: como.ajuda, prova: como.prova && limpo })); c('teo', () => { if (exame) return teoriaFinal(orig, tela, ['Continuar o exame', () => aoFim(certo)], ['Continuar o exame', () => aoFim(certo)]); const ajuda = !acabou; teoriaFinal(orig, tela, ['Treinar agora', () => treinar({ ajuda })], ['Voltar ao treino', () => treinar({ ajuda })]); }); c('prox', () => aoFim(certo));
     c('volta', volta); c('fan', () => { const h = g.history({ verbose: true }).map(uci); analisar(tela, { fen: pos.fen, lances: h, k: h.length, lado, titulo: pos.nome }); });
   };
   const volta = () => { g.undo(); linha.pop(); meus--; falhou = null; ocupado = false; const h = g.history({ verbose: true }).at(-1); ult = h ? [h.from, h.to] : null; desenha('Tente outro lance.'); };
   const registra = ok => {
     if (limpo || !ok) conta(ok); const x = { ...(S.finais[id] || {}) }, dia = hoje(); x.n = (x.n || 0) + 1; x.t = Date.now();
-    if (ok && limpo) { if (x.ult !== dia) { x.acertos = Math.min(9, (x.acertos || 0) + 1); x.passo = Math.min(PASSOS.length - 1, (x.passo ?? -1) + 1); x.venc = maisDias(PASSOS[x.passo]); } x.ult = dia; }
+    if (ok && limpo) { if (x.ult !== dia) { const salto = como.prova && x.n === 1; x.acertos = salto ? 2 : Math.min(9, (x.acertos || 0) + 1); x.passo = salto ? 2 : Math.min(PASSOS.length - 1, (x.passo ?? -1) + 1); x.venc = maisDias(PASSOS[x.passo]); } x.ult = dia; }
     else { x.passo = -1; x.venc = maisDias(1); x.erros = (x.erros || 0) + (ok ? 0 : 1); if (!ok) x.acertos = Math.max(0, (x.acertos || 0) - 1); }
     S.finais[id] = x; salva('finais');
   };
-  const vitoria = txt => { acabou = certo = true; registra(true); marca('finais'); const x = S.finais[id]; desenha(`<b>${txt}</b> ${limpo ? (dominado(id) ? 'Final dominado.' : `Acerto limpo: ${x.acertos} de 3.${x.acertos === 1 ? ' Da próxima vez, a posição muda.' : ''}`) : 'Valeu como treino; amanhã este final volta.'}`, 'bom'); };
+  const vitoria = txt => { acabou = certo = true; registra(true); marca('finais'); const x = S.finais[id]; desenha(`<b>${txt}</b> ${limpo ? (dominado(id) ? 'Final dominado.' : `Acerto limpo: ${x.acertos} de 3.${x.n === 1 && x.acertos === 2 ? ' Você já sabia: ele só volta em 15 dias, com outra posição.' : x.acertos === 1 ? ' Da próxima vez, a posição muda.' : ''}`) : 'Valeu como treino; amanhã este final volta.'}`, 'bom'); };
   const falha = async (m, antes, j) => {
     if (limpo) { limpo = false; registra(false); }
     const k = mantem(antes); let certos = k ? k.map(x => [x.from, x.to, x.san]) : [];

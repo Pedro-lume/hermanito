@@ -30,6 +30,14 @@ Este repositório só tem o programa. Partidas e progresso de quem usa nunca vê
 - **Jogar:** ganhar a posição ganha, segurar a ruim, escalada com relógio, partidas de mestres e partida livre contra o motor.
 - **Aberturas, Finais, Tática e Cegas:** os treinos avulsos.
 
+## Como o treino se ajusta a cada um
+
+- **Nota por habilidade:** tática, cálculo, mates, ameaças e às cegas têm nota própria, que muda a cada problema. O ponto de partida sai da nota de partidas.
+- **Foco da semana:** o app soma quanto cada tipo de erro custou nas últimas 60 partidas e divide os blocos que variam nessa proporção. Os seus erros, as aberturas e as cegas têm lugar fixo.
+- **Temas de tática:** os três mais fracos ocupam metade do treino misto, sem aviso.
+- **Dificuldade:** em Tática e em Cálculo, escolha mais leve, na medida ou mais puxada.
+- **Finais que você já conhece:** toque em "Já sei: testar sem ajuda". Acertando de primeira, vale dois dos três acertos.
+
 ## Conta e sincronização em tempo real
 
 - Toque em "Criar conta" na tela Hoje. É só usuário e senha: o app não pede e-mail.
@@ -43,7 +51,7 @@ Este repositório só tem o programa. Partidas e progresso de quem usa nunca vê
 ## Usuários no mesmo aparelho
 
 - Cada aparelho pode ter vários usuários, com progresso separado. Toque no nome, no alto da tela, para trocar, adicionar ou apagar.
-- O perfil tem nome, usuário do chess.com, usuário do Lichess e nível. O nível pode vir da própria nota.
+- O perfil tem nome, usuário do chess.com, usuário do Lichess e nota. O app lê a nota e acompanha as partidas novas; também dá para informar à mão.
 - Trocar de usuário no aparelho não pede senha. A senha protege a conta no servidor.
 - Em Usuários, "Chamar um amigo" tem uma mensagem pronta.
 

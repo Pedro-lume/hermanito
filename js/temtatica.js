@@ -6,7 +6,7 @@ import { escolhe, achar, explicaTema, lancesMeus } from './problemas.js';
 const N = 8, baralha = l => l.map(x => [Math.random(), x]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
 export async function abreTem(tela, aoFim) {
   const { tab, painel } = tela, vez = tela.vez(), vivo = () => tela.vale(vez), calmas = await csv('calmas'), vistos = new Set(S.vistos.calmas || []), nt = 3 + (Math.random() * 3 | 0), its = [];
-  const c0 = baralha(calmas.filter(x => !vistos.has(x.id))), c = (c0.length >= N ? c0 : baralha(calmas)).slice(0, N - nt); for (const x of c) its.push({ t: 'calma', x });
+  const perto = l => baralha(l.sort((a, b) => Math.abs(a.rating - alvo) - Math.abs(b.rating - alvo)).slice(0, 40)), alvo = nota('tatica').r, c0 = perto(calmas.filter(x => !vistos.has(x.id))), c = (c0.length >= N ? c0 : perto([...calmas])).slice(0, N - nt); for (const x of c) its.push({ t: 'calma', x });
   for (let i = 0; i < nt * 3 && its.length < N; i++) { const p = await escolhe('tatica', q => lancesMeus(q) <= 3 && !/endgame|mateIn1/.test(q.temas), -100); if (p && !its.some(y => y.x.id === p.id)) its.push({ t: 'golpe', x: p }); } if (!vivo()) return;
   const q = baralha(its); let i = 0, ok = 0, falso = 0, perdeu = 0; tab.bloq = tab.pre = tab.semDicas = null; tab.livre = false;
   const pergunta = async () => {

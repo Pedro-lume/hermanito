@@ -156,10 +156,10 @@ export async function buscaPerfil(avisa = () => { }) {
 }
 // Confere se o usuário existe e estima o nível pela nota de rápidas (ou blitz). A nota do Lichess costuma ficar acima, daí o desconto.
 export async function consulta({ chess, lichess }) {
-  let nota = 0; const pega = async (url, nome) => { let r; try { r = await fetch(url); } catch { throw Error(`Não consegui falar com o ${nome}. Escolha o nível abaixo.`); } if (r.status === 404) throw Error(`Não encontrei esse usuário no ${nome}.`); if (!r.ok) throw Error(`O ${nome} não respondeu. Escolha o nível abaixo.`); return r.json(); };
+  let nota = 0; const pega = async (url, nome) => { let r; try { r = await fetch(url); } catch { throw Error(`Não consegui falar com o ${nome}. Você pode informar a nota.`); } if (r.status === 404) throw Error(`Não encontrei esse usuário no ${nome}.`); if (!r.ok) throw Error(`O ${nome} não respondeu. Você pode informar a nota.`); return r.json(); };
   if (chess) { const s = await pega(`https://api.chess.com/pub/player/${encodeURIComponent(chess)}/stats`, 'chess.com'); nota = s.chess_rapid?.last?.rating || s.chess_blitz?.last?.rating || s.chess_bullet?.last?.rating || 0; }
   if (lichess) { const p = (await pega(`https://lichess.org/api/user/${encodeURIComponent(lichess)}`, 'Lichess')).perfs || {}, x = [p.rapid, p.blitz, p.classical, p.bullet].find(y => y?.games > 5); nota ||= x ? x.rating - 250 : 0; }
-  return { nota, nivel: !nota ? '' : nota < 1200 ? 'ini' : nota < 1600 ? 'med' : 'adv' };
+  return { nota };
 }
 export const linkDe = h => h.Link || (/lichess\.org\/\w{8}/.test(h.Site || '') ? h.Site : '');
 export const idDe = h => /lichess\.org/.test(linkDe(h)) ? 'li' + linkDe(h).match(/lichess\.org\/(\w{8})/)[1] : (String(h.Link || '').match(/([0-9a-f-]+)$/)?.[1] || `${h.Date}${h.White}${h.Black}`).slice(0, 13).replace(/:/g, '');

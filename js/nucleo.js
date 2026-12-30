@@ -186,9 +186,13 @@ addEventListener('visibilitychange', () => { if (document.hidden && sujo.size) e
   if (ok) { docs = d; sinc.estado = 'conta'; if (sujo.size) envia(); aoSincronizar.forEach(f => f()); }
 })().catch(() => { });
 // Perfil de quem treina: nome, usuários no chess.com e no Lichess e nível.
-const normal = v => v ? { nome: v.nome || '', chess: v.chess ?? v.user ?? '', lichess: v.lichess || '', nivel: v.nivel || 'adv' } : null; // v.user: formato antigo
+const normal = v => v ? { nome: v.nome || '', chess: v.chess ?? v.user ?? '', lichess: v.lichess || '', nivel: v.nivel || 'adv', nota: v.nota || 0, notaD: v.notaD || '', auto: v.auto } : null; // v.user: formato antigo
 export const quem = () => normal(S.prefs.perfil?.v);
 export const nomeDe = p => p ? p.nome || p.chess || p.lichess || 'Sem nome' : 'Sem nome';
+// A nota de partidas é o que manda; a faixa só escolhe o conteúdo (lições básicas, problemas fáceis) e tem folga para não ficar trocando.
+export const minhaNota = () => { const q = quem(); return q?.nota || ({ ini: 1000, med: 1400 }[q?.nivel] ?? 1850); };
+export const nivelDe = (n, antes) => n < (antes === 'ini' ? 1230 : antes ? 1170 : 1200) ? 'ini' : n < (antes === 'adv' ? 1570 : antes ? 1630 : 1600) ? 'med' : 'adv';
+export const leFoco = () => leJ(LS + ':foco', null), guardaFoco = v => grJ(LS + ':foco', v);
 export const inicial = () => quem()?.nivel === 'ini'; // em torno de 1000
 export const basico = () => ['ini', 'med'].includes(quem()?.nivel);
 export const temTreino = () => !!(Object.keys(S.dias).length || Object.keys(S.finais).length || Object.values(S.notas).some(x => x.n));
@@ -197,7 +201,7 @@ const vaiPara = i => { grJ(LI, i); location.replace(location.pathname); };
 export const trocaUsuario = id => vaiPara({ ...indice(), atual: id });
 export const novoUsuario = antes => { const i = indice(), id = Date.now().toString(36); antes?.(id); vaiPara({ atual: id, lista: [...i.lista, id] }); };
 // Apaga só deste aparelho. Se era o único, sobra um lugar vazio.
-export function apagaUsuario(id) { const i = indice(), l = i.lista.filter(x => x !== id); for (const k of [chaveU(id), chaveU(id) + ':jogos', chaveNuvem(id), chaveConta(id)]) try { localStorage.removeItem(k); } catch { } const lista = l.length ? l : [Date.now().toString(36)]; vaiPara({ lista, atual: i.atual === id ? lista[0] : i.atual }); }
+export function apagaUsuario(id) { const i = indice(), l = i.lista.filter(x => x !== id); for (const k of [chaveU(id), chaveU(id) + ':jogos', chaveU(id) + ':foco', chaveNuvem(id), chaveConta(id)]) try { localStorage.removeItem(k); } catch { } const lista = l.length ? l : [Date.now().toString(36)]; vaiPara({ lista, atual: i.atual === id ? lista[0] : i.atual }); }
 export const chaveConta = id => 'hermanito-conta-' + id;
 export const chaveNuvem = id => id === '1' ? 'hermanito-nuvem' : 'hermanito-nuvem-' + id;
 // Partidas já analisadas que vieram do repositório privado do usuário
@@ -214,9 +218,10 @@ export const marca = (modo, n = 1) => { const d = S.dias[hoje()] ??= {}; d[modo]
 export const feitoHoje = modo => S.dias[hoje()]?.[modo] || 0;
 
 /* nota por modo (Elo simples: anda mais no começo) */
-export const INICIO = { tatica: 1850, calculo: 1800, mates: 1750, ameacas: 1750, cegas: 1200 };
-const BASE_NOTA = { ini: { tatica: 1050, calculo: 1250, mates: 1000, ameacas: 1300, cegas: 850 }, med: { tatica: 1450, calculo: 1500, mates: 1400, ameacas: 1450, cegas: 1000 } };
-export const nota = m => S.notas[m] ??= { r: BASE_NOTA[quem()?.nivel]?.[m] ?? INICIO[m] ?? 1700, n: 0, t: 0 };
+// Ponto de partida de cada habilidade, conforme a nota de partidas. As três colunas valem para 1000, 1400 e 1850; entre elas, proporcional.
+export const INICIO = { tatica: [1050, 1450, 1850], calculo: [1250, 1500, 1800], mates: [1000, 1400, 1750], ameacas: [1300, 1450, 1750], cegas: [850, 1000, 1200] };
+const parteDe = m => { const [a, b, c] = INICIO[m] || INICIO.tatica, n = minhaNota(), f = m === 'cegas' ? .4 : .8; return Math.round(Math.max(450, Math.min(2400, n <= 1000 ? a - (1000 - n) * f : n <= 1400 ? a + (b - a) * (n - 1000) / 400 : n <= 1850 ? b + (c - b) * (n - 1400) / 450 : c + (n - 1850) * f))); };
+export const nota = m => S.notas[m]?.n ? S.notas[m] : { r: parteDe(m), n: 0, t: 0 };
 // Acertos e erros do dia e a maior sequência sem errar
 export function conta(ok) { marca(ok ? 'certos' : 'erros'); const x = S.prefs.seq || { v: 0, max: 0 }, v = ok ? x.v + 1 : 0; S.prefs.seq = { v, max: Math.max(x.max || 0, v), t: Date.now() }; salva('prefs'); }
 export function pontua(modo, rating, acerto) {
