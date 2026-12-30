@@ -30,24 +30,38 @@ Este repositório só tem o programa. Partidas e progresso de quem usa nunca vê
 - **Jogar:** ganhar a posição ganha, segurar a ruim, escalada com relógio, partidas de mestres e partida livre contra o motor.
 - **Aberturas, Finais, Tática e Cegas:** os treinos avulsos.
 
-## Usuários
+## Conta e sincronização em tempo real
+
+- Toque em "Criar conta" na tela Hoje. É só usuário e senha: o app não pede e-mail.
+- **Crie no aparelho que já tem o seu treino.** Nos outros, toque em "Já tenho conta: entrar".
+- O que você faz num aparelho aparece no outro em cerca de um segundo. Sem internet, o app guarda e envia depois.
+- Cada pessoa só lê e grava o próprio progresso. A regra fica no banco, em `servidor/contas.sql`, e não no app.
+- **Esqueceu a senha?** Não há recuperação por e-mail. O progresso continua no aparelho onde a conta já está aberta; quem administra o servidor pode trocar a senha.
+- "Apagar conta" remove tudo do servidor. O progresso continua no aparelho.
+- A conta é opcional. Sem ela, o progresso fica só no aparelho.
+
+## Usuários no mesmo aparelho
 
 - Cada aparelho pode ter vários usuários, com progresso separado. Toque no nome, no alto da tela, para trocar, adicionar ou apagar.
 - O perfil tem nome, usuário do chess.com, usuário do Lichess e nível. O nível pode vir da própria nota.
-- Não há senha: quem pega o aparelho pode trocar de usuário. Não é uma conta na internet.
+- Trocar de usuário no aparelho não pede senha. A senha protege a conta no servidor.
 - Em Usuários, "Chamar um amigo" tem uma mensagem pronta.
 
-## Levar o progresso para outro aparelho
+## Outras formas de levar o progresso
 
-Na tela Hoje, abra "Levar meu progresso", copie o código e cole no outro aparelho. Os dois progressos são somados, nada é apagado.
+- **Código:** na tela Hoje, abra "Levar meu progresso", copie o código e cole no outro aparelho. Os dois progressos são somados.
+- **Repositório privado no GitHub:** continua funcionando, para quem usa o robô de partidas. A chave fica só no aparelho e abre apenas esse repositório.
 
-## Sincronizar entre aparelhos
+## O servidor das contas
 
-Na tela Hoje, abra "Sincronizar entre aparelhos" e siga os passos, uma vez em cada aparelho. O progresso fica em `progresso.json`, num repositório **privado** seu, e o histórico dele guarda as versões anteriores. A chave fica só no aparelho e abre apenas esse repositório. Perdeu o aparelho? Apague a chave dele em GitHub > Settings > Developer settings > Personal access tokens > Fine-grained tokens.
+- Projeto gratuito no Supabase, em São Paulo. O endereço e a chave pública ficam em `js/config.js`; essa chave é feita para ficar no app e não abre dados de ninguém.
+- As contas nascem pela função `servidor/criar-conta`. O cadastro padrão do Supabase é recusado, e há um teto de 50 contas.
+- No plano gratuito, o projeto pausa depois de uma semana sem uso. O app continua funcionando no aparelho; para religar, abra o projeto no painel do Supabase e toque em "Restore".
 
 ## Se algo parar
 
 - **Partidas não chegam:** toque em "Buscar agora", em Partidas. Se usa o robô, veja em **Actions**, no repositório privado, se a última execução ficou vermelha.
+- **"Sem conexão" por muito tempo:** o servidor gratuito pode ter pausado. Veja "O servidor das contas".
 - **Versão antiga no celular:** feche o app por completo e abra de novo com internet.
 
 ## Licenças

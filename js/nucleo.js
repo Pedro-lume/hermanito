@@ -195,9 +195,10 @@ export const temTreino = () => !!(Object.keys(S.dias).length || Object.keys(S.fi
 export const usuarios = () => { const i = indice(); return i.lista.map(id => ({ id, atual: id === i.atual, perfil: id === usuarioId ? quem() : normal(leJ(chaveU(id), null)?.prefs?.perfil?.v) })); };
 const vaiPara = i => { grJ(LI, i); location.replace(location.pathname); };
 export const trocaUsuario = id => vaiPara({ ...indice(), atual: id });
-export const novoUsuario = () => { const i = indice(), id = Date.now().toString(36); vaiPara({ atual: id, lista: [...i.lista, id] }); };
+export const novoUsuario = antes => { const i = indice(), id = Date.now().toString(36); antes?.(id); vaiPara({ atual: id, lista: [...i.lista, id] }); };
 // Apaga só deste aparelho. Se era o único, sobra um lugar vazio.
-export function apagaUsuario(id) { const i = indice(), l = i.lista.filter(x => x !== id); for (const k of [chaveU(id), chaveU(id) + ':jogos', chaveNuvem(id)]) try { localStorage.removeItem(k); } catch { } const lista = l.length ? l : [Date.now().toString(36)]; vaiPara({ lista, atual: i.atual === id ? lista[0] : i.atual }); }
+export function apagaUsuario(id) { const i = indice(), l = i.lista.filter(x => x !== id); for (const k of [chaveU(id), chaveU(id) + ':jogos', chaveNuvem(id), chaveConta(id)]) try { localStorage.removeItem(k); } catch { } const lista = l.length ? l : [Date.now().toString(36)]; vaiPara({ lista, atual: i.atual === id ? lista[0] : i.atual }); }
+export const chaveConta = id => 'hermanito-conta-' + id;
 export const chaveNuvem = id => id === '1' ? 'hermanito-nuvem' : 'hermanito-nuvem-' + id;
 // Partidas já analisadas que vieram do repositório privado do usuário
 let nuvemJ; export const jogosNuvem = () => nuvemJ ??= leJ(LS + ':jogos', null) || {}; export const guardaJogosNuvem = v => { nuvemJ = v; grJ(LS + ':jogos', v); };
