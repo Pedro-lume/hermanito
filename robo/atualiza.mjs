@@ -13,8 +13,8 @@ class Motor {
   manda(s) { this.p.stdin.write(s + '\n'); }
   espera(re, f) { return new Promise((ok, erro) => { const t = setTimeout(() => erro(Error('motor parado')), 60000); this.ouve = x => { f?.(x); if (re.test(x)) { clearTimeout(t); ok(x); } }; }); }
   async liga() { this.manda('uci'); await this.espera(/^uciok/); this.manda('setoption name Hash value 64'); this.manda('isready'); await this.espera(/^readyok/); }
-  async analisa(fen, { ms, so }) {
-    const o = { cp: 0 }; this.manda('position fen ' + fen); this.manda(`go movetime ${ms}` + (so?.length ? ' searchmoves ' + so.join(' ') : ''));
+  async analisa(fen, { ms, so, prof }) {
+    const o = { cp: 0 }; this.manda('position fen ' + fen); this.manda(`go ${prof ? `depth ${prof} ` : ''}movetime ${ms}` + (so?.length ? ' searchmoves ' + so.join(' ') : ''));
     const b = await this.espera(/^bestmove/, x => { const m = x.match(/ score (cp|mate) (-?\d+)/); if (m && !/bound/.test(x)) { o.cp = m[1] === 'cp' ? +m[2] : +m[2] > 0 ? 10000 - +m[2] : -10000 - +m[2]; o.pv = (x.match(/ pv (.*)/) || [])[1]; } }); o.best = b.split(' ')[1]; return o;
   }
 }
@@ -30,5 +30,5 @@ const ler = f => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch 
 const velhas = ler(SAIDA)?.partidas || [], ja = new Set(velhas.map(p => p.id)), meu = h => [h.White, h.Black].find(n => EU.includes(n.toLowerCase())), quando = x => x.h.UTCDate + x.h.UTCTime;
 const lidas = lePGN(await busca()).filter(x => x.ms.length > 7 && meu(x.h) && !ja.has(idDe(x.h)) && ja.add(idDe(x.h))).sort((a, b) => quando(a) < quando(b) ? 1 : -1).slice(0, MAX);
 console.log(`${lidas.length} partida(s) nova(s)`); falhas.forEach(f => console.log('::warning::' + f));
-const feitas = []; if (lidas.length) { const m = new Motor(); await m.liga(); for (const x of lidas) { const r = await analisaPartida(x, meu(x.h), m, { rapido: +(process.env.MS || 250), fundo: +(process.env.MS2 || 1800) }); feitas.push(r); console.log(`${r.d}: ${r.mom.length} erro(s)`); } m.p.kill(); }
+const feitas = []; if (lidas.length) { const m = new Motor(); await m.liga(); for (const x of lidas) { const r = await analisaPartida(x, meu(x.h), m, { rapido: +(process.env.MS || 250), fundo: +(process.env.MS2 || 20000) }); feitas.push(r); console.log(`${r.d}: ${r.mom.length} erro(s)`); } m.p.kill(); }
 const ordem = p => p.d + String(p.o || 0).padStart(6, '0'); fs.writeFileSync(SAIDA, JSON.stringify({ quando: new Date().toISOString(), chess: CHESS, lichess: LICHESS, partidas: [...feitas, ...velhas].sort((a, b) => ordem(a) < ordem(b) ? 1 : -1).slice(0, 400) })); process.exit(0);

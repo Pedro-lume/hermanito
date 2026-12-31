@@ -49,37 +49,39 @@ class Motor {
     });
   }
   // Devolve { best, cp } com cp do ponto de vista de quem joga (mate = ±10000).
-  analisa(fen, { ms = 500, so, elo } = {}) {
+  // Com prof, vai até essa profundidade, e ms vira só o limite de espera: quem julga um lance não pode parar no raso.
+  analisa(fen, { ms = 500, so, elo, prof } = {}) {
     const tarefa = async () => {
       await this.liga();
       return new Promise((ok, erro) => {
         const w = this.w, o = { cp: 0 }; const t = setTimeout(() => erro(Error('motor')), ms + 20000);
         w.onmessage = e => {
           const s = String(e.data), m = s.match(/ score (cp|mate) (-?\d+)/);
-          if (m && !/bound/.test(s)) { o.cp = m[1] === 'cp' ? +m[2] : (+m[2] > 0 ? 10000 - +m[2] : -10000 - +m[2]); o.pv = (s.match(/ pv (.*)/) || [])[1]; }
+          if (m && !/bound/.test(s)) { o.cp = m[1] === 'cp' ? +m[2] : (+m[2] > 0 ? 10000 - +m[2] : -10000 - +m[2]); o.pv = (s.match(/ pv (.*)/) || [])[1]; o.prof = +(s.match(/ depth (\d+)/) || [])[1] || 0; }
           if (s.startsWith('bestmove')) { clearTimeout(t); o.best = s.split(' ')[1]; ok(o); }
         };
         w.postMessage(`setoption name UCI_LimitStrength value ${elo ? 'true' : 'false'}`);
         if (elo) w.postMessage(`setoption name UCI_Elo value ${elo}`);
         w.postMessage('position fen ' + completa(fen));
-        w.postMessage(`go movetime ${ms}` + (so?.length ? ' searchmoves ' + so.join(' ') : ''));
+        w.postMessage(`go ${prof ? `depth ${prof} ` : ''}movetime ${ms}` + (so?.length ? ' searchmoves ' + so.join(' ') : ''));
       });
     };
     return this.fila = this.fila.catch(() => { }).then(tarefa);
   }
   // Análise ao vivo: avisa a cada profundidade com as melhores linhas ({ cp, pv }) e devolve a função que para.
-  aoVivo(fen, { multi = 3, ms = 15000, aviso }) {
+  // Vai pelo menos até a profundidade min, demore o que demorar (até o teto), e segue aprofundando até completar ms.
+  aoVivo(fen, { multi = 3, min = 20, ms = 15000, teto = 90000, aviso }) {
     let parou = false, rodando = false; const n = Math.min(multi, jogo(fen).moves().length); if (!n) return () => { };
     const tarefa = async () => {
       if (parou) return; await this.liga(); if (parou) return;
       await new Promise((ok, erro) => {
-        const w = this.w, L = []; let prof = 0; rodando = true; const t = setTimeout(() => erro(Error('motor')), ms + 20000);
+        const w = this.w, L = []; let prof = 0, deu = !ms; rodando = true; const t = setTimeout(() => erro(Error('motor')), teto + 20000), chega = () => { if (rodando && !parou && deu && prof >= min) { deu = false; w.postMessage('stop'); } }, t2 = setTimeout(() => { deu = true; chega(); }, ms), t3 = setTimeout(() => rodando && w.postMessage('stop'), teto);
         w.onmessage = e => {
           const s = String(e.data), m = s.match(/^info depth (\d+) .*?multipv (\d+) score (cp|mate) (-?\d+) (?!lower|upper).*? pv (.+)/);
-          if (m && !parou) { L[m[2] - 1] = { cp: m[3] === 'cp' ? +m[4] : (+m[4] > 0 ? 10000 - +m[4] : -10000 - +m[4]), pv: m[5].trim() }; if (+m[2] === n && L.filter(Boolean).length === n) { prof = +m[1]; aviso(L.slice(), prof, false); } }
-          if (s.startsWith('bestmove')) { clearTimeout(t); rodando = false; w.postMessage('setoption name MultiPV value 1'); if (!parou && prof) aviso(L.slice(), prof, true); ok(); }
+          if (m && !parou) { L[m[2] - 1] = { cp: m[3] === 'cp' ? +m[4] : (+m[4] > 0 ? 10000 - +m[4] : -10000 - +m[4]), pv: m[5].trim() }; if (+m[2] === n && L.filter(Boolean).length === n) { prof = +m[1]; aviso(L.slice(), prof, false); chega(); } }
+          if (s.startsWith('bestmove')) { [t, t2, t3].forEach(clearTimeout); rodando = false; w.postMessage('setoption name MultiPV value 1'); if (!parou && prof) aviso(L.slice(), prof, true); ok(); }
         };
-        w.postMessage('setoption name UCI_LimitStrength value false'); w.postMessage(`setoption name MultiPV value ${n}`); w.postMessage('position fen ' + completa(fen)); w.postMessage(`go movetime ${ms}`);
+        w.postMessage('setoption name UCI_LimitStrength value false'); w.postMessage(`setoption name MultiPV value ${n}`); w.postMessage('position fen ' + completa(fen)); w.postMessage('go infinite');
       });
     };
     this.fila = this.fila.catch(() => { }).then(tarefa); this.fila.catch(() => { });
@@ -87,6 +89,8 @@ class Motor {
   }
 }
 export const motor = new Motor();
+// Quanto o rival pensa. Na força total, a profundidade é a força dele. Nas forças limitadas, o Stockfish erra de propósito, mas também precisa de profundidade para chegar perto do número. O piso é 20 em tudo; ms é só o limite de espera.
+export const pensaRival = elo => elo ? { prof: 20, ms: 20000, elo } : { prof: 22, ms: 20000 };
 
 /* ---------- tabelas exatas (Syzygy), carregadas sob demanda ---------- */
 class Tabelas {

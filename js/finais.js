@@ -12,7 +12,7 @@ export async function julga(fen, lado, missao) {
   const v = tabelas.consulta(fen), g = jogo(fen), meu = g.turn() === lado ? 1 : -1;
   if (g.isCheckmate()) return { r: g.turn() === lado ? -1 : 1, exato: true }; if (g.isStalemate() || g.isInsufficientMaterial()) return { r: 0, exato: true };
   if (v !== null) return { r: v * meu, exato: true };
-  const a = await motor.analisa(fen, { ms: 600 }), cp = a.cp * meu;
+  const a = await motor.analisa(fen, { prof: 20, ms: 20000 }), cp = a.cp * meu;
   return { r: missao === 'ganhe' ? (cp >= 110 ? 1 : 0) : (cp <= -200 ? -1 : 0), cp, exato: false, best: a.best };
 }
 // Lances que mantêm o resultado da posição (só com tabela exata)
@@ -26,7 +26,7 @@ export async function respostaRival(fen, pos, g, best) {
   if (pos?.linha) { const l = pos.linha.split(' '), h = g.history({ verbose: true }).map(uci); if (h.every((u, i) => u === l[i]) && l[h.length]) return l[h.length]; }
   const k = mantem(fen); if (k?.length === 1) return uci(k[0]);
   if (!k && best) return best; // o juiz já pensou nesta posição
-  const a = await motor.analisa(fen, { ms: 250, so: k ? k.map(uci) : null }); return a.best;
+  const a = await motor.analisa(fen, { prof: 20, ms: 20000, so: k ? k.map(uci) : null }); return a.best;
 }
 // Terminou com sucesso? Mate, promoção assegurada ou só reis contra dama/torre; na defesa, empate ou lances suficientes.
 export function cumprida(g, pos, lado, meus, promoveu) {
@@ -81,7 +81,7 @@ export async function abreFinal(id, tela, aoFim, como = {}) {
   const falha = async (m, antes, j) => {
     if (limpo) { limpo = false; registra(false); }
     const k = mantem(antes); let certos = k ? k.map(x => [x.from, x.to, x.san]) : [];
-    if (!k) { const a = await motor.analisa(antes, { ms: 900 }); const h = jogo(antes), y = a.best && joga(h, a.best); if (y) certos = [[y.from, y.to, y.san]]; }
+    if (!k) { const a = await motor.analisa(antes, { prof: 20, ms: 20000 }); const h = jogo(antes), y = a.best && joga(h, a.best); if (y) certos = [[y.from, y.to, y.san]]; }
     if (!vivo()) return; if (exame) acabou = true; falhou = { para: m.to, setas: certos.slice(0, 3).map(([a, b]) => [a, b, 'ok']) };
     desenha(`<b>${pos.m === 'ganhe' ? (j.r < 0 ? 'Esse lance perde.' : 'Esse lance deixa escapar a vitória.') : 'Esse lance perde.'}</b> ${certos.length ? `${certos.length === 1 ? 'O caminho era' : k ? 'Mantinham o resultado:' : 'O caminho era'} ${certos.slice(0, 4).map(x => fig(esc(x[2]))).join(', ')}${certos.length > 4 ? ` e mais ${certos.length - 4}` : ''}.` : ''}`, 'mau');
   };

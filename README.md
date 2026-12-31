@@ -49,6 +49,10 @@ Este repositório só tem o programa. Partidas e progresso de quem usa nunca vê
 
 O botão fica junto do tabuleiro em todo exercício e lição. Antes de terminar, a consulta conta como ajuda: o primeiro toque avisa, o segundo abre. Relâmpago e Escalada não têm o botão, porque correm contra o relógio.
 
+A análise só aparece a partir da profundidade 20 (o botão "Mínimo" sobe para 22 ou 24). Para não demorar, o motor busca primeiro a melhor linha e depois as outras duas. Depois, segue aprofundando por até 30 segundos. Quando o motor julga o seu lance num exercício, também vai até 20.
+
+Como adversário, na força total ele responde à profundidade 22. Nas forças com rating, pensa até a 20 e erra de propósito para imitar aquele nível.
+
 ## Conta e sincronização em tempo real
 
 - Toque em "Criar conta" na tela Hoje. É só usuário e senha: o app não pede e-mail.

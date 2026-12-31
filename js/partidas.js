@@ -81,7 +81,7 @@ export async function abreErro(p, m, tela, { aoFim, revisao, sub } = {}) {
     let bom = m.ok.includes(u) || h.isCheckmate();
     if (!bom && u !== m.u) { // lance fora da lista: o motor julga na hora
       ocupado = true; msg = 'O motor confere…'; cls = ''; des();
-      try { const [r, o] = [await motor.analisa(m.fen, { ms: 500, so: [u] }), await motor.analisa(m.fen, { ms: 500 })]; bom = chance(o.cp) - chance(r.cp) <= 5; } catch { } if (!vivo()) return; ocupado = false;
+      try { const [r, o] = [await motor.analisa(m.fen, { prof: 20, ms: 20000, so: [u] }), await motor.analisa(m.fen, { prof: 20, ms: 20000 })]; bom = chance(o.cp) - chance(r.cp) <= 5; } catch { } if (!vivo()) return; ocupado = false;
     }
     if (bom) { msg = u === m.pv[0] ? `${fig(esc(x.san))} é o lance do motor.` : `${fig(esc(x.san))} também serve.`; cls = 'bom'; await espera(150); return vivo() && fecha(); }
     msg = u === m.u ? `${fig(esc(x.san))} foi o que você jogou na partida.` : `${fig(esc(x.san))} não resolve.`; cls = 'mau'; des();
@@ -122,7 +122,7 @@ export const marcaRevista = id => { S.prefs['revi:' + id] = { v: 1, t: Date.now(
 const eu = l => { const n = {}; l.forEach(h => ['White', 'Black'].forEach(c => n[h[c]] = (n[h[c]] || 0) + 1)); return Object.entries(n).sort((a, b) => b[1] - a[1])[0]?.[0]; };
 export const lePGN = txt => txt.replace(/\r/g, '').split(/\n(?=\[Event )/).filter(b => /\[White /.test(b)).map(b => { const h = Object.fromEntries([...b.matchAll(/^\[(\w+) "(.*)"\]$/gm)].map(x => [x[1], x[2]])), g = new Chess(); try { g.loadPgn(b); } catch { return null; } return (h.Variant && h.Variant !== 'Standard') || h.Rules || h.Result === '*' || (h.SetUp && h.FEN) ? null : { h, ms: g.history({ verbose: true }).map(uci) }; }).filter(Boolean);
 // Analisa uma partida e devolve o registro pronto. mot: qualquer motor com analisa(fen, {ms, so}). Devolve null se interrompida.
-export async function analisaPartida({ h, ms }, nome, mot, { rapido = 110, fundo = 900, aviso = () => { }, vivo = () => true } = {}) {
+export async function analisaPartida({ h, ms }, nome, mot, { rapido = 110, fundo = 20000, aviso = () => { }, vivo = () => true } = {}) {
   const cor = h.White === nome ? 'w' : 'b', g = new Chess(), ev = [], an = [];
   for (let k = 0; k <= ms.length; k++) {
     aviso((k >> 1) + 1); if (g.isGameOver()) { ev.push(g.isCheckmate() ? (g.turn() === 'w' ? -10000 : 10000) : 0); break; }
@@ -131,7 +131,7 @@ export async function analisaPartida({ h, ms }, nome, mot, { rapido = 110, fundo
   const W = ev.map(c => cor === 'w' ? chance(c) : 100 - chance(c)), mom = [], top = [];
   for (let k = 0; k + 1 < W.length; k++) if ((k % 2 === 0) === (cor === 'w') && W[k] - W[k + 1] >= 12 && W[k] >= 15 && an[k].pv[0] !== ms[k]) mom.push({ k, q: W[k] - W[k + 1] });
   for (const x of mom.sort((a, b) => b.q - a.q).slice(0, 5)) { // confere com mais tempo antes de virar exercício
-    const f = an[x.k].fen, r = await mot.analisa(f, { ms: fundo }), j = await mot.analisa(f, { ms: fundo, so: [ms[x.k]] }); if (!vivo()) return null; const d = chance(r.cp) - chance(j.cp); if (d < 10) continue;
+    const f = an[x.k].fen, r = await mot.analisa(f, { prof: 20, ms: fundo }), j = await mot.analisa(f, { prof: 20, ms: fundo, so: [ms[x.k]] }); if (!vivo()) return null; const d = chance(r.cp) - chance(j.cp); if (d < 10) continue;
     top.push({ k: x.k, fen: f, a: ms[x.k - 1], u: ms[x.k], ok: [r.best], pv: (r.pv || r.best).split(' ').slice(0, 8), ref: (j.pv || '').split(' ').filter(Boolean).slice(1, 9), q: Math.round(d), w: Math.round(chance(r.cp)) });
   }
   return { id: idDe(h), d: (h.UTCDate || h.Date || '').replace(/\./g, '-'), o: +(h.UTCTime || '').replace(/:/g, '') || 0, tc: h.TimeControl === '-' ? 86400 : +String(h.TimeControl).split('/').pop().split('+')[0] || 600, cor, adv: cor === 'w' ? h.Black : h.White, res: h.Result === '1/2-1/2' ? .5 : (h.Result === '1-0') === (cor === 'w') ? 1 : 0, fam: familia(h.ECOUrl || h.Opening), link: linkDe(h), elo: +(cor === 'w' ? h.WhiteElo : h.BlackElo) || 0, mv: ms.join(' '), ev: ev.map(c => Math.max(-1500, Math.min(1500, c))), mom: top.sort((a, b) => a.k - b.k) };

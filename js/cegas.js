@@ -1,5 +1,5 @@
 // Às cegas: do tabuleiro mental (cores, rotas) à partida inteira sem ver as peças.
-import { $, esc, fig, jogo, uci, joga, legais, completaLance, csv, motor, S, salva, marca, nota, pontua, placarNota, agenda, espera, aoTopo, fala, temVoz, sanFalado, COLS, CASAS, NOME, Chess } from './nucleo.js';
+import { $, esc, fig, jogo, uci, joga, legais, completaLance, csv, motor, S, salva, marca, nota, pontua, placarNota, agenda, espera, aoTopo, fala, temVoz, sanFalado, COLS, CASAS, NOME, Chess, pensaRival } from './nucleo.js';
 import { analisar } from './analise.js';
 import { abreAlcance } from './alcance.js';
 import { escolhe, lancesMeus, achar } from './problemas.js';
@@ -160,7 +160,7 @@ async function partida(tela, aoFim) {
     };
     const acaba = m => { fim = true; marca('cegas'); if (g.isGameOver()) { S.cegas.feitas = { v: (S.cegas.feitas?.v || 0) + 1, t: Date.now() }; } guarda(); ver(); des(m); };
     const checa = () => { if (!g.isGameOver()) return false; acaba(g.isCheckmate() ? (g.turn() === cfg.cor ? 'Mate do motor' : 'Mate. Você ganhou') : 'Empate'); return true; };
-    const rival = async () => { ocupado = true; des('O motor pensa…'); try { const a = await motor.analisa(g.fen(), { ms: 500, elo }); if (!tela.vale(vez) || fim) return; joga(g, a.best); guarda(); ver(); ocupado = false; if (!checa()) des(g.inCheck() ? 'Xeque.' : 'Toque na casa de origem e na de destino.'); } catch { ocupado = false; des('O motor não respondeu. Recarregue a página: a partida está guardada.', 'mau'); } };
+    const rival = async () => { ocupado = true; des('O motor pensa…'); try { const a = await motor.analisa(g.fen(), pensaRival(elo)); if (!tela.vale(vez) || fim) return; joga(g, a.best); guarda(); ver(); ocupado = false; if (!checa()) des(g.inCheck() ? 'Xeque.' : 'Toque na casa de origem e na de destino.'); } catch { ocupado = false; des('O motor não respondeu. Recarregue a página: a partida está guardada.', 'mau'); } };
     tab.livre = true; tab.destinos = () => []; tab.aoJogar = async (a, b) => { if (ocupado || fim) return; const u = await completaLance(tab, g, a, b); if (!u) return des(`${a}–${b} não é possível.`, 'mau'); joga(g, u); guarda(); ver(); if (!checa()) rival(); };
     tela.motor?.({ livre: () => fim, pronto: () => fim || !ocupado, usa: () => { espiou++; guarda(); }, volta: () => { ver(); des('A consulta contou como espiada.'); }, onde: () => ({ fen: new Chess().fen(), lances: g.history({ verbose: true }).map(uci), k: g.history().length, lado: cfg.cor, titulo: 'Partida às cegas' }) });
     ver(); des('Toque na casa de origem e na de destino.'); if (g.turn() !== cfg.cor) rival();
