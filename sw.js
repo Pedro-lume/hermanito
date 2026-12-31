@@ -1,6 +1,6 @@
 // Guarda o app no aparelho: abre sem internet e se atualiza quando há rede.
-const V = 'hermanito-v14';
-const BASE = ['./', 'index.html', 'manifest.webmanifest', 'icones/192.png', 'js/app.js', 'js/nucleo.js', 'js/chess.js', 'js/finais.js', 'js/problemas.js', 'js/teoria.js', 'js/juizo.js', 'js/cegas.js', 'js/alcance.js', 'js/partidas.js', 'js/aberturas.js', 'js/temtatica.js', 'js/nuvem.js', 'js/conta.js', 'js/config.js', 'js/foco.js', 'js/analise.js', 'js/tutorial.js', 'js/desafio.js', 'js/modelo.js',
+const V = 'hermanito-v15';
+const BASE = ['./', 'index.html', 'manifest.webmanifest', 'icones/192.png', 'js/app.js', 'js/nucleo.js', 'js/chess.js', 'js/finais.js', 'js/problemas.js', 'js/teoria.js', 'js/juizo.js', 'js/cegas.js', 'js/alcance.js', 'js/partidas.js', 'js/aberturas.js', 'js/temtatica.js', 'js/nuvem.js', 'js/conta.js', 'js/config.js', 'js/foco.js', 'js/progresso.js', 'js/analise.js', 'js/tutorial.js', 'js/desafio.js', 'js/modelo.js',
   'dados/finais.json', 'dados/teoria.json', 'dados/variacoes.json', 'dados/repertorio.json', 'dados/repertorio-base.json', 'dados/tutoriais.json', 'dados/modelos.json', 'dados/desafios.json', 'dados/facil.csv', 'dados/calmas.csv', 'dados/juizo.csv', 'dados/cegas.csv', 'dados/aberturas.csv', 'dados/ameacas.csv', 'dados/relampago.csv', 'dados/calculo.csv', 'dados/mates.csv', 'dados/taticas.csv',
   'motor/finais.wasm', 'motor/stockfish-19-lite-single.js', 'motor/stockfish-19-lite-single.wasm', 'tabelas/base.json', 'tabelas/torres.json'];
 self.addEventListener('install', e => e.waitUntil(caches.open(V).then(c => c.addAll(BASE)).then(() => self.skipWaiting())));

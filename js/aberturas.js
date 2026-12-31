@@ -59,5 +59,6 @@ export async function abreLinha(l, tela, aoFim, { modo, sub } = {}) {
     if (u !== uci(certo)) { const h = jogo(g.fen()), m = joga(h, u); if (!aprende) limpo = false; msg = `${fig(esc(m.san))} não é o do repertório. ${aprende ? 'Siga a seta.' : texto(l.n[k] || '')}`; cls = 'mau'; tab.mostra(g.fen(), { lado: l.cor, seco: true, marcas: { [para]: 'ruim' } }); seta(); return des(); }
     const nota = l.n[k]; const m = joga(g, u); anda(m); tab.mostra(g.fen(), { lado: l.cor, ult: [m.from, m.to], seco: true }); msg = !aprende && nota ? texto(nota) : ''; cls = msg ? 'bom' : ''; ocupado = true; des(); await espera(aprende ? 420 : 520); segue();
   };
+  tela.motor?.({ livre: () => aprende || fim || !limpo, pronto: () => fim || !ocupado, usa: () => { limpo = false; }, volta: () => { msg = 'Com o Stockfish, a linha volta amanhã.'; cls = 'mau'; des(); }, onde: () => { const h = jogo(INI_FEN), l1 = us.map(s => uci(h.move(s))); return { fen: INI_FEN, lances: fim ? l1 : l1.slice(0, k), k: fim ? ver ?? us.length : k, lado: l.cor, titulo: l.nome }; } });
   des(); await espera(300); segue();
 }

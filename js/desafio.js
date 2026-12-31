@@ -35,7 +35,7 @@ export async function quantos(tipo) { const l = await lista(tipo); return { meus
 export async function abreDesafio(tipo, tela, aoFim, pos) {
   const { tab, painel } = tela, vez = tela.vez(), vivo = () => tela.vale(vez), T = TIPO[tipo]; painel.innerHTML = `<header><p class="sub">${T.nome}</p></header><p>Escolhendo a posição…</p>`; tab.aoJogar = null;
   const p = pos || await proxima(tipo); if (!vivo()) return; const e0 = est(tipo), elo = FORCAS[e0.nivel], g = jogo(p.fen), cor = g.turn(), us = [], sans = [];
-  let vidas = VIDAS, meus = 0, fim = false, ocupado = true, msg = '', cls = '', ult = null, antes = null, bons = 0, iguais = 0, w0 = null, w = null, comeco = false;
+  let vidas = VIDAS, meus = 0, fim = false, ocupado = true, msg = '', cls = '', ult = null, antes = null, bons = 0, iguais = 0, w0 = null, w = null, comeco = false, ajuda = false;
   tab.livre = false; tab.pre = tab.semDicas = tab.aoMarcar = null; tab.bloq = () => ocupado && !fim; tab.mostra(p.fen, { modo: 'normal', lado: cor, seco: true });
   const des = () => {
     if (!vivo()) return;
@@ -49,6 +49,7 @@ export async function abreDesafio(tipo, tela, aoFim, pos) {
   const falha = () => { if (vivo()) { ocupado = false; msg = 'O motor não respondeu. Tente o lance de novo.'; cls = 'mau'; des(); } };
   const acaba = (ok, tit, m) => {
     if (fim) return; fim = tit; tab.aoJogar = null; msg = m; cls = ok ? 'bom' : 'mau'; conta(ok); marca('desafio'); S.prefs['des:' + p.id] = { v: ok ? vidas : 0, t: Date.now() };
+    if (ajuda) { msg += ' Com ajuda: a força do motor não muda.'; salva('prefs'); return des(); }
     const e = est(tipo), seq = ok ? Math.max(0, e.seq) + 1 : Math.min(0, e.seq) - 1; let nivel = e.nivel; if (seq >= 2 && nivel < FORCAS.length - 1) { nivel++; msg += ` O motor sobe para ${nomeForca(nivel)}.`; } if (seq <= -2 && nivel > 0) { nivel--; msg += ` O motor desce para ${nomeForca(nivel)}.`; } grava(tipo, { v: e.v + (ok ? 1 : 0), nivel, seq: nivel !== e.nivel ? 0 : seq }); des();
   };
   const mede = async f => (await motor.analisa(f, { ms: 380 }));
@@ -72,6 +73,7 @@ export async function abreDesafio(tipo, tela, aoFim, pos) {
       if (g.isCheckmate()) return acaba(false, 'Mate do motor', 'Na análise, volte alguns lances e use “Ver ameaça”.'); if (g.isDraw()) return acaba(tipo === 'segurar', 'Empate', tipo === 'segurar' ? 'Era isso que a posição permitia.' : 'A vitória escapou.'); des(); await olha();
     } catch (er) { console.error(er); if (!vivo() || fim) return; if (g.turn() !== cor) { g.undo(); if (us.at(-1) === u) { us.pop(); sans.pop(); meus--; } ult = ant; tab.mostra(ini, { lado: cor, ult: ant, seco: true }); } else antes = null; falha(); }
   };
+  tela.motor?.({ livre: () => !!fim || ajuda, pronto: () => !!fim || !ocupado, usa: () => { ajuda = true; }, volta: () => { msg = 'Com ajuda: a força do motor não muda desta vez.'; cls = ''; des(); }, onde: () => ({ fen: p.fen, lances: us, k: fim ? 0 : us.length, lado: cor, titulo: T.nome }) });
   msg = 'O motor está avaliando…'; des(); try { await olha(); msg = ''; des(); } catch { if (vivo()) { msg = 'O motor não abriu. Recarregue o app.'; cls = 'mau'; des(); } }
 }
 
@@ -90,6 +92,7 @@ export function abrePartidaLivre(tela, aoFim, { fen = INI_FEN, us: feitos = [], 
   const checa = () => { if (!g.isGameOver()) return false; g.isCheckmate() ? acaba(g.turn() === cor ? 'Mate do motor' : 'Você deu mate', g.turn() !== cor) : acaba('Empate', null); return true; };
   const rival = async () => { ocupado = true; des(); try { const [a] = await Promise.all([motor.analisa(g.fen(), { ms: 500, ...(elo ? { elo } : {}) }), espera(450)]); if (!vivo() || fim) return; const m = joga(g, a.best); us.push(uci(m)); sans.push(m.san); guarda(); ver(true); ocupado = false; if (!checa()) { des(); tab.pinta(); } } catch { if (vivo()) { ocupado = false; msg = 'O motor não respondeu. A partida está guardada: saia e volte.'; cls = 'mau'; des(); } } };
   tab.destinos = c => ocupado || fim || g.turn() !== cor ? [] : legais(g)(c); tab.aoJogar = async (a, b) => { if (ocupado || fim || g.turn() !== cor) return; const u = await completaLance(tab, g, a, b); if (!u || !vivo()) return; const m = joga(g, u); us.push(u); sans.push(m.san); msg = ''; cls = ''; guarda(); ver(); if (!checa()) rival(); };
+  tela.motor?.({ livre: () => true, pronto: () => !!fim || !ocupado, onde: () => ({ fen, lances: us, k: us.length, lado: cor, titulo }) });
   aoTopo(); ver(); des(); if (!checa() && g.turn() !== cor) rival();
 }
 export const livrePendente = () => S.prefs.livre?.v || null;

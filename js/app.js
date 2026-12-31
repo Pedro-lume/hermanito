@@ -9,24 +9,33 @@ import { abreCegas, casasCalmo, NIVEIS, nivelSegue, proxCegas } from './cegas.js
 import { partidas, proximoErro, errosVencidos, acharErro, abreErro, abrePartida, derrotaPendente, marcaRevista, importa, buscaPerfil, perfil, contas, SITES, mesPGN, lichessPGN, consulta, temJogos, analisaErro, chaveErro, chance, TIPOS_ERRO } from './partidas.js';
 import { repertorio, proximaLinha, linhaVencida, sabida, abreLinha, desvios, nomeL } from './aberturas.js';
 import { abreTem } from './temtatica.js';
-import { abreAnalise } from './analise.js';
+import { abreAnalise, analisar } from './analise.js';
+import { telaProgresso, variacao } from './progresso.js';
 import { temContas, conta, confereDados, abreSessao, assume, guardaPara, saiDaConta, apagaConta, trocaSenha, sincronizaConta, aoVivoLigado } from './conta.js';
 import { tutoriais, viu, abreTutorial, comTutorial } from './tutorial.js';
 import { abreDesafio, abrePartidaLivre, livrePendente, abreEscalada, quantos, estado, mudaForca, nomeForca, FORCAS } from './desafio.js';
 import { modelos, feitaM, proximoModelo, abreModelo } from './modelo.js';
 import { conectado, conecta, desconecta, sincroniza, repo, LINK_CHAVE } from './nuvem.js';
 
-const painel = $('#painel'), tab = new Tabuleiro($('#tab')); let vez = 0, cont = 0, pilha = null;
+const painel = $('#painel'), tab = new Tabuleiro($('#tab')); let vez = 0, cont = 0, pilha = null, sf = null, sfT = 0;
 const menu = m => $('main').classList.toggle('menu', m); // nos menus do celular o tabuleiro fica pequeno
 const tela = {
-  tab, painel, vez: () => { menu(false); tab.aoMarcar = null; return vez = ++cont; }, vale: v => v === vez, emSessao: () => fluxo === 'hoje',
+  tab, painel, vez: () => { menu(false); tab.aoMarcar = null; sf = null; pintaSf(); return vez = ++cont; }, motor: s => { sf = s; pintaSf(); }, vale: v => v === vez, emSessao: () => fluxo === 'hoje',
   // Abre outra tela por cima (análise, tutorial) e, na volta, devolve o exercício exatamente como estava.
   desvio(abrir, depois) {
-    const P = { vez, ant: pilha, nos: [...painel.childNodes], y: scrollY, m: $('main').classList.contains('menu'), t: { aoJogar: tab.aoJogar, destinos: tab.destinos, bloq: tab.bloq, semDicas: tab.semDicas, livre: tab.livre, aoMarcar: tab.aoMarcar }, v: { modo: tab.modo, lado: tab.orient, ult: tab.ult, marcas: tab.marcas, setas: tab.ls || [], seco: true }, fen: tab.fen, cs: tab.cs.onclick }; pilha = P; tab.cs.onclick = null;
-    abrir(() => { if (pilha !== P) return; pilha = P.ant; vez = P.vez; painel.replaceChildren(...P.nos); tab.pre = null; Object.assign(tab, P.t); tab.cs.onclick = P.cs; tab.mostra(P.fen, P.v); menu(P.m); if (innerWidth < 860) scrollTo({ top: P.y }); depois?.(); });
+    const P = { vez, sf, ant: pilha, nos: [...painel.childNodes], y: scrollY, m: $('main').classList.contains('menu'), t: { aoJogar: tab.aoJogar, destinos: tab.destinos, bloq: tab.bloq, semDicas: tab.semDicas, livre: tab.livre, aoMarcar: tab.aoMarcar }, v: { modo: tab.modo, lado: tab.orient, ult: tab.ult, marcas: tab.marcas, setas: tab.ls || [], seco: true }, fen: tab.fen, cs: tab.cs.onclick }; pilha = P; tab.cs.onclick = null;
+    abrir(() => { if (pilha !== P) return; pilha = P.ant; vez = P.vez; sf = P.sf; pintaSf(); painel.replaceChildren(...P.nos); tab.pre = null; Object.assign(tab, P.t); tab.cs.onclick = P.cs; tab.mostra(P.fen, P.v); menu(P.m); if (innerWidth < 860) scrollTo({ top: P.y }); depois?.(); });
   },
   tutorial: (id, fim, sair) => abreTutorial(id, tela, fim, sair).catch(erro),
   sparring: (o, volta) => abrePartidaLivre(tela, volta, o)
+};
+// Stockfish em qualquer exercício: um toque abre a análise na posição do tabuleiro e, na volta, tudo está como estava.
+// Antes de terminar, a consulta conta como ajuda; por isso o primeiro toque avisa e o segundo abre.
+const pintaSf = (t = 'Stockfish', avisa) => { clearTimeout(sfT); const b = $('#motorb'); b.hidden = !sf; b.textContent = t; b.classList.toggle('avisa', !!avisa); b.disabled = false; if (t !== 'Stockfish') sfT = setTimeout(() => pintaSf(), 4000); };
+$('#motorb').onclick = async () => {
+  const s = sf, b = $('#motorb'); if (!s) return; const livre = s.livre(); if (!livre && !b.classList.contains('avisa')) return pintaSf(`Conta como ${s.custo || 'ajuda'}. Abrir?`, true);
+  pintaSf(); b.disabled = true; for (let i = 0; s.pronto && !s.pronto() && i < 60; i++) { await new Promise(r => setTimeout(r, 100)); if (sf !== s) return pintaSf(); } b.disabled = false; if (s.pronto && !s.pronto()) return pintaSf('Espere o lance do rival'); // no meio de um lance, abrir travaria o exercício
+  const o = s.onde?.() || { fen: tab.fen, lado: tab.orient, titulo: 'Posição da lição' }, p = o.fen.split(' ')[0]; if (!/k/.test(p) || !/K/.test(p)) return pintaSf('Sem reis: o motor não avalia'); const usou = !s.livre(); if (usou) s.usa(); analisar(tela, o, () => { if (usou) s.volta?.(); });
 };
 const topo = () => { if (innerWidth < 860) scrollTo({ top: 0 }); };
 const pref = (k, pad) => S.prefs[k]?.v ?? pad; const setPref = (k, v) => { S.prefs[k] = { v, t: Date.now() }; salva('prefs'); };
@@ -86,6 +95,11 @@ const TPL = () => {
 };
 const semana = () => { const d = new Date(); d.setHours(12); d.setDate(d.getDate() - (d.getDay() + 6) % 7); return [...Array(7)].map((_, i) => { const x = new Date(d); x.setDate(d.getDate() + i); return hoje(x); }); };
 const tpl = () => { const d = S.dias[hoje()]; if (d?.tpl !== undefined) return d.tpl; return semana().filter(x => x !== hoje() && S.dias[x]?.ok).length % 4; };
+// Sessão de 15 minutos: revisão curta, um ou dois erros seus e um bloco, que é o foco do dia. Vale meia sessão; duas no mesmo dia, ou uma rodada extra, completam.
+const curta = () => dur() === 15 && !extra();
+const curto = () => { const t = tpl(), i = inicial(), b = planoBase(); let x = t === 1 ? (i ? 'tatica' : par() ? 'aberturas' : 'cegas') : b[t === 0 && !par() ? 3 : 2]; if (BLOCOS[x].min > 9) x = 'finais'; const l = [...new Set(['revisao', t === 1 && i ? 'licao' : temJogos() ? 'erros' : 'tatica', x])]; return l.length < 3 ? [...l, 'finais'] : l; };
+const CURTO = (k, l) => { const longo = l.some(x => BLOCOS[x].min > 8 && x !== 'revisao'); return { revisao: { min: 4 }, erros: longo ? { meta: 1, min: 3, txt: () => 'Uma posição das suas partidas' } : { meta: 2, min: 5, txt: () => 'Duas posições das suas partidas' }, finais: { meta: 1, min: 5, txt: () => 'Uma posição da apostila' } }[k]; };
+const baseHoje = () => dur() === 15 ? curto() : planoBase();
 // Sessão de 60 minutos: os quatro blocos de sempre e, depois, outros até somar mais uns 30.
 const dur = () => S.dias[hoje()]?.dur ?? pref('dur', 30);
 const longos = base => { const l = []; let m = 0; for (const k of inicial() ? ['licao', 'finais', 'mates', 'tatica', 'desafio', 'aberturas', 'relampago', 'juizo'] : ['licao', 'desafio', 'finais', par() ? 'calculo' : 'ameacas', 'temtatica', 'aberturas', 'cegas', 'modelo', 'tatica', 'juizo']) if (!base.includes(k) && m < 28) { l.push(k); m += BLOCOS[k].min; } return l; };
@@ -97,12 +111,12 @@ const maisTreino = () => { const d = S.dias[hoje()] ??= {}; comeca(d); d.extra =
 const planoBase = () => focoHoje() ? comFoco(tpl()) : TPL()[tpl()];
 const comeca = d => { if (d.tpl === undefined) { const t = tpl(), f = focoDe(t); d.dur = dur(); d.tpl = t; d.foco = f; return true; } };
 const plano = () => extra() ? planoExtra(extra()) : planoDia();
-const planoDia = () => (b => dur() === 60 ? [...b, ...longos(b)] : b)(planoBase()).map(k => { const b = BLOCOS[k], nRev = k === 'revisao' ? Math.max(0, Math.min(revisoes().length, MAX_REV - feitoHoje('revisao'))) : 0, meta = k === 'revisao' ? feitoHoje('revisao') + nRev : b.meta, feito = Math.min(meta, feitoHoje(k === 'revisao' ? k : 'b:' + k)); return { k, ...b, chave: k === 'revisao' ? k : 'b:' + k, meta, feito, ok: feito >= meta, txt: b.txt(nRev) }; });
+const planoDia = () => (b => dur() === 60 ? [...b, ...longos(b)] : b)(baseHoje()).map((k, _, l) => { const c = dur() === 15, b = c ? { ...BLOCOS[k], ...CURTO(k, l) } : BLOCOS[k], nRev = k === 'revisao' ? Math.max(0, Math.min(revisoes().length, (c ? 4 : MAX_REV) - feitoHoje('revisao'))) : 0, meta = k === 'revisao' ? feitoHoje('revisao') + nRev : b.meta, feito = Math.min(meta, feitoHoje(k === 'revisao' ? k : 'b:' + k)); return { k, ...b, chave: k === 'revisao' ? k : 'b:' + k, meta, feito, ok: feito >= meta, txt: b.txt(nRev) }; });
 let fluxo = null;
 function segueSessao() {
   const d = S.dias[hoje()] ??= {}; if (comeca(d)) salva('dias');
-  if (!d.ok && planoDia().slice(0, planoBase().length).every(x => x.ok)) { d.ok = 1; salva('dias'); } // a semana conta a partir dos 30 minutos
-  const b = plano().find(x => !x.ok); if (!b) { const etapa = extra() + 1, nova = d.fim !== etapa; if (nova) { d.fim = etapa; salva('dias'); } fluxo = null; return nova ? resumoSessao() : abre('hoje'); }
+  const vale = dur() === 15 ? .5 : 1; if ((d.ok || 0) < vale && planoDia().slice(0, baseHoje().length).every(x => x.ok)) { d.ok = vale; salva('dias'); } // 30 minutos valem uma sessão; 15, meia
+  const b = plano().find(x => !x.ok); if (!b) { if (extra() && d.ok === .5) { d.ok = 1; salva('dias'); } const etapa = extra() + 1, nova = d.fim !== etapa; if (nova) { d.fim = etapa; salva('dias'); } fluxo = null; return nova ? resumoSessao() : abre('hoje'); }
   if (S.prefs.sessao?.v?.dia !== hoje()) setPref('sessao', { dia: hoje(), dom: ORDEM.filter(dominado).length, seq: S.prefs.seq?.max || 0, notas: Object.fromEntries(Object.keys(INICIO).map(m => [m, nota(m).r])) });
   fluxo = 'hoje'; const f = umaVez(() => { if (b.k !== 'revisao') marca(b.chave); segueSessao(); }); // só conta o que foi feito dentro da sessão
   topo(); selo(b);
@@ -131,17 +145,18 @@ async function revisa(f) {
   if (r.modo === 'cegas') return abreCegas('tatica', tela, fim, p); return abreProblema(r.modo, p, tela, { aoFim: fim, revisao: true, tipo: r.tipo || 'normal', titulo: TIT[r.modo] });
 }
 // Semanas seguidas com 4 sessões; a atual só conta quando fecha, e não quebra a sequência antes de acabar.
-const sessoesNaSemana = atras => { const d = new Date(); d.setHours(12); d.setDate(d.getDate() - (d.getDay() + 6) % 7 - 7 * atras); let n = 0; for (let i = 0; i < 7; i++) { if (S.dias[hoje(d)]?.ok) n++; d.setDate(d.getDate() + 1); } return n; };
+const sessoesNaSemana = atras => { const d = new Date(); d.setHours(12); d.setDate(d.getDate() - (d.getDay() + 6) % 7 - 7 * atras); let n = 0; for (let i = 0; i < 7; i++) { n += Math.min(1, S.dias[hoje(d)]?.ok || 0); d.setDate(d.getDate() + 1); } return n; };
+const meia = n => String(n).replace('.', ',');
 const semanasSeguidas = () => { let n = sessoesNaSemana(0) >= 4 ? 1 : 0; for (let i = 1; i < 200; i++) { const x = sessoesNaSemana(i); if (x >= 4) n++; else if (x < 2) break; } return n; }; // semana com 2 ou 3 sessões não soma, mas também não zera
 async function resumoSessao() {
   tela.vez(); selo(null); marcaNav('hoje'); const l = await json('finais'), px = l.find(p => p.id === proxFinal()); parado(px.fen); menu(true);
   const d = S.dias[hoje()] || {}, a = S.prefs.sessao?.v || {}, n = sessoesNaSemana(0), sq = semanasSeguidas(), dom = ORDEM.filter(dominado).length - (a.dom ?? 0), max = S.prefs.seq?.max || 0, tot = (d.certos || 0) + (d.erros || 0);
   const mud = Object.keys(INICIO).map(m => [m, nota(m).r - (a.notas?.[m] ?? nota(m).r)]).filter(x => x[1]);
-  painel.innerHTML = `<header><p class="sub">${extra() ? `Treino extra ${extra()} completo` : 'Sessão completa'}</p><h1>${n >= 4 ? 'Semana fechada' : `${n} de 4 na semana`}</h1></header>
+  painel.innerHTML = `<header><p class="sub">${extra() ? `Treino extra ${extra()} completo` : 'Sessão completa'}</p><h1>${n >= 4 ? 'Semana fechada' : `${meia(n)} de 4 na semana`}</h1></header>
     <section class="painelzinho"><div><b>${d.certos || 0}</b><span>acertos em ${tot}</span></div><div><b>${dom > 0 ? '+' + dom : ORDEM.filter(dominado).length}</b><span>${dom > 0 ? (dom > 1 ? 'finais dominados hoje' : 'final dominado hoje') : 'de 40 finais dominados'}</span></div><div><b>${sq}</b><span>${sq === 1 ? 'semana seguida' : 'semanas seguidas'}</span></div></section>
     ${mud.length ? `<h3>Notas de hoje</h3><ul class="mudou">${mud.map(([m, x]) => `<li><span>${TIT[m]}</span><b>${nota(m).r}</b><em class="${x > 0 ? 'sobe' : 'desce'}">${x > 0 ? '+' : '−'}${Math.abs(x)}</em></li>`).join('')}</ul>` : ''}
-    ${max > (a.seq || 0) && max > 2 ? `<p class="ideia"><b>Recorde:</b> ${max} acertos seguidos.</p>` : ''}<p class="prox">Próximo final: <b>${esc(px.nome)}</b>.</p><div class="acoes"><button class="pri" id="rs">Concluir</button><button id="rm">Continuar treinando</button></div>`;
-  $('#rs').onclick = () => abre('hoje'); $('#rm').onclick = maisTreino;
+    ${max > (a.seq || 0) && max > 2 ? `<p class="ideia"><b>Recorde:</b> ${max} acertos seguidos.</p>` : ''}<p class="prox">Próximo final: <b>${esc(px.nome)}</b>.</p><div class="acoes"><button class="pri" id="rs">Concluir</button><button id="rm">Continuar treinando</button><button id="rp">Progresso</button></div>`;
+  $('#rs').onclick = () => abre('hoje'); $('#rm').onclick = maisTreino; $('#rp').onclick = () => abre('progresso');
 }
 /* ---------- exame do grupo: cinco variações, uma tentativa, sem ajuda ---------- */
 const grupoPronto = l => l.every(x => S.finais[x.id]?.n);
@@ -190,7 +205,7 @@ async function aoVivo() {
 const chips = (nome, itens, v) => `<div class="chips" role="group">${itens.map(([k, t, n]) => `<button data-${nome}="${k}" aria-pressed="${String(k) === String(v)}">${esc(t)}${n ? ` <small>${n}</small>` : ''}</button>`).join('')}</div>`;
 const ligaChips = (nome, chave, f, conv = x => x) => painel.querySelectorAll(`[data-${nome}]`).forEach(b => b.onclick = () => { setPref(chave, conv(b.dataset[nome])); f(); });
 const blocoTemas = () => { const l = temasNota(), f = temasFracos(); return l.length < 5 ? '<p class="mini">Depois de uns 20 problemas de tática, os temas em que você mais falha aparecem aqui e passam a vir mais vezes.</p>' : f.length ? `<div class="indice">${f.map(x => `<button data-fr="${x.t}"><span>${TEMAS[x.t]}</span><small>nota ${x.r}, ${x.n} problemas</small></button>`).join('')}</div><p class="mini">São os seus mais fracos. Metade do treino misto vem deles, sem avisar. O melhor é ${TEMAS[l.at(-1).t].toLowerCase()}, com ${l.at(-1).r}.</p>` : '<p class="mini">Nenhum tema está bem abaixo da sua nota.</p>'; };
-const cartaoNota = m => `<p class="nota"><b>${nota(m).r}</b> sua nota${nota(m).n ? ` em ${nota(m).n} problemas` : ', ponto de partida'}</p>`;
+const cartaoNota = m => { const v = variacao(m, 7); setTimeout(() => { const b = $('#cn'); if (b) b.onclick = () => { setPref('prog', m); abre('progresso'); }; }); return `<p class="nota"><b>${nota(m).r}</b> sua nota${nota(m).n ? ` em ${nota(m).n} problemas` : ', ponto de partida'}${v ? `, <span class="${v > 0 ? 'sobe' : 'desce'}">${v > 0 ? '+' : '−'}${Math.abs(v)} em 7 dias</span>` : ''} <button id="cn" class="liga">Histórico</button></p>`; };
 
 const textoFoco = () => { const f = leFoco(); if (!f) return contas().length ? '' : '<p class="mini">Coloque o seu usuário do chess.com ou do Lichess no perfil: a semana passa a seguir os seus erros.</p>'; return `<p class="mini"><b>Semana ajustada a você.</b> Nas suas últimas ${f.j} partidas, o que mais custou: ${Object.entries(f.p).slice(0, 3).map(([k, v]) => `${AREAS[k]} (${v}%)`).join(', ')}. ${S.dias[hoje()]?.tpl !== undefined && !focoHoje() ? 'A partir da próxima sessão, isso ocupa' : 'Isso ocupa'} os blocos que variam na semana, marcados como seu foco.</p>`; };
 const recordes = () => { const x = [['Acertos seguidos', S.prefs.seq?.max], ['Relâmpago', S.cegas.relampago?.v], ['Ganha ou empata?', S.prefs['rec:juizo']?.v && S.prefs['rec:juizo'].v + ' de 8'], ['Tem tática ou não?', S.prefs['rec:tem']?.v && S.prefs['rec:tem'].v + ' de 8'], ['Cor das casas', S.cegas.casas?.v], ['Lances acompanhados às cegas', S.cegas.segue?.v]].filter(r => r[1]); return x.length ? `<h3>Recordes</h3><ul class="mudou">${x.map(([n, v]) => `<li><span>${n}</span><b>${v}</b></li>`).join('')}</ul>` : ''; };
@@ -255,26 +270,31 @@ const TELAS = {
     ajuda('aberturas'); const vai = x => { topo(); comTutorial('aberturas', tela, () => abreLinha(x, tela, () => abre('aberturas')).catch(erro)); }; $('#ap').onclick = () => vai(px); painel.querySelectorAll('[data-l]').forEach(b => b.onclick = () => vai(linhas.find(x => x.id === b.dataset.l))); painel.querySelectorAll('[data-d]').forEach(b => b.onclick = () => vai(linhas.find(x => x.id === dv[+b.dataset.d].id)));
   },
   async hoje() {
-    if (vagas() === null) await mede().catch(() => { }); const l = await json('finais'), pl = plano(), fo = extra() ? [] : blocosFoco(), feitos = pl.filter(b => b.ok).length, tudo = feitos === pl.length, px = l.find(p => p.id === proxFinal()), sem = semana(), dom = ORDEM.filter(dominado).length, nSem = sem.filter(d => S.dias[d]?.ok).length;
+    if (vagas() === null) await mede().catch(() => { }); const l = await json('finais'), pl = plano(), fo = extra() ? [] : blocosFoco(), feitos = pl.filter(b => b.ok).length, tudo = feitos === pl.length, px = l.find(p => p.id === proxFinal()), sem = semana(), dom = ORDEM.filter(dominado).length, nSem = sessoesNaSemana(0);
     parado(px.fen); visto = resumo(); const andou = pl.some(b => b.feito);
     painel.innerHTML = `<header><p class="sub">${new Date().toLocaleDateString('pt-BR', { weekday: 'long', day: 'numeric', month: 'long' })}</p><h1>${extra() ? `Treino extra ${extra()}${tudo ? ' completo' : ''}` : tudo ? 'Sessão completa' : `Sessão de ${dur()} minutos`}</h1></header>
-      ${tudo || extra() ? '' : chips('dur', [[30, '30 minutos'], [60, '60 minutos']], dur())}
+      ${tudo || extra() ? '' : chips('dur', [[15, '15 min'], [30, '30 min'], [60, '60 min']], dur())}
       <ol class="sessao">${pl.map(b => `<li class="${b.ok ? 'ok' : ''}"><i style="flex:${b.min}"></i><b>${b.nome}</b><span>${b.txt}${fo.includes(b.k) ? ' · <strong>seu foco</strong>' : ''}</span><em>${b.ok ? 'feito' : b.feito ? `${b.feito} de ${b.meta}` : b.min + ' min'}</em></li>`).join('')}</ol>
       <div class="acoes"><button class="pri" id="ir">${tudo ? 'Continuar treinando' : andou || extra() ? 'Continuar a sessão' : 'Começar'}</button>${tudo ? '<button id="mf">Só finais</button>' : ''}</div>${tudo ? '<p class="mini">Mais uns 15 minutos, com exercícios variados. Repita quantas vezes quiser.</p>' : ''}
       ${textoFoco()}
       <p class="prox">No tabuleiro: <b>${esc(px.nome)}</b>, seu próximo final.</p>
       <div class="degraus" id="hx"></div>
-      <section class="painelzinho"><div><b>${nSem}</b><span>de 4 sessões na semana</span></div><div><b>${semanasSeguidas()}</b><span>${semanasSeguidas() === 1 ? 'semana seguida' : 'semanas seguidas'}</span></div><div><b>${dom}</b><span>de 40 finais dominados</span></div></section>
-      <div class="semana" aria-label="Dias da semana">${sem.map((d, i) => `<span class="${S.dias[d]?.ok ? 'ok' : S.dias[d] && Object.keys(S.dias[d]).some(k => !['tpl', 'dur', 'foco'].includes(k)) ? 'meio' : ''}${d === hoje() ? ' hj' : ''}">${'STQQSSD'[i]}</span>`).join('')}</div>
-      <h3>Suas notas por habilidade</h3><div class="barras">${Object.keys(INICIO).map(m => { const n = nota(m); return `<div><span>${TIT[m]}</span><i><u style="width:${Math.max(4, Math.min(100, (n.r - 1000) / 15))}%"></u></i><b>${n.n ? n.r : '–'}</b></div>`; }).join('')}</div>
-      <p class="mini">Escala do Lichess, de 1000 a 2500. Costuma ficar acima da nota de partidas do chess.com.</p>
+      <section class="painelzinho"><div><b>${meia(nSem)}</b><span>de 4 sessões na semana</span></div><div><b>${semanasSeguidas()}</b><span>${semanasSeguidas() === 1 ? 'semana seguida' : 'semanas seguidas'}</span></div><div><b>${dom}</b><span>de 40 finais dominados</span></div></section>
+      <div class="semana" aria-label="Dias da semana">${sem.map((d, i) => `<span class="${S.dias[d]?.ok >= 1 ? 'ok' : S.dias[d] && Object.keys(S.dias[d]).some(k => !['tpl', 'dur', 'durT', 'foco'].includes(k)) ? 'meio' : ''}${d === hoje() ? ' hj' : ''}">${'STQQSSD'[i]}</span>`).join('')}</div>
+      <h3>Suas notas por habilidade</h3><div class="barras notas">${Object.keys(INICIO).map(m => { const n = nota(m); const v = variacao(m, 7); return `<button data-pr="${m}"><span>${TIT[m]}</span><i><u style="width:${Math.max(4, Math.min(100, (n.r - 1000) / 15))}%"></u></i><b>${n.n ? n.r : '–'}</b><em class="${v > 0 ? 'sobe' : v < 0 ? 'desce' : ''}">${v ? (v > 0 ? '+' : '−') + Math.abs(v) : ''}</em></button>`; }).join('')}</div><div class="linha-b"><button id="vpr">Ver progresso e histórico</button></div>
+      <p class="mini">Ao lado, a mudança em 7 dias. Escala dos problemas do Lichess: não compare com o seu rating de partidas.</p>
       ${recordes()}
-      <details><summary>Como funciona e créditos (versão 14)</summary><p><b>Nível.</b> Não há faixa: cada habilidade tem a própria nota, que muda a cada problema. O ponto de partida sai da sua nota de partidas, que o app acompanha sozinho. O tamanho das linhas de cálculo e dos mates sobe com a nota, e a força do Stockfish sobe a cada duas vitórias.</p><p>Um final conta como dominado após três acertos limpos em dias diferentes. Se você já o conhece, toque em “Já sei: testar sem ajuda”: acertando de primeira, vale dois. O primeiro é na posição clássica; os seguintes, em variações. Acertos voltam em 2, 6, 15, 40 e 90 dias; erros, no dia seguinte.</p><p>Problemas errados voltam em 3 dias e, se você acertar, em 14. Os seus próprios erros voltam em 3, 14 e 45 dias. A sequência soma semanas com 4 sessões; com 2 ou 3 ela fica protegida. Cada dia vale no máximo uma sessão, que conta a partir dos 30 minutos; o treino extra não tem limite.</p><p>Finais com até cinco peças são julgados por tabelas exatas Syzygy; os demais, pelo Stockfish. O progresso fica guardado no aparelho${temContas ? ' e, com uma conta, também no servidor, onde só você tem acesso' : ''}.</p><p>Problemas: base pública do Lichess (CC0). Aberturas: lichess-org/chess-openings (CC0). Motor: <a href="https://github.com/nmrugg/stockfish.js" target="_blank" rel="noopener">Stockfish.js 19</a> (<a href="licencas/stockfish-GPL3.txt" target="_blank">GPL 3</a>). Tabelas: gerador de Ronald de Man, leitura por <a href="https://github.com/jdart1/Fathom" target="_blank" rel="noopener">Fathom</a> (MIT). Regras: chess.js (BSD). Peças: Colin M. L. Burnett (BSD).</p></details>`;
+      <details><summary>Como funciona e créditos (versão 15)</summary><p><b>Nível.</b> Não há faixa: cada habilidade tem a própria nota, que muda a cada problema. O ponto de partida sai da sua nota de partidas, que o app acompanha sozinho. O tamanho das linhas de cálculo e dos mates sobe com a nota, e a força do Stockfish sobe a cada duas vitórias.</p><p>Um final conta como dominado após três acertos limpos em dias diferentes. Se você já o conhece, toque em “Já sei: testar sem ajuda”: acertando de primeira, vale dois. O primeiro é na posição clássica; os seguintes, em variações. Acertos voltam em 2, 6, 15, 40 e 90 dias; erros, no dia seguinte.</p><p>Problemas errados voltam em 3 dias e, se você acertar, em 14. Os seus próprios erros voltam em 3, 14 e 45 dias. A sequência soma semanas com 4 sessões; com 2 ou 3 ela fica protegida. Uma sessão de 30 minutos vale uma; a de 15 vale meia, e uma rodada extra no mesmo dia completa a outra metade. Cada dia vale no máximo uma.</p><p>Finais com até cinco peças são julgados por tabelas exatas Syzygy; os demais, pelo Stockfish. O progresso fica guardado no aparelho${temContas ? ' e, com uma conta, também no servidor, onde só você tem acesso' : ''}.</p><p>Problemas: base pública do Lichess (CC0). Aberturas: lichess-org/chess-openings (CC0). Motor: <a href="https://github.com/nmrugg/stockfish.js" target="_blank" rel="noopener">Stockfish.js 19</a> (<a href="licencas/stockfish-GPL3.txt" target="_blank">GPL 3</a>). Tabelas: gerador de Ronald de Man, leitura por <a href="https://github.com/jdart1/Fathom" target="_blank" rel="noopener">Fathom</a> (MIT). Regras: chess.js (BSD). Peças: Colin M. L. Burnett (BSD).</p></details>`;
     painel.insertAdjacentHTML('beforeend', BASE + (APP && (!temContas || conectado()) ? '<details id="nuvem"><summary>Sincronizar entre aparelhos</summary><div id="nv"></div></details>' : '') + `<details id="levar"><summary>Levar meu progresso para outro aparelho</summary><p>${APP ? 'Copie o código de um aparelho e cole no outro.' : 'Copie este código e cole no aplicativo.'} Os dois progressos se juntam, sem apagar nada.</p><div class="linha-b"><button id="lvc">Copiar meu código</button></div><label class="campo">Colar um código<textarea id="lvt" rows="3"></textarea></label><div class="linha-b"><button id="lvi">Juntar</button></div><div class="msg" id="lvm" role="status"></div></details>`);
     pintaNuvem(); pintaExtras(); const lm = (t, ok) => { const m = $('#lvm'); m.textContent = t; m.className = 'msg ' + (ok ? 'bom' : 'mau'); }; $('#lvc').onclick = async () => { const c = levaProgresso(); try { await navigator.clipboard.writeText(c); lm('Copiado.', 1); } catch { $('#lvt').value = c; $('#lvt').select(); lm('Selecionei o código no campo: copie dali.', 1); } }; $('#lvi').onclick = () => { try { trazProgresso($('#lvt').value); TELAS.hoje().then(() => { menu(true); $('#levar').open = true; lm('Progresso reunido.', 1); }); } catch (e) { lm(e.message); } };
     partidas().then(l => { const n = l.filter(p => p.d > maisDias(-4) && p.mom.some(m => !S.erros[chaveErro(p, m)])); if (n.length && $('#ir')) $('.sessao').insertAdjacentHTML('afterend', `<p class="aviso"><b>${n.length} partida${n.length > 1 ? 's recentes' : ' recente'}</b> com erros ainda não revistos. ${n.length > 1 ? 'Elas entram' : 'Ela entra'} primeiro em “Seus erros”.</p>`); }).catch(() => { });
-    $('#ir').onclick = () => tudo ? maisTreino() : segueSessao(); const mf = $('#mf'); if (mf) mf.onclick = () => abreSecaoFinal(proxFinal());
-    painel.querySelectorAll('[data-dur]').forEach(b => b.onclick = () => { const n = +b.dataset.dur, d = S.dias[hoje()]; setPref('dur', n); if (d?.tpl !== undefined) { d.dur = n; salva('dias'); } TELAS.hoje().then(() => menu(true)); });
+    painel.querySelectorAll('[data-pr]').forEach(b => b.onclick = () => { setPref('prog', b.dataset.pr); abre('progresso'); }); $('#vpr').onclick = () => abre('progresso'); $('#ir').onclick = () => tudo ? maisTreino() : segueSessao(); const mf = $('#mf'); if (mf) mf.onclick = () => abreSecaoFinal(proxFinal());
+    painel.querySelectorAll('[data-dur]').forEach(b => b.onclick = () => { const n = +b.dataset.dur, d = S.dias[hoje()]; setPref('dur', n); if (d?.tpl !== undefined) { d.dur = n; d.durT = Date.now(); salva('dias'); } TELAS.hoje().then(() => menu(true)); });
+  },
+  async progresso() {
+    const nomes = { ...TIT, partidas: 'Partidas' }, sel = nomes[pref('prog', 'tatica')] ? pref('prog', 'tatica') : 'tatica'; parado('6k1/5ppp/8/8/8/8/5PPP/3R2K1 w - - 0 1', 'w');
+    const t = await telaProgresso(sel, nomes, innerWidth < 860 ? innerWidth - 32 : 560); painel.innerHTML = `<header><h1>Seu progresso</h1><p class="sub">A nota de cada habilidade, dia a dia.</p></header>${chips('pg', Object.entries(nomes), sel)}<h2 class="pgt">${sel === 'partidas' ? 'Partidas' : nomes[sel]}</h2>${t.html}`;
+    t.liga(painel); ligaChips('pg', 'prog', () => { const y = scrollY; TELAS.progresso().then(() => { menu(true); scrollTo({ top: y }); }); });
   },
   async finais() {
     const l = await json('finais'), px = proxFinal(), p = l.find(x => x.id === px); parado(p.fen); let gr = '';
@@ -395,7 +415,7 @@ Object.assign(TELAS, {
 // Chegaram partidas novas: redesenha só se a tela estiver parada.
 const aposBusca = async n => { try { const a = await acompanhaNota(), b = await mede(); if (a) est(); n = n || a || b; } catch (e) { console.error(e); } if (n && !fluxo && ((atual === 'partidas' && ($('#pe') || $('#sp'))) || (atual === 'hoje' && $('#ir')))) TELAS[atual]().then(() => menu(true)); };
 const abreSecaoFinal = id => { topo(); selo(null); marcaNav('finais'); return abreFinal(id, tela, () => abreSecaoFinal(proxFinal())); };
-let atual = 'hoje'; const marcaNav = t0 => { const t = { calculo: 'tatica', mates: 'tatica', analise: 'partidas', tutoriais: 'hoje', usuarios: 'hoje' }[t0] || t0; return document.querySelectorAll('nav a').forEach(a => a.getAttribute('href') === '#' + t ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')); };
+let atual = 'hoje'; const marcaNav = t0 => { const t = { calculo: 'tatica', mates: 'tatica', analise: 'partidas', tutoriais: 'hoje', usuarios: 'hoje', progresso: 'hoje' }[t0] || t0; return document.querySelectorAll('nav a').forEach(a => a.getAttribute('href') === '#' + t ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')); };
 let falta = APP && !quem() && !conectado() && !conta(); // sem perfil: primeiro diz quem treina. Aparelho já sincronizado recebe o perfil do repositório
 export async function abre(t) { atual = falta ? 'usuarios' : TELAS[t] ? t : 'hoje'; fluxo = null; pilha = null; tab.cs.onclick = null; tela.vez(); selo(null); marcaNav(atual); tab.livre = false; tab.semDicas = tab.bloq = tab.pre = null; try { await TELAS[atual](); menu(atual !== 'analise'); } catch (e) { erro(e); } fotoV = foto(); topo(); }
 document.querySelectorAll('nav a').forEach(a => a.onclick = e => { e.preventDefault(); const t = a.getAttribute('href').slice(1); try { history.replaceState(null, '', '#' + t); } catch { } abre(t); });

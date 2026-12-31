@@ -73,4 +73,4 @@ export function leTexto(t) {
   const g = new Chess(); g.loadPgn(t); const h = g.history({ verbose: true }); if (!h.length) throw Error('vazio'); return { ini: completa(h[0].before), us: h.map(uci), k: 0 };
 }
 // Botão "Analisar" no fim dos exercícios: abre por cima e devolve a tela como estava.
-export const analisar = (tela, o) => tela.desvio(volta => abreAnalise(tela, { ...o, sair: ['Voltar', volta] }));
+export const analisar = (tela, o, depois) => tela.desvio(volta => abreAnalise(tela, { ...o, sair: ['Voltar', volta] }), depois);

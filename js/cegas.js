@@ -1,5 +1,5 @@
 // Às cegas: do tabuleiro mental (cores, rotas) à partida inteira sem ver as peças.
-import { $, esc, fig, jogo, uci, joga, legais, completaLance, csv, motor, S, salva, marca, nota, pontua, agenda, espera, aoTopo, fala, temVoz, sanFalado, COLS, CASAS, NOME, Chess } from './nucleo.js';
+import { $, esc, fig, jogo, uci, joga, legais, completaLance, csv, motor, S, salva, marca, nota, pontua, placarNota, agenda, espera, aoTopo, fala, temVoz, sanFalado, COLS, CASAS, NOME, Chess } from './nucleo.js';
 import { analisar } from './analise.js';
 import { abreAlcance } from './alcance.js';
 import { escolhe, lancesMeus, achar } from './problemas.js';
@@ -136,7 +136,8 @@ async function tatica(tela, aoFim, pronto) {
       sans.push(m.san); i++; if (i >= seq.length || g.isCheckmate()) return fecha(); sans.push(joga(g, seq[i++]).san); des('Certo. Continue.', 'bom');
     }, a => { const x = $('.lances', painel); x.innerHTML = `${sans.map(s => fig(esc(s))).join(' ')} <b>${parc(a)}</b>`; });
   };
-  const fecha = () => { fim = true; const h = jogo(ini); sans.length = 0; let u; for (u of seq.slice(1)) { const m = joga(h, u); if (!m) break; sans.push(m.san); } const d = pontua('cegas', p.rating, limpo ? (espiou ? .5 : 1) : 0); S.vistos.cegas = [...(S.vistos.cegas || []), p.id].slice(-600); salva('vistos'); marca('cegas'); agenda('cegas:' + p.id, { modo: 'cegas', id: p.id }, limpo && !espiou); const m1 = seq[1]; tab.mostra(ini, { modo: 'normal', seco: true, setas: [[m1.slice(0, 2), m1.slice(2, 4), 'ok']] }); des(`Problema ${p.rating} · sua nota ${nota('cegas').r} (${d >= 0 ? '+' : '−'}${Math.abs(d)})${espiou ? ` · ${espiou} espiada${espiou > 1 ? 's' : ''}` : ''}`, limpo ? 'bom' : 'mau'); };
+  const fecha = () => { fim = true; const h = jogo(ini); sans.length = 0; let u; for (u of seq.slice(1)) { const m = joga(h, u); if (!m) break; sans.push(m.san); } const d = pontua('cegas', p.rating, limpo ? (espiou ? .5 : 1) : 0); S.vistos.cegas = [...(S.vistos.cegas || []), p.id].slice(-600); salva('vistos'); marca('cegas'); agenda('cegas:' + p.id, { modo: 'cegas', id: p.id }, limpo && !espiou); const m1 = seq[1]; tab.mostra(ini, { modo: 'normal', seco: true, setas: [[m1.slice(0, 2), m1.slice(2, 4), 'ok']] }); des(placarNota('cegas', d, `Problema ${p.rating}: você tinha ${pontua.esp}% de chance.${espiou ? ` Com ${espiou} espiada${espiou > 1 ? 's' : ''}.` : ''}`), limpo ? 'bom' : 'mau'); };
+  tela.motor?.({ custo: 'erro', livre: () => fim || !limpo, pronto: () => !vendo, usa: () => { limpo = false; }, volta: () => des('Com o Stockfish, este conta como erro. Termine a linha.', 'mau'), onde: () => ({ fen: ini, lances: seq.slice(1, fim ? undefined : i), k: fim ? 0 : i - 1, lado, titulo: `Problema ${p.rating}` }) });
   des('Escolha a peça e a casa de destino, ou a origem e o destino. Toque no tabuleiro para espiar 3 s; com espiada, o acerto vale metade.');
 }
 /* 5. partida às cegas */
@@ -161,6 +162,7 @@ async function partida(tela, aoFim) {
     const checa = () => { if (!g.isGameOver()) return false; acaba(g.isCheckmate() ? (g.turn() === cfg.cor ? 'Mate do motor' : 'Mate. Você ganhou') : 'Empate'); return true; };
     const rival = async () => { ocupado = true; des('O motor pensa…'); try { const a = await motor.analisa(g.fen(), { ms: 500, elo }); if (!tela.vale(vez) || fim) return; joga(g, a.best); guarda(); ver(); ocupado = false; if (!checa()) des(g.inCheck() ? 'Xeque.' : 'Toque na casa de origem e na de destino.'); } catch { ocupado = false; des('O motor não respondeu. Recarregue a página: a partida está guardada.', 'mau'); } };
     tab.livre = true; tab.destinos = () => []; tab.aoJogar = async (a, b) => { if (ocupado || fim) return; const u = await completaLance(tab, g, a, b); if (!u) return des(`${a}–${b} não é possível.`, 'mau'); joga(g, u); guarda(); ver(); if (!checa()) rival(); };
+    tela.motor?.({ livre: () => fim, pronto: () => fim || !ocupado, usa: () => { espiou++; guarda(); }, volta: () => { ver(); des('A consulta contou como espiada.'); }, onde: () => ({ fen: new Chess().fen(), lances: g.history({ verbose: true }).map(uci), k: g.history().length, lado: cfg.cor, titulo: 'Partida às cegas' }) });
     ver(); des('Toque na casa de origem e na de destino.'); if (g.turn() !== cfg.cor) rival();
   };
 }

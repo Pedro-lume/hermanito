@@ -27,6 +27,7 @@ export async function abreLicao(info, tela) {
     if (escuro) return tab.mostra(VAZIO, { modo: 'oculto', lado }); tab.mostra(g.fen(), { lado, modo: 'normal', seco: true, ult: m && [m.from, m.to], ...(sans.length > comum ? {} : extra) }); acende(comum - 1);
     for (let k = comum; k < sans.length; k++) { await espera(k === comum ? PASSO + 250 : PASSO); if (!vivo() || r !== rodada) return; m = g.move(sans[k]); tab.mostra(g.fen(), { lado, ult: [m.from, m.to], ...(k === sans.length - 1 ? extra : {}) }); acende(k); }
   };
+  tela.motor?.({ livre: () => true }); // sem onde(): vale a posição que está no tabuleiro
   mostra();
 }
 export async function teoriaFinal(pos, tela, fim, sair) {

@@ -87,6 +87,7 @@ export async function abreErro(p, m, tela, { aoFim, revisao, sub } = {}) {
     msg = u === m.u ? `${fig(esc(x.san))} foi o que você jogou na partida.` : `${fig(esc(x.san))} não resolve.`; cls = 'mau'; des();
     if (tent >= 2) return fecha(); msg += ' Mais uma tentativa: comece pelas ameaças do rival.'; des(); ocupado = true; await espera(650); if (!vivo()) return; ocupado = false; tab.mostra(m.fen, { lado: cor, seco: true, marcas: { [para]: 'ruim' } });
   };
+  tela.motor?.({ livre: () => fim || tent > 0, pronto: () => fim || !ocupado, usa: () => { tent = 1; }, volta: () => { msg = 'Com o Stockfish, este volta em 3 dias.'; cls = 'mau'; des(); }, onde: () => ({ fen: m.fen, lances: fim ? (aba === 'pv' ? m.pv : [m.u, ...m.ref]) : [], k: fim ? passo : 0, lado: cor, titulo: `Contra ${p.adv}, lance ${+m.fen.split(' ')[5]}` }) });
   des(); tab.pinta();
 }
 
@@ -94,7 +95,7 @@ export async function abreErro(p, m, tela, { aoFim, revisao, sub } = {}) {
 export async function abrePartida(p, tela, sair, { palpite } = {}) {
   const { tab, painel } = tela, vez = tela.vez(), us = p.mv.split(' '), g = new Chess(), f = [{ fen: g.fen() }], sans = []; tab.aoJogar = null; tab.livre = false;
   for (const u of us) { const m = joga(g, u); if (!m) break; sans.push(m.san); f.push({ fen: g.fen(), ult: [m.from, m.to] }); }
-  let i = 0, fase = palpite ? 'palpite' : 'livre', msg = ''; const mom = new Set(p.mom.map(m => m.k)), W = p.ev.map(cp => p.cor === 'w' ? chance(cp) : 100 - chance(cp));
+  let i = 0, fase = palpite ? 'palpite' : 'livre', msg = '', aj = false; const mom = new Set(p.mom.map(m => m.k)), W = p.ev.map(cp => p.cor === 'w' ? chance(cp) : 100 - chance(cp));
   let pior = 0, queda = 0; for (let k = 0; k < sans.length; k++) if ((k % 2 === 0) === (p.cor === 'w') && W[k] - W[k + 1] > queda) { queda = W[k] - W[k + 1]; pior = k; }
   const nl = k => `${(k >> 1) + 1}${k % 2 ? '...' : '.'} ${fig(esc(sans[k]))}`;
   const des = () => {
@@ -105,12 +106,13 @@ export async function abrePartida(p, tela, sair, { palpite } = {}) {
       <div><p class="lances corre">${sans.map((s, k) => `${k % 2 ? '' : `<b>${k / 2 + 1}.</b> `}<button class="ln${k + 1 === i ? ' on' : ''}${fase === 'livre' && mom.has(k) ? ' err' : ''}" data-k="${k + 1}">${fig(esc(s))}</button>`).join(' ')}</p></div>
       <div class="acoes">${fase === 'palpite' ? `<button class="pri" id="pv" ${i && ((i - 1) % 2 === 0) === (p.cor === 'w') ? '' : 'disabled'}>${i && ((i - 1) % 2 === 0) === (p.cor === 'w') ? `Virou em ${nl(i - 1)}` : 'Pare num lance seu'}</button>` : `<button class="pri" id="ptr" ${p.mom.length ? '' : 'disabled'}>${p.mom.length ? `Treinar ${p.mom.length === 1 ? 'o erro' : `os ${p.mom.length} erros`} desta partida` : 'Nenhum erro grave'}</button>`}${fase === 'livre' ? '<button id="pan">Analisar</button>' : ''}<button id="px">${sair[0]}</button></div>`;
     painel.querySelectorAll('[data-k]').forEach(b => b.onclick = () => vai(+b.dataset.k)); const c = (q, h) => { const x = $(q, painel); if (x) x.onclick = h; }; c('#px', () => sair[1](false)); c('#pan', () => analisar(tela, { fen: INI_FEN, lances: us, k: i, lado: p.cor, titulo: `Contra ${p.adv}` }));
-    c('#pv', () => { const k = i - 1, perto = Math.abs(k - pior) <= 3; conta(perto); fase = 'livre'; msg = queda < 10 ? 'Nenhum lance seu foi decisivo sozinho: a posição piorou aos poucos.' : k === pior ? `Na mosca: ${nl(pior)} custou ${Math.round(queda)} pontos de chance.` : `O lance mais caro foi ${nl(pior)}: ${Math.round(queda)} pontos de chance. ${perto ? 'Você chegou perto.' : `O seu palpite, ${nl(k)}, custou ${Math.max(0, Math.round(W[k] - W[k + 1]))}.`}`; vai(pior + 1); });
+    c('#pv', () => { const k = i - 1, perto = Math.abs(k - pior) <= 3; conta(perto && !aj); fase = 'livre'; msg = queda < 10 ? 'Nenhum lance seu foi decisivo sozinho: a posição piorou aos poucos.' : k === pior ? `Na mosca: ${nl(pior)} custou ${Math.round(queda)} pontos de chance.` : `O lance mais caro foi ${nl(pior)}: ${Math.round(queda)} pontos de chance. ${perto ? 'Você chegou perto.' : `O seu palpite, ${nl(k)}, custou ${Math.max(0, Math.round(W[k] - W[k + 1]))}.`}`; vai(pior + 1); });
     c('#ptr', () => { let n = 0; const roda = () => { if (n >= p.mom.length) return sair[1](true); const m = p.mom[n++]; aoTopo(); abreErro(p, m, tela, { aoFim: roda, sub: `Erro ${n} de ${p.mom.length}` }); }; roda(); });
     const on = $('.ln.on', painel), cx = $('.corre', painel); if (on) cx.scrollTop = on.offsetTop - cx.offsetTop - 40;
   };
   const vai = k => { i = Math.max(0, Math.min(sans.length, k)); tab.mostra(f[i].fen, { modo: 'normal', lado: p.cor, ult: f[i].ult }); des(); };
-  tela.vale(vez); vai(palpite ? 0 : i);
+  tela.motor?.({ livre: () => fase === 'livre' || aj, usa: () => { aj = true; }, onde: () => ({ fen: INI_FEN, lances: us, k: i, lado: p.cor, titulo: `Contra ${p.adv}` }) });
+  vai(palpite ? 0 : i);
 }
 // A derrota mais recente ainda não revista
 export async function derrotaPendente() { const l = (await partidas()).filter(p => p.res === 0 && p.mv.split(' ').length > 30); return l.find(p => !S.prefs['revi:' + p.id]) || l[0] || null; }

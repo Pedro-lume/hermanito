@@ -16,18 +16,18 @@ export async function abreJuizo(tela, aoFim) {
   const us = {}, g1 = 3 + (Math.random() * 3 | 0), pos = baralha([...pega(p => p.res !== '=', g1, us), ...pega(p => p.res === '=', RODADA - g1, us)]).map(p => {
     let { fen, res } = p; if (Math.random() < .5) fen = espelha(fen); if (Math.random() < .5) { fen = trocaCores(fen); res = res === 'w' ? 'b' : res === 'b' ? 'w' : '='; } return { ...p, fen, res };
   });
-  let i = 0, certos = 0; const erradas = [];
+  let i = 0, certos = 0, aj = false, dito = false; const erradas = [], alvo = v => { dito = v; tela.motor?.({ livre: () => dito || aj, usa: () => { aj = true; }, onde: () => ({ fen: pos[i].fen, lado: 'w', titulo: 'Ganha ou empata?' }) }); };
   const pergunta = () => {
-    aoTopo(); const p = pos[i], g = jogo(p.fen), m = { w: 0, b: 0 }; g.board().flat().forEach(x => x && (m[x.color] += VAL[x.type])); const lados = m.w === m.b ? ['w', 'b'] : [m.w > m.b ? 'w' : 'b'], N = { w: 'Brancas ganham', b: 'Pretas ganham', '=': 'Empate' }, op = lados.length === 2 ? ['w', '=', 'b'] : [lados[0], '='];
-    tab.mostra(p.fen, { lado: 'w', modo: 'normal', seco: true });
+    aoTopo(); aj = false; const p = pos[i], g = jogo(p.fen), m = { w: 0, b: 0 }; g.board().flat().forEach(x => x && (m[x.color] += VAL[x.type])); const lados = m.w === m.b ? ['w', 'b'] : [m.w > m.b ? 'w' : 'b'], N = { w: 'Brancas ganham', b: 'Pretas ganham', '=': 'Empate' }, op = lados.length === 2 ? ['w', '=', 'b'] : [lados[0], '='];
+    tab.mostra(p.fen, { lado: 'w', modo: 'normal', seco: true }); alvo(false);
     painel.innerHTML = `<header><p class="sub">Ganha ou empata? · ${i + 1} de ${pos.length}</p><p class="pede"><b>Jogam as ${g.turn() === 'w' ? 'brancas' : 'pretas'}.</b> Com o melhor jogo dos dois lados, qual é o resultado?</p></header><div class="acoes largas">${op.map(o => `<button data-o="${o}">${N[o]}</button>`).join('')}</div>`;
     painel.querySelectorAll('[data-o]').forEach(b => b.onclick = () => responde(p, b.dataset.o, N));
   };
   const responde = (p, o, N) => {
-    const ok = o === p.res, f = finais.find(x => x.id === p.final), k = mantem(p.fen); if (ok) certos++; else erradas.push(p); conta(ok);
+    const ok = o === p.res, f = finais.find(x => x.id === p.final), k = mantem(p.fen), vale = ok && !aj; dito = true; if (vale) certos++; else if (!ok) erradas.push(p); conta(vale);
     // Quando poucos lances seguram o resultado, mostra quais são.
     const chave = k && k.length <= 3 && k.length < jogo(p.fen).moves().length ? k : null; tab.mostra(p.fen, { seco: true, setas: (chave || []).map(m => [m.from, m.to, 'ok']) });
-    painel.innerHTML = `<header><p class="sub">Ganha ou empata? · ${i + 1} de ${pos.length}</p><h2>${N[p.res]}</h2></header><div class="msg ${ok ? 'bom' : 'mau'}" role="status">${ok ? 'Certo.' : `Você disse: ${N[o].toLowerCase()}.`}${chave ? ` ${chave.length === 1 ? 'Só um lance mantém' : 'Só estes lances mantêm'}: ${chave.map(m => fig(esc(m.san))).join(', ')}.` : ''}</div>
+    painel.innerHTML = `<header><p class="sub">Ganha ou empata? · ${i + 1} de ${pos.length}</p><h2>${N[p.res]}</h2></header><div class="msg ${ok ? 'bom' : 'mau'}" role="status">${ok ? aj ? 'Certo, com ajuda: não soma.' : 'Certo.' : `Você disse: ${N[o].toLowerCase()}.`}${chave ? ` ${chave.length === 1 ? 'Só um lance mantém' : 'Só estes lances mantêm'}: ${chave.map(m => fig(esc(m.san))).join(', ')}.` : ''}</div>
       <p class="ideia"><b>${esc(f.nome)}.</b> ${texto(teoria.finais[p.final].regra)}</p><div class="acoes"><button class="pri" id="jp">${i + 1 < pos.length ? 'Próxima' : 'Ver resultado'}</button><button id="jt">Teoria</button><button id="jan">Analisar</button></div>`; $('#jan', painel).onclick = () => analisar(tela, { fen: p.fen, lado: 'w', titulo: f.nome });
     const segue = () => { i++; i < pos.length ? pergunta() : fecha(); };
     $('#jp', painel).onclick = segue; $('#jt', painel).onclick = () => teoriaFinal(f, sub, ['Voltar às posições', segue], ['Voltar às posições', segue]);

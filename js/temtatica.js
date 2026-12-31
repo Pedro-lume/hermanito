@@ -10,7 +10,7 @@ export async function abreTem(tela, aoFim) {
   for (let i = 0; i < nt * 3 && its.length < N; i++) { const p = await escolhe('tatica', q => lancesMeus(q) <= 3 && !/endgame|mateIn1/.test(q.temas), -100); if (p && !its.some(y => y.x.id === p.id)) its.push({ t: 'golpe', x: p }); } if (!vivo()) return;
   const q = baralha(its); let i = 0, ok = 0, falso = 0, perdeu = 0; tab.bloq = tab.pre = tab.semDicas = null; tab.livre = false;
   const pergunta = async () => {
-    aoTopo(); if (i >= q.length) return resumo(); const { t, x } = q[i], golpe = t === 'golpe', seq = golpe ? x.lances.split(' ') : [], g = jogo(x.fen), m0 = joga(g, golpe ? seq[0] : x.antes); const ini = g.fen(), lado = g.turn(); let fase = 'diz', msg = '', cls = '', expl = '', passos = null;
+    aoTopo(); if (i >= q.length) return resumo(); const { t, x } = q[i], golpe = t === 'golpe', seq = golpe ? x.lances.split(' ') : [], g = jogo(x.fen), m0 = joga(g, golpe ? seq[0] : x.antes); const ini = g.fen(), lado = g.turn(); let fase = 'diz', msg = '', cls = '', expl = '', passos = null, aj = false;
     tab.aoJogar = null; tab.destinos = legais(g); tab.mostra(ini, { modo: 'normal', lado, ult: m0 ? [m0.from, m0.to] : null, seco: true });
     const des = () => {
       if (!vivo()) return; painel.innerHTML = `<header><p class="sub">Tem tática ou não? · ${i + 1} de ${q.length}</p>${fase === 'fim' ? `<h2>${golpe ? 'Tinha golpe' : 'Não tinha golpe'}</h2>` : `<p class="pede"><b>Jogam as ${lado === 'w' ? 'brancas' : 'pretas'}.</b> ${fase === 'diz' ? 'Existe um lance que ganha algo à força?' : 'Então jogue o golpe.'}</p>`}</header><div class="msg ${cls}" role="status">${msg}</div>${fase === 'fim' ? `<div class="bloco"><p class="licao">${expl}</p></div>` : ''}
@@ -20,13 +20,13 @@ export async function abreTem(tela, aoFim) {
     const roda = async () => { const h = jogo(passos.fen); tab.mostra(passos.fen, { lado, seco: true }); for (const u of passos.us) { await espera(650); if (!vivo() || fase !== 'fim') return; const m = joga(h, u); if (!m) return; tab.mostra(h.fen(), { lado, ult: [m.from, m.to] }); } };
     const sans = (fen, us) => { const h = jogo(fen); return us.map(u => joga(h, u)?.san).filter(Boolean).map(s => `<b>${fig(esc(s))}</b>`).join(' '); };
     const fecha = certo => {
-      fase = 'fim'; tab.aoJogar = null; if (certo) ok++; else golpe ? perdeu++ : falso++; conta(certo); cls = certo ? 'bom' : 'mau';
-      if (golpe) { msg = certo ? 'Certo.' : 'Escapou.'; passos = { fen: ini, us: seq.slice(1) }; expl = `${sans(ini, passos.us)}. ${explicaTema(x.temas)}`; agenda('tatica:' + x.id, { modo: 'tatica', id: x.id, tipo: 'normal' }, certo); S.vistos.tatica = [...(S.vistos.tatica || []), x.id].slice(-600); if (!certo) tab.mostra(ini, { lado, seco: true, setas: [[seq[1].slice(0, 2), seq[1].slice(2, 4), 'ok']] }); }
+      fase = 'fim'; tab.aoJogar = null; const vale = certo && !aj; if (vale) ok++; else if (!certo) golpe ? perdeu++ : falso++; conta(vale); cls = certo ? 'bom' : 'mau';
+      if (golpe) { msg = certo ? 'Certo.' : 'Escapou.'; passos = { fen: ini, us: seq.slice(1) }; expl = `${sans(ini, passos.us)}. ${explicaTema(x.temas)}`; agenda('tatica:' + x.id, { modo: 'tatica', id: x.id, tipo: 'normal' }, vale); S.vistos.tatica = [...(S.vistos.tatica || []), x.id].slice(-600); if (!certo) tab.mostra(ini, { lado, seco: true, setas: [[seq[1].slice(0, 2), seq[1].slice(2, 4), 'ok']] }); }
       else { msg = certo ? 'Certo: posição de lance normal.' : 'Não havia ganho forçado.'; const bs = x.boas.split(' '), r = x.ruim.split(' '); passos = { fen: ini, us: r }; expl = `Serviam, por exemplo, ${bs.map(u => sans(ini, [u])).join(', ')}. Na partida real jogaram ${sans(ini, [r[0]])}, que perde para ${(h => { joga(h, r[0]); return sans(h.fen(), r.slice(1, 4)); })(jogo(ini))}.`; S.vistos.calmas = [...(S.vistos.calmas || []), x.id].slice(-600); tab.mostra(ini, { lado, seco: true, setas: bs.map(u => [u.slice(0, 2), u.slice(2, 4), 'ok']) }); }
-      salva('vistos'); des();
+      if (certo && aj) msg = 'Certo, com ajuda: não soma.'; salva('vistos'); des();
     };
     const joga2 = () => { tab.aoJogar = async (de, para) => { if (fase !== 'joga') return; const u = await completaLance(tab, g, de, para); if (!u || !vivo()) return; const m = joga(g, u); tab.mostra(g.fen(), { lado, ult: [m.from, m.to], seco: true }); fecha(golpe && (u === seq[1] || g.isCheckmate())); }; tab.pinta(); };
-    des();
+    tela.motor?.({ livre: () => fase === 'fim' || aj, usa: () => { aj = true; }, onde: () => ({ fen: ini, lances: fase === 'fim' && passos ? passos.us : [], k: 0, lado, titulo: 'Tem tática ou não?' }) }); des();
   };
   const resumo = () => {
     marca('temtatica'); tab.aoJogar = null; const rec = S.prefs['rec:tem']?.v || 0; if (ok > rec) { S.prefs['rec:tem'] = { v: ok, t: Date.now() }; salva('prefs'); }

@@ -1,6 +1,6 @@
 // Problemas do Lichess: tática, mates, ameaças, cálculo sem mover peças e relâmpago.
 import { analisar } from './analise.js';
-import { $, esc, fig, jogo, uci, joga, legais, completaLance, passaVez, csv, S, salva, marca, nota, pontua, agenda, pendentes, espera, COLS, sobePassos, basico, inicial } from './nucleo.js';
+import { $, esc, fig, jogo, uci, joga, legais, completaLance, passaVez, csv, S, salva, marca, nota, pontua, placarNota, agenda, pendentes, espera, COLS, sobePassos, basico, inicial } from './nucleo.js';
 
 export const TEMAS = { fork: 'Garfo', pin: 'Cravada', skewer: 'Espeto', discoveredAttack: 'Ataque descoberto', doubleCheck: 'Xeque duplo', deflection: 'Desvio', attraction: 'Atração', interference: 'Interferência', intermezzo: 'Lance intermediário', capturingDefender: 'Eliminar o defensor', trappedPiece: 'Peça presa', xRayAttack: 'Raio X', clearance: 'Desobstrução', sacrifice: 'Sacrifício', hangingPiece: 'Peça solta', advancedPawn: 'Peão avançado', promotion: 'Promoção', underPromotion: 'Subpromoção', exposedKing: 'Rei exposto', kingsideAttack: 'Ataque ao roque', quietMove: 'Lance quieto', zugzwang: 'Zugzwang' };
 export const PADROES = { backRankMate: 'Última fila', smotheredMate: 'Sufocado', anastasiaMate: 'Anastasia', arabianMate: 'Árabe', bodenMate: 'Boden', operaMate: 'Ópera', hookMate: 'Gancho', doubleBishopMate: 'Dois bispos', cornerMate: 'Canto', dovetailMate: 'Cauda de andorinha (Cozio)', swallowstailMate: 'Guéridon', epauletteMate: 'Dragonas', morphysMate: 'Morphy', pillsburysMate: 'Pillsbury', vukovicMate: 'Vukovic', killBoxMate: 'Caixa', triangleMate: 'Triângulo', blindSwineMate: 'Torres na sétima', balestraMate: 'Balestra' };
@@ -100,7 +100,7 @@ export async function abreProblema(modo, p, tela, { aoFim, revisao, titulo, tipo
     fim = true; ocupado = true; const h = jogo(ini); sans.length = 0; fens.length = 0; fens.push({ fen: ini, ult: [m0.from, m0.to] });
     for (const u of seq.slice(1)) { const m = joga(h, u); if (!m) break; sans.push(m.san); fens.push({ fen: h.fen(), ult: [m.from, m.to] }); }
     const base = nota(modo).r, d = pontua(modo, p.rating, limpo ? (espiou ? .5 : 1) : 0); if (modo === 'tatica') pontuaTemas(p, limpo ? (espiou ? .5 : 1) : 0, base); visto(modo, p.id); marca(modo); agenda(modo + ':' + p.id, { modo, id: p.id, tipo, ...(p.vivo ? { p } : {}) }, limpo && !espiou);
-    const s = Math.round((Date.now() - t0) / 1000); msg = `${msg ? msg + ' ' : ''}Problema ${p.rating} · sua nota ${nota(modo).r} (${d >= 0 ? '+' : '−'}${Math.abs(d)}) · ${s} s${limpo && espiou ? ' · com espiada' : ''}${!limpo ? ' · volta em 3 dias na revisão' : ''}`; if (limpo) cls = 'bom';
+    const s = Math.round((Date.now() - t0) / 1000); msg = `${msg ? msg + '<br>' : ''}${placarNota(modo, d, `Problema ${p.rating}: você tinha ${pontua.esp}% de chance. ${s} s${limpo && espiou ? ', com espiada' : ''}.${!limpo ? ' Volta em 3 dias na revisão.' : ''}`)}`; if (limpo) cls = 'bom';
     vai(limpo && tipo !== 'parado' ? sans.length : 0);
   };
   const errou = async txt => { if (aoVivo) return aoFim(false); limpo = false; msg = txt; cls = 'mau'; if (tipo === 'parado') return encerra(); desenha(); };
@@ -128,6 +128,7 @@ export async function abreProblema(modo, p, tela, { aoFim, revisao, titulo, tipo
     ocupado = true; if (tipo !== 'parado') await espera(aoVivo ? 110 : 200); if (!vivo()) return; const m = joga(g, seq[i]); i++; sans.push(m.san); ult = [m.from, m.to];
     if (tipo !== 'parado') tab.mostra(g.fen(), { lado, ult }); ocupado = false; tab.pinta(); desenha();
   };
+  if (!aoVivo) tela.motor?.({ custo: 'erro', livre: () => fim || !limpo, pronto: () => fim || !ocupado, usa: () => { limpo = false; }, volta: () => { msg = 'Com o Stockfish, este conta como erro. Termine a linha.'; cls = 'mau'; desenha(); }, onde: () => fim ? { fen: ini, lances: seq.slice(1), k: passo || 0, lado, titulo: `Problema ${p.rating}` } : { fen: ini, lances: seq.slice(1, i), k: i - 1, lado, titulo: `Problema ${p.rating}` } });
   tab.pinta(); desenha();
 }
 

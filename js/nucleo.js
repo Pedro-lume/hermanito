@@ -149,7 +149,7 @@ export function junta(k, a, b) {
   for (const i in b || {}) {
     const x = a[i], y = b[i];
     if (x === undefined) o[i] = y;
-    else if (k === 'dias') { o[i] = { ...x }; for (const m in y) o[i][m] = Math.max(x[m] || 0, y[m] || 0); }
+    else if (k === 'dias') { o[i] = { ...x }; for (const m in y) o[i][m] = Math.max(x[m] || 0, y[m] || 0); if (o[i].durT) o[i].dur = (y.durT || 0) > (x.durT || 0) ? y.dur : x.dur; } // a duração vale a última escolhida, não a maior
     else if (k === 'vistos') o[i] = [...new Set([...y, ...x])].slice(-600);
     else if (y && typeof y === 'object') o[i] = (y.t || 0) > (x.t || 0) ? y : x;
   }
@@ -224,11 +224,19 @@ const parteDe = m => { const [a, b, c] = INICIO[m] || INICIO.tatica, n = minhaNo
 export const nota = m => S.notas[m]?.n ? S.notas[m] : { r: parteDe(m), n: 0, t: 0 };
 // Acertos e erros do dia e a maior sequência sem errar
 export function conta(ok) { marca(ok ? 'certos' : 'erros'); const x = S.prefs.seq || { v: 0, max: 0 }, v = ok ? x.v + 1 : 0; S.prefs.seq = { v, max: Math.max(x.max || 0, v), t: Date.now() }; salva('prefs'); }
+// A nota segue o Glicko: cada problema é uma "partida" contra a nota dele. A margem começa em 120, cai com o treino até 60 e cresce com o tempo parado.
+const QG = Math.LN10 / 400, MAX_RD = 120, MIN_RD = 60;
+const rdDe = m => { const x = S.notas[m]; if (!x?.n) return MAX_RD; const base = x.rd ?? Math.max(MIN_RD, Math.sqrt(1 / (1 / MAX_RD ** 2 + x.n * QG * QG / 4))); return Math.min(MAX_RD, Math.sqrt(base ** 2 + 50 * Math.max(0, (Date.now() - x.t) / 864e5))); };
+export const margem = m => Math.round(rdDe(m) / 5) * 5;
+export function passoNota(m, rating, acerto) { const esp = 1 / (1 + 10 ** ((rating - nota(m).r) / 400)), v = 1 / (1 / rdDe(m) ** 2 + QG * QG * esp * (1 - esp)); return { esp, d: Math.round(QG * v * (acerto - esp)), rd: Math.max(MIN_RD, Math.sqrt(v)) }; }
 export function pontua(modo, rating, acerto) {
   conta(acerto >= 1);
-  const x = { ...nota(modo) }, esp = 1 / (1 + 10 ** ((rating - x.r) / 400)), k = x.n < 25 ? 36 : 18, d = Math.round(k * (acerto - esp));
-  S.notas[modo] = { r: x.r + d, n: x.n + 1, t: Date.now() }; salva('notas'); return d;
+  const x = nota(modo), { d, rd, esp } = passoNota(modo, rating, acerto), t = Date.now(), k = `h:${modo}:${hoje()}`, h = S.notas[k] || { i: x.r, n: 0, s: 0, o: 0 };
+  S.notas[modo] = { r: x.r + d, rd: Math.round(rd * 10) / 10, n: x.n + 1, t }; S.notas[k] = { i: h.i, r: x.r + d, n: h.n + 1, s: h.s + acerto, o: h.o + rating, t }; // um registro por dia forma o histórico
+  if (acerto >= 1 && rating > (S.notas['m:' + modo]?.r || 0)) S.notas['m:' + modo] = { r: rating, t };
+  pontua.esp = Math.round(esp * 100); salva('notas'); return d;
 }
+export const placarNota = (modo, d, txt) => `<span class="rat"><b>${nota(modo).r}</b> <em class="${d >= 0 ? 'sobe' : 'desce'}">${d >= 0 ? '+' : '−'}${Math.abs(d)}</em></span> <small>${txt}</small>`;
 export const PASSOS = [2, 6, 15, 40, 90]; // finais
 export const PASSOS_P = [3, 14]; // problemas errados: voltam duas vezes e saem da fila
 // Revisão espaçada dos problemas: erro volta em 3 dias; acerto limpo, em 14; outro acerto encerra.

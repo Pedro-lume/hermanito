@@ -1,6 +1,6 @@
 # herman.ito
 
-Treinador de xadrez para 4 sessões de 30 minutos por semana: erros das suas partidas, aberturas, finais, tática, cálculo e xadrez às cegas. Abre no celular e no computador, funciona sem internet depois da primeira abertura e não depende do Claude.
+Treinador de xadrez para 4 sessões de 30 minutos por semana, ou 8 de 15: erros das suas partidas, aberturas, finais, tática, cálculo e xadrez às cegas. Abre no celular e no computador, funciona sem internet depois da primeira abertura e não depende do Claude.
 
 ## Colocar no ar (uma vez só)
 
@@ -37,6 +37,17 @@ Este repositório só tem o programa. Partidas e progresso de quem usa nunca vê
 - **Temas de tática:** os três mais fracos ocupam metade do treino misto, sem aviso.
 - **Dificuldade:** em Tática e em Cálculo, escolha mais leve, na medida ou mais puxada.
 - **Finais que você já conhece:** toque em "Já sei: testar sem ajuda". Acertando de primeira, vale dois dos três acertos.
+
+## Nota e progresso
+
+- **Como é a conta:** cada problema vale como uma partida contra a nota dele no Lichess, pelo sistema Glicko (sem a volatilidade da segunda versão). A margem começa em 120 e cai até 60.
+- **O que é acerto:** de primeira e sem ajuda. Espiar vale metade; ver a solução ou abrir o Stockfish antes do fim conta como erro.
+- **Histórico:** em Hoje, "Ver progresso e histórico". Há um gráfico por habilidade e outro com o seu rating de partidas.
+- **Subiu ou não:** o app compara a metade recente dos seus problemas com a anterior e só afirma quando a diferença passa da margem.
+
+## Stockfish em qualquer posição
+
+O botão fica junto do tabuleiro em todo exercício e lição. Antes de terminar, a consulta conta como ajuda: o primeiro toque avisa, o segundo abre. Relâmpago e Escalada não têm o botão, porque correm contra o relógio.
 
 ## Conta e sincronização em tempo real
 

@@ -102,6 +102,8 @@ export async function abreFinal(id, tela, aoFim, como = {}) {
       ocupado = false; desenha();
     } catch (e) { console.error(e); if (vivo()) { g.undo(); linha.pop(); meus--; ocupado = false; desenha('O motor não respondeu. Tente o lance de novo.', 'mau'); } }
   };
+  const daqui = () => { const h = g.history({ verbose: true }).map(uci); return { fen: pos.fen, lances: h, k: h.length, lado, titulo: pos.nome }; };
+  if (!exame) tela.motor?.({ livre: () => acabou || !limpo, pronto: () => acabou || !ocupado, usa: () => { limpo = false; }, volta: () => desenha('Com o Stockfish, este não conta como acerto limpo.'), onde: daqui });
   desenha('Preparando a posição…');
   try { await tabelas.carrega('base'); for (const a of pos.tab || []) await tabelas.carrega(a, n => { const x = $('.msg', painel); if (vivo() && x) x.textContent = `Carregando a tabela exata deste final… ${(n / 1e6).toFixed(1).replace('.', ',')} MB`; }); } catch (e) { console.error(e); }
   try { await motor.liga(); } catch { if (vivo()) desenha('O motor não abriu neste navegador. Recarregue a página.', 'mau'); return; }
