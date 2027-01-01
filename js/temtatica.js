@@ -1,6 +1,5 @@
 // "Tem tática ou não?": como na partida, ninguém avisa. Metade das posições tem golpe, metade pede um lance normal.
 import { $, esc, fig, csv, jogo, joga, legais, completaLance, S, salva, marca, conta, agenda, nota, espera, aoTopo } from './nucleo.js';
-import { analisar } from './analise.js';
 import { escolhe, achar, explicaTema, lancesMeus } from './problemas.js';
 
 const N = 8, baralha = l => l.map(x => [Math.random(), x]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
@@ -14,8 +13,8 @@ export async function abreTem(tela, aoFim) {
     tab.aoJogar = null; tab.destinos = legais(g); tab.mostra(ini, { modo: 'normal', lado, ult: m0 ? [m0.from, m0.to] : null, seco: true });
     const des = () => {
       if (!vivo()) return; painel.innerHTML = `<header><p class="sub">Tem tática ou não? · ${i + 1} de ${q.length}</p>${fase === 'fim' ? `<h2>${golpe ? 'Tinha golpe' : 'Não tinha golpe'}</h2>` : `<p class="pede"><b>Jogam as ${lado === 'w' ? 'brancas' : 'pretas'}.</b> ${fase === 'diz' ? 'Existe um lance que ganha algo à força?' : 'Então jogue o golpe.'}</p>`}</header><div class="msg ${cls}" role="status">${msg}</div>${fase === 'fim' ? `<div class="bloco"><p class="licao">${expl}</p></div>` : ''}
-        <div class="acoes ${fase === 'diz' ? 'largas' : ''}">${fase === 'diz' ? '<button id="qs">Tem golpe</button><button id="qn">Lance normal</button>' : fase === 'joga' ? '<button id="qd">Desistir</button>' : `<button class="pri" id="qp">${i + 1 < q.length ? 'Próxima' : 'Ver resultado'}</button>${passos ? '<button id="qv">Ver a linha</button>' : ''}<button id="qan">Analisar</button>`}</div>${fase === 'diz' ? '<ol class="lista"><li>Rei exposto ou sem casas?</li><li>Peça sem defesa ou presa a uma tarefa?</li><li>Xeques, capturas e ameaças, nessa ordem.</li></ol>' : ''}`;
-      const c = (s, f) => { const b = $(s, painel); if (b) b.onclick = f; }; c('#qs', () => { fase = 'joga'; joga2(); des(); }); c('#qn', () => fecha(!golpe)); c('#qd', () => fecha(false)); c('#qp', () => { i++; pergunta(); }); c('#qv', roda); c('#qan', () => analisar(tela, { fen: ini, lances: passos?.us || [], k: 0, lado, titulo: 'Tem tática ou não?' }));
+        <div class="acoes ${fase === 'diz' ? 'largas' : ''}">${fase === 'diz' ? '<button id="qs">Tem golpe</button><button id="qn">Lance normal</button>' : fase === 'joga' ? '<button id="qd">Desistir</button>' : `<button class="pri" id="qp">${i + 1 < q.length ? 'Próxima' : 'Ver resultado'}</button>${passos ? '<button id="qv">Ver a linha</button>' : ''}`}</div>${fase === 'diz' ? '<ol class="lista"><li>Rei exposto ou sem casas?</li><li>Peça sem defesa ou presa a uma tarefa?</li><li>Xeques, capturas e ameaças, nessa ordem.</li></ol>' : ''}`;
+      const c = (s, f) => { const b = $(s, painel); if (b) b.onclick = f; }; c('#qs', () => { fase = 'joga'; joga2(); des(); }); c('#qn', () => fecha(!golpe)); c('#qd', () => fecha(false)); c('#qp', () => { i++; pergunta(); }); c('#qv', roda);
     };
     const roda = async () => { const h = jogo(passos.fen); tab.mostra(passos.fen, { lado, seco: true }); for (const u of passos.us) { await espera(650); if (!vivo() || fase !== 'fim') return; const m = joga(h, u); if (!m) return; tab.mostra(h.fen(), { lado, ult: [m.from, m.to] }); } };
     const sans = (fen, us) => { const h = jogo(fen); return us.map(u => joga(h, u)?.san).filter(Boolean).map(s => `<b>${fig(esc(s))}</b>`).join(' '); };
@@ -26,7 +25,7 @@ export async function abreTem(tela, aoFim) {
       if (certo && aj) msg = 'Certo, com ajuda: não soma.'; salva('vistos'); des();
     };
     const joga2 = () => { tab.aoJogar = async (de, para) => { if (fase !== 'joga') return; const u = await completaLance(tab, g, de, para); if (!u || !vivo()) return; const m = joga(g, u); tab.mostra(g.fen(), { lado, ult: [m.from, m.to], seco: true }); fecha(golpe && (u === seq[1] || g.isCheckmate())); }; tab.pinta(); };
-    tela.motor?.({ livre: () => fase === 'fim' || aj, usa: () => { aj = true; }, onde: () => ({ fen: ini, lances: fase === 'fim' && passos ? passos.us : [], k: 0, lado, titulo: 'Tem tática ou não?' }) }); des();
+    tela.motor?.({ fim: () => fase === 'fim', livre: () => fase === 'fim' || aj, usa: () => { aj = true; }, onde: () => ({ fen: ini, lances: fase === 'fim' && passos ? passos.us : [], k: 0, lado, titulo: 'Tem tática ou não?' }) }); des();
   };
   const resumo = () => {
     marca('temtatica'); tab.aoJogar = null; const rec = S.prefs['rec:tem']?.v || 0; if (ok > rec) { S.prefs['rec:tem'] = { v: ok, t: Date.now() }; salva('prefs'); }

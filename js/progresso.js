@@ -2,6 +2,7 @@
 import { S, esc, nota, margem, passoNota, maisDias, hoje, quem, $ } from './nucleo.js';
 import { TEMAS } from './problemas.js';
 import { partidas, noSite } from './partidas.js';
+import { ritmo } from './tempo.js';
 
 const dm = d => `${d.slice(8)}/${d.slice(5, 7)}`, sinal = x => `${x > 0 ? '+' : x < 0 ? '−' : ''}${Math.abs(x)}`, dia = d => Math.floor(Date.parse(d + 'T12:00:00Z') / 864e5);
 // Um registro por dia: i = nota antes do primeiro problema, r = nota no fim, n = problemas, s = pontos (certo 1, com espiada meio), o = soma das notas dos problemas.
@@ -32,6 +33,12 @@ function ligaGrafico(painel, g, diz) {
   s.addEventListener('pointermove', em); s.addEventListener('pointerdown', em); poe(g.pts.length - 1);
 }
 const tabela = (cab, l) => `<details><summary>Ver em tabela</summary><div class="rola"><table class="tb"><thead><tr>${cab.map(c => `<th>${c}</th>`).join('')}</tr></thead><tbody>${l.map(r => `<tr>${r.map(c => `<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div></details>`;
+// Tempo: acerto quando responde rápido, no ritmo e devagar, em relação ao esperado de cada problema.
+function tempo(m) {
+  const c = ritmo(m).c, g = [['r', 'Menos da metade do esperado'], ['n', 'Perto do esperado'], ['l', 'Bem acima do esperado']].map(([k, t]) => { const o = c['o' + k] || 0, e = c['e' + k] || 0; return { k, t, n: o + e, p: o + e ? o / (o + e) : 0, e }; }), tot = g.reduce((a, x) => a + x.n, 0), er = g.reduce((a, x) => a + x.e, 0); if (tot < 12) return tot ? `<h3>Tempo</h3><p class="mini">Faltam uns ${12 - tot} problemas para comparar o seu acerto com o seu tempo.</p>` : '';
+  const pr = g[0].e / Math.max(1, er), le = g[2].e / Math.max(1, er);
+  return `<h3>Acerto conforme o tempo</h3><div class="barras largas2">${g.filter(x => x.n).map(x => `<div><span>${x.t} <small>${x.n}</small></span><i><u style="width:${Math.round(x.p * 100)}%"></u></i><b>${Math.round(x.p * 100)}%</b></div>`).join('')}</div><p class="mini">${er < 6 ? 'Ainda há poucos erros para tirar conclusão.' : pr >= .4 ? 'Boa parte dos seus erros sai rápido demais. Antes de jogar, confira a melhor resposta do rival.' : le >= .4 ? 'Boa parte dos erros vem depois de muito tempo. Falta reconhecer o padrão: vale repetir temas, e não pensar mais.' : 'Os erros não se concentram na pressa nem na demora.'} Em partidas de profissionais, decisões mais longas costumam sair piores, porque vêm nas posições mais difíceis: tempo alto é sinal de dificuldade, não de cuidado.</p>`;
+}
 function conta(m, nome) {
   const r = nota(m).r, ex = [-200, 0, 200].map(k => { const p = Math.round((r + k) / 50) * 50, c = passoNota(m, p, 1), e = passoNota(m, p, 0); return `<tr><td>${p}</td><td>${Math.round(c.esp * 100)}%</td><td class="sobe">${sinal(c.d)}</td><td class="desce">${sinal(e.d)}</td></tr>`; }).join('');
   return `<details open><summary>Como a nota é calculada</summary><p>Cada problema funciona como uma partida contra ele. O problema tem uma nota no Lichess, formada pelos acertos e erros de quem já tentou. Se você acerta um difícil, sobe bastante; se acerta um fácil, sobe pouco. No erro é o contrário.</p>
@@ -54,6 +61,7 @@ export async function telaProgresso(sel, nomes, larg) {
       ${g ? g.html : x.n ? '<p class="mini">O histórico começa no próximo problema: até aqui, o app só guardava a última nota.</p>' : ''}
       <section class="painelzinho"><div><b>${x.n}</b><span>problemas no total</span></div><div><b>${n30 ? Math.round(s30 / n30 * 100) + '%' : '–'}</b><span>de acerto em 30 dias</span></div><div><b>${mx?.r || '–'}</b><span>o mais difícil que você acertou</span></div></section>
       ${temas.length ? `<h3>Por tema</h3><div class="barras">${temas.map(t => `<div><span>${TEMAS[t.t]} <small>${t.n}</small></span><i><u style="width:${Math.max(4, Math.min(100, (t.r - 1000) / 15))}%"></u></i><b>${t.r}</b></div>`).join('')}</div><p class="mini">Ao lado do tema, quantos problemas. Com poucos, a nota ainda oscila.</p>` : ''}
+      ${tempo(sel)}
       ${conta(sel, nomes[sel])}${h.length ? tabela(['Dia', 'Nota', 'Mudou', 'Problemas', 'Acerto'], [...h].reverse().map(d => [dm(d.d), d.r, sinal(d.r - d.i) || '0', d.n, Math.round(d.s / d.n * 100) + '%'])) : ''}`,
     liga: painel => g && ligaGrafico(painel, g, p => p.ini ? `<b>Ponto de partida: ${p.r}</b>` : `<b>${dm(p.d)}: ${p.r}</b> (${sinal(p.r - p.i) || '0'}), ${p.n} problema${p.n > 1 ? 's' : ''}, ${Math.round(p.s / p.n * 100)}% de acerto`)
   };

@@ -1,0 +1,1944 @@
+id;fen;lances;rating;temas
+ZV2x3;r5k1/5ppp/2N5/3pp3/br6/R3P2P/5PP1/R5K1 b - - 1 27;a4c6 a3a8 c6a8 a1a8 b4b8 a8b8;400;mate desigual
+Jahae;5kN1/1R3p1p/4b1pP/4P3/5P2/2P1n3/1KP3P1/3r4 b - - 2 36;f8g8 b7b8 e6c8 b8c8 d1d8 c8d8;400;mate desigual
+ObRQB;2r3k1/1R3ppp/1p2p3/4Pn2/P2rp3/1P6/4KP1P/2R5 b - - 3 25;c8c1 b7b8 c1c8 b8c8 d4d8 c8d8;400;mate desigual
+nccCq;4r3/1p4p1/4N1k1/p1np4/6P1/2P1R1KP/bP6/4R3 b - - 0 34;c5e6 e3e6 e8e6 e1e6;403;desigual
+dn0oU;6k1/r6p/3q2p1/2p5/4P3/4B3/1P3PPP/3R2K1 w - - 0 30;d1d6 a7a1 e3c1 a1c1 d6d1 c1d1;404;mate desigual
+kLVQe;3r2k1/1R3pp1/3rp2p/p7/PpP5/1B3N2/1P3PPP/6K1 w - - 1 31;c4c5 d6d1 b3d1 d8d1 f3e1 d1e1;405;mate desigual
+1OKO0;4r2k/1p4pp/p3Qb2/3p4/8/PP4PP/2R4K/8 b - - 0 37;e8e6 c2c8 f6d8 c8d8 e6e8 d8e8;415;mate desigual
+p3AAH;8/p1r1k1bp/1p2p1p1/5p2/8/2PR4/PP3PPP/3R2K1 w - - 5 27;d3d7 c7d7 d1d7 e7d7;418;igual
+a9tqP;2k4r/Bp1RR3/2p5/1r5p/8/2P5/P4PPP/6K1 w - - 11 37;a2a4 b5b1 d7d1 b1d1 e7e1 d1e1;418;mate desigual
+iE1HS;2r3k1/2r2pp1/p6p/4p3/8/1b1PB3/2P1RPPP/2R3K1 w - - 0 27;c2b3 c7c1 e3c1 c8c1 e2e1 c1e1;418;mate desigual
+ZF9wR;4r1k1/5ppp/8/p3N3/7b/5K2/P1P5/1R6 b - - 1 36;e8e5 b1b8 h4d8 b8d8 e5e8 d8e8;418;mate desigual
+zELYe;8/5ppp/4p3/3k4/2prpPPP/1B4K1/P7/3R4 w - - 0 39;d1d4 d5d4 b3c4 d4c4;424;troca rei desigual
+sBf8c;2k2r1r/pppb2pp/3p4/8/4PR2/2PB4/P1P3PP/2K2R2 b - - 2 18;c8d8 f4f8 h8f8 f1f8;424;desigual
+v7Zf6;5Nk1/5p1p/2n1pPp1/3p4/8/R6P/2r3PK/8 b - - 0 47;g8f8 a3a8 c6b8 a8b8 c2c8 b8c8;426;mate desigual
+gskK9;4r1k1/pp5p/4rp1p/3pN3/2p2PP1/2P4P/PP6/3RR1K1 w - - 0 25;e5d7 e6e1 d1e1 e8e1;433;desigual
+YYlwf;8/6pp/6k1/3Rp1B1/8/2P5/r1P2PPP/6K1 w - - 0 25;g5e3 a2a1 e3c1 a1c1 d5d1 c1d1;440;mate desigual
+flE33;n7/P1k4p/8/4nP2/1R6/8/2P5/6K1 w - - 1 40;b4h4 e5f3 g1f2 f3h4;443;garfo desigual
+I4hjn;2r3k1/5pp1/p1r4p/R7/4n3/1PNR4/PB3PPP/6K1 w - - 3 27;c3e4 c6c1 b2c1 c8c1 d3d1 c1d1;443;mate desigual
+avSK2;6k1/4Rp1p/6p1/1P3p2/2P5/8/1r2BPPP/6K1 w - - 0 27;e2f3 b2b1 f3d1 b1d1 e7e1 d1e1;444;mate desigual
+33u6F;1r2r1k1/7p/p1qPp1pB/P4pN1/8/8/3R1PPP/2R3K1 w - - 0 30;c1c6 b8b1 c6c1 b1c1 d2d1 c1d1;445;mate desigual
+q2qk6;8/r5bk/1R6/4p1p1/4Pp2/1Br5/5PPP/2R3K1 w - - 0 30;c1c3 a7a1 c3c1 a1c1 b3d1 c1d1;447;mate desigual
+OyJnl;2r3k1/1p1b1p2/2rP2p1/3pPp1p/5P2/4P1BP/2R3P1/2R3K1 w - - 3 41;c2c5 c6c5 c1c5 c8c5;447;desigual
+GVfvm;r1r3k1/8/p3p1pp/1p1bPp2/5P1P/2RP2P1/5N2/2R3K1 b - - 0 34;a6a5 c3c8 a8c8 c1c8;449;desigual
+MgK0X;7k/1R4pp/p5b1/1p1K1P2/3b4/P3r2P/1P3n2/8 b - - 11 37;g6f5 b7b8 f5c8 b8c8 e3e8 c8e8;451;mate desigual
+G15EQ;8/2R5/1p1pkpp1/r2b3p/3B4/8/3R1PPP/6K1 w - - 0 33;d4b6 a5a1 c7c1 a1c1 d2d1 c1d1;451;mate desigual
+ihzcs;6k1/ppR2ppp/5b2/8/4rB2/6P1/PP3PKP/R2r4 b - - 1 25;d1a1 c7c8 f6d8 c8d8 e4e8 d8e8;451;mate desigual
+Ojvz3;8/3k1pp1/p1n1p2p/1p2P3/2RP1P2/7P/4K1P1/8 w - - 0 37;c4c2 c6d4 e2d3 d4c2;454;garfo txp
+kD0rV;6k1/pR3ppp/5n2/3p1b2/8/2P5/P5rP/2K5 b - - 0 24;g2h2 b7b8 f5c8 b8c8 f6e8 c8e8;455;mate desigual
+K9vsU;2r3k1/pp3p2/7p/6p1/3Pr3/1b5P/1P1R1PPB/4R1K1 w - - 0 27;e1e4 c8c1 d2d1 c1d1 e4e1 d1e1;459;mate desigual
+8he4t;8/1p3k1p/p4pp1/3b4/1P6/P1R1B1P1/1r3P1P/6K1 w - - 6 40;c3d3 b2b1 e3c1 b1c1 d3d1 c1d1;462;mate igual
+12Vj1;2r5/4R2p/3b2pk/1pP5/8/1B6/P4PPP/6K1 w - - 0 31;c5d6 c8c1 b3d1 c1d1 e7e1 d1e1;464;mate desigual
+QwCsm;6k1/6p1/pp5p/5p2/P1r1p3/3R2P1/5PBP/6K1 w - - 0 32;a4a5 c4c1 d3d1 c1d1;467;desigual
+YjR23;6k1/5ppp/p2r4/8/1p1p2nK/1Pb1r3/2R3P1/R7 b - - 1 37;c3a1 c2c8 d6d8 c8d8 e3e8 d8e8;472;mate desigual
+rW26r;1R2q3/1P1R2p1/5pkp/4p3/8/1r6/4NPPP/6K1 w - - 0 30;b8e8 b3b1 e2c1 b1c1 d7d1 c1d1;473;mate desigual
+tMjiO;8/3k1p1p/6p1/r2p4/8/2N5/5PPP/4R1K1 w - - 0 35;e1e5 a5a1 c3b1 a1b1 e5e1 b1e1;474;mate desigual
+XnE0j;6k1/2P2p1p/p7/6B1/2r1p3/3n4/P2R1PPP/5K2 w - - 0 42;g5d8 c4c1 d2d1 c1d1;478;igual
+vS0um;3q4/6pk/p4p1p/4P3/5B2/5P2/1r4PP/3R3K w - - 0 34;d1d8 b2b1 f4c1 b1c1 d8d1 c1d1;478;mate desigual
+oFJK0;1r3rk1/8/6Bp/4b3/pppR4/7N/PPP3P1/1K2R3 w - - 1 30;e1e5 f8f1 e5e1 f1e1 d4d1 e1d1;479;mate desigual
+zN9wp;5R2/8/7k/6pP/4n1B1/6PK/5r2/8 w - - 1 40;f8f2 e4f2 h3h2 f2g4;479;desigual
+5MwLO;R7/PR3pk1/4p2p/4b1p1/r7/8/5PP1/6K1 w - - 3 36;a8c8 a4a1 b7b1 a1b1 c8c1 b1c1;480;mate igual
+WOIKh;8/p7/1b1R4/2r1k1p1/1p2B1P1/1P3K2/P7/8 w - - 3 38;d6g6 c5c3 e4d3 c3d3;483;igual
+d4oaN;8/2k5/p1p4r/1p6/4PbB1/8/PPP5/1K3R2 w - - 0 38;f1f4 h6h1 f4f1 h1f1 g4d1 f1d1;483;mate desigual
+5C5KI;3kr3/R1b5/4p2p/1B1p2p1/8/4P1P1/5P1P/6K1 b - - 10 48;e8e7 a7a8 c7b8 a8b8;484;igual
+AEK0D;5rk1/1p4pp/p1p1p3/2Pp4/PP1P1r2/5N1K/7P/R4R2 w - - 7 31;a1d1 f4f3 f1f3 f8f3;484;desigual
+6H9hA;7k/R5bp/p5p1/1p6/5p2/1BP2P1P/PP1r1P2/6K1 b - - 2 30;d2b2 a7a8 g7f8 a8f8;485;igual
+IMccb;1k2r3/p4p1p/1p3r2/8/N2P4/2P3P1/PR3PBP/7K w - - 5 30;c3c4 e8e1 g2f1 e1f1;486;desigual
+qRhWI;3r2k1/pp3pp1/4r2p/8/5b2/1NP2R1P/PP4P1/4R2K w - - 1 25;e1e6 d8d1 e6e1 d1e1 f3f1 e1f1;487;mate desigual
+TAz5O;2r2k2/5pp1/7p/R4N2/1r3PK1/8/8/8 b - - 6 42;c8c4 a5a8 b4b8 a8b8 c4c8 b8c8;488;mate igual
+vl0Q0;1r6/6pk/p5Rp/2p1p3/2B2p2/P4P2/3R2PP/7K w - - 1 33;g6a6 b8b1 d2d1 b1d1 c4f1 d1f1;492;mate desigual
+iFSWN;2r5/6k1/4p3/5p1p/n2P4/p1BK1P1P/P1R5/8 b - - 2 52;c8c3 c2c3 a4c3 d3c3;493;troca desigual
+TA1TI;3b4/1r1P2pk/8/p6p/P7/2RRP3/5PPP/6K1 w - - 1 37;c3c8 b7b1 c8c1 b1c1 d3d1 c1d1;497;mate igual
+M1Yul;8/5pk1/2rb4/8/3P4/1p6/1PB1RPPP/6K1 w - - 0 32;c2b3 c6c1 b3d1 c1d1 e2e1 d1e1;498;mate igual
+O34If;6k1/p2r1pp1/4p2p/8/1R2B1PP/K4P1b/2r5/8 b - - 1 31;c2c7 b4b8 c7c8 b8c8 d7d8 c8d8;498;mate desigual
+VP96J;8/5ppp/P1k1p3/4P3/8/B3P3/r4PPP/3R2K1 w - - 3 30;d1d3 a2a1 a3c1 a1c1 d3d1 c1d1;499;mate desigual
+m2jst;1kr5/1p4pp/p4p2/3R4/N3RN2/8/PP3PPP/6K1 w - - 1 26;a4b6 c8c1 d5d1 c1d1 e4e1 d1e1;504;mate desigual
+j3Z7y;2r3k1/R4ppp/p3p3/2p5/1pP1Pb2/7P/1P4P1/1K6 b - - 1 31;c8c6 a7a8 f4b8 a8b8 c6c8 b8c8;504;mate desigual
+7RpFK;8/8/P2p2pp/P7/1P1b1P1k/3N2R1/r6P/7K w - - 0 44;g3f3 a2a1 f3f1 a1f1;508;igual
+3Ckij;8/3R1pk1/7p/p7/1p4n1/1P6/P1K5/8 w - - 0 51;d7d5 g4e3 c2d3 e3d5;508;garfo txp
+6VboN;4r3/p2k3p/2pB1np1/3R4/4NP2/P1P2KPP/2P5/8 b - - 0 31;c6d5 e4f6 d7d6 f6e8;509;garfo igual
+PtM9o;r5k1/1p4p1/4pp2/r2p1n2/5P2/2N4R/PpP5/1K5R b - - 3 33;a8c8 h3h8 g8f7 h8c8;510;espeto desigual
+ZpLCS;6k1/2R3p1/2n1r1P1/2p1p2P/pp2P3/2P5/PP3P2/6K1 b - - 0 28;b4c3 c7c8 c6d8 c8d8 e6e8 d8e8;513;mate desigual
+5RVGR;3b2k1/4rppp/1Q2p3/2p5/8/3P2P1/1P3P1P/R5K1 b - - 0 29;d8b6 a1a8 b6d8 a8d8 e7e8 d8e8;515;mate desigual
+K3muX;3r4/pp2kpp1/3n2p1/8/3R1P2/1P4P1/P4KBP/8 w - - 3 33;d4d2 d6e4 g2e4 d8d2;518;setima igual
+iuqw3;5r2/p7/4Rp2/6k1/6p1/1P4Pp/PB3P2/6K1 w - - 2 34;e6f6 f8f6 b2f6 g5f6;520;troca desigual
+tw6Er;8/8/6B1/8/5p2/R3r2P/3k1KP1/8 w - - 17 63;a3e3 f4e3 f2f3 e3e2;522;passado desigual
+KPvR9;6k1/1b2rpp1/1R1p3p/2pP4/2P5/2P2P2/r1BK1P1P/8 b - - 2 23;b7a6 b6b8 a6c8 b8c8 e7e8 c8e8;526;mate desigual
+aDIpW;8/1pk4p/3n4/PB3p2/2b1pP2/8/1K1R3P/8 w - - 0 34;b5c4 d6c4 b2c2 c4d2;529;garfo desigual
+MYMxO;8/6p1/2k2p2/4pPp1/1P1p4/n1r5/P1BK1PP1/2R5 b - - 0 44;c3c2 c1c2 a3c2 d2c2;533;troca desigual
+9Rwh5;1r2k3/pp5R/8/4p3/1P1b4/8/P5KP/8 b - - 0 38;b7b6 h7h8 e8d7 h8b8;534;espeto desigual
+LfQsX;3r4/5p2/8/6p1/1p6/2k4P/3N1PP1/1R1K4 w - - 13 48;d1c1 d8d2 b1b3 c3b3;536;setima desigual
+63KKQ;3r4/pR6/3k4/2N2p2/3p4/8/Pr3P2/5K2 b - - 0 35;b2b7 c5b7 d6e7 b7d8;536;garfo desigual
+xqDo2;6k1/5pp1/8/2N4p/1p6/3R1nP1/5PKP/5r2 b - - 1 40;f3e1 g2f1 e1d3 c5d3;538;rei igual
+C16Cj;2r2k2/5p2/6p1/p2p1N2/1p3n2/8/PPP4R/2K5 b - - 1 35;g6f5 h2h8 f8e7 h8c8;538;espeto desigual
+K3FXT;k7/1p2R3/p7/3P4/6P1/P1N3pP/1Pr3P1/6K1 w - - 0 44;e7e3 c2c1 c3d1 c1d1 e3e1 d1e1;538;mate desigual
+JwdK4;1r2r1k1/7p/p3R1p1/Pp1p4/1P3Bn1/2P5/5P2/4R1K1 b - - 0 39;b8c8 e6e8 c8e8 e1e8;541;desigual
+uK9cp;1k2r3/pp3R1p/2p5/2Pn1B2/8/8/P1Pr1P2/4RK2 b - - 2 32;e8e1 f1e1 d2e2 e1e2;545;rei desigual
+4rNdZ;1r6/3k1N1p/rp4p1/1R1P4/2Nn1P2/8/6PP/3R3K w - - 1 30;d1d4 a6a1 b5b1 a1b1 d4d1 b1d1;547;mate desigual
+0CweW;4R3/pp5k/3p2p1/3P4/P1r2bP1/2r5/P1B5/1KR5 w - - 0 38;c2g6 h7g6 c1c3 c4c3;550;rei desigual
+svioY;k2n4/P5p1/1P5p/1N1K4/8/8/8/2r5 b - - 4 71;d8b7 b5c7 c1c7 b6c7;551;passado desigual
+x10Sc;8/ppkrR2r/3p3p/P1pP4/2b2B2/8/5PPP/4R1K1 w - - 15 31;f4d6 c7d6 e7h7 d7h7;555;rei desigual
+bHtLp;5k1r/R5p1/3b1p2/7p/8/5P2/P1P4P/7K b - - 0 27;h5h4 a7a8 f8e7 a8h8;555;espeto desigual
+mVTfS;4r1k1/8/p3p2p/1p4p1/1P6/1BP1p2P/P4rP1/R5K1 b - - 1 29;e8c8 b3e6 g8g7 e6c8;555;garfo igual
+ARG3b;3r2k1/pp1r1pp1/2bR3p/2P5/1B6/5P2/P4KPP/3R4 b - - 3 33;g8f8 d6d7 d8d7 d1d7;556;setima desigual
+95RDl;3r4/6k1/1p6/p1p2p2/P1P2P2/1Pb5/3NK3/3R4 b - - 2 53;g7f6 d2e4 f5e4 d1d8;557;igual
+6yTcR;8/5pk1/8/5np1/5R2/8/8/3K4 w - - 0 52;f4f1 f5e3 d1e2 e3f1;559;garfo txp
+WkvTo;8/p4k2/2p5/2Pp3R/1P6/P2r4/3B1K1n/8 w - - 0 41;h5h2 d3d2 f2e1 d2h2;560;setima espeto desigual
+mCNJ3;3r2k1/5pp1/1p2n2p/2p5/8/1P1B3P/P4PP1/3R1K2 b - - 1 28;e6f4 d3h7 g8h7 d1d8;561;igual
+1da9y;8/6k1/R5Np/7P/1K6/pP6/8/7r w - - 6 52;b4a3 h1a1 a3b4 a1a6;562;espeto desigual
+TfozC;R7/P1k1n3/1p4p1/8/1P1b4/8/7K/8 b - - 0 46;e7c8 a8c8 c7c8 a7a8q;564;passado desigual
+ciX0r;4r3/p4kp1/2pRN3/7p/7P/6P1/5P2/4K3 w - - 3 34;d6c6 e8e6 c6e6 f7e6;565;troca desigual
+XHXez;1r2r1k1/p5pp/4N3/2PnP3/8/P3P3/2R2PPP/3R2K1 w - - 1 22;d1d5 b8b1 c2c1 b1c1 d5d1 c1d1;568;mate desigual
+dhPhP;8/3RP1pk/4rb2/P4P1p/R7/1P6/2P3PP/1K6 w - - 1 41;a5a6 e6e1 d7d1 e1d1 b1a2 d1a1;569;mate igual
+BtjBU;8/1N2k1p1/5p1p/P7/r7/3K2PP/5P2/8 b - - 11 47;e7d7 b7c5 d7c6 c5a4;569;garfo txp
+DG2HO;4r3/pp2k3/5pp1/6P1/5Nn1/P1P1p3/1PK2P2/5R2 w - - 0 35;f2e3 g4e3 c2d3 e3f1;571;garfo igual
+ty0wS;3r4/p1kbR1p1/1p1b1p1p/3p1B2/8/2P3B1/P4PPP/6K1 w - - 6 28;g3d6 c7d6 e7d7 d8d7 f5d7 d6d7;572;troca rei desigual
+Xco28;2r5/4k3/p2p3p/3Bpp2/1p6/8/PPr2P2/1RR3K1 w - - 2 28;d5b7 c2c1 b1c1 c8c1;574;desigual
+y8I5a;8/pp4pp/4k3/2p1p1P1/2n3KP/8/PP2R3/8 w - - 0 34;e2c2 c4e3 g4f3 e3c2;574;garfo txp
+of6Rv;6k1/pp5p/3p4/1P1P4/P7/5K1B/3r4/8 b - - 0 52;d2d5 h3e6 g8g7 e6d5;575;garfo txp
+E8u92;8/p6p/5kp1/3rp3/2RB2P1/3K4/P4P2/8 w - - 6 43;d3e4 d5d4 c4d4 e5d4;576;troca desigual
+aeL8L;1k6/2p1N3/p1p2p2/3r3p/P2p4/5K1P/4PP2/8 b - - 3 33;d5a5 e7c6 b8b7 c6a5;576;garfo txp
+OTgwo;3r2k1/p2r1p1p/6p1/2p5/3b4/6B1/PP1R1PPP/5RK1 w - - 0 24;f1d1 d4f2 g3f2 d7d2;577;setima desigual
+SW2WR;4r1k1/3R3p/p3pppB/1p1n4/1P6/P4PP1/2r4P/R5K1 b - - 1 26;e8e7 d7d8 e7e8 d8e8;577;desigual
+ecGIM;8/1Pk2r2/8/2pPpNp1/2P3P1/3K3P/8/8 b - - 1 68;c7b7 f5d6 b7c7 d6f7;577;garfo txp
+WTL1c;8/5r2/p1k4P/1p2K1R1/1P6/8/8/1b6 b - - 13 54;f7f5 g5f5 b1f5 e5f5;578;troca desigual
+csY2C;8/3N4/2k5/pR2p3/1pr3P1/5N1P/r4P1K/8 w - - 5 43;d7e5 c6b5 e5c4 b5c4;578;rei desigual
+leN5y;8/3r3p/3bkpp1/2BR4/1Pp1P3/7P/5KP1/8 w - - 0 39;d5d6 d7d6 c5d6 e6d6;579;troca desigual
+62xIw;8/5k2/4ppp1/1p1p2Pp/1PpP1P1P/2P2P2/3N3r/2RK4 w - - 3 42;c1a1 h2h1 d1c2 h1a1;579;espeto desigual
+3z88b;5rk1/p4pp1/2p4p/3p4/3P4/1P4nP/P5P1/2R2RK1 w - - 0 25;f1f3 g3e2 g1f2 e2c1;579;garfo igual
+bPpQR;6k1/p5pp/2r5/1ppN4/P7/2P2K1P/1P6/8 b - - 0 43;b5a4 d5e7 g8f7 e7c6;579;garfo txp
+j2NGD;5rk1/p4ppp/1pN2n2/2p5/8/8/P1r2PPP/R4RK1 b - - 1 24;f8c8 c6e7 g8f8 e7c8;579;garfo desigual
+1aiXh;8/8/8/3k4/5R2/5p2/2p5/2r1BK2 w - - 0 75;f4f3 c1e1 f1e1 c2c1q;581;passado desigual
+FyNFz;8/3R4/4p3/7R/3p1k2/4nP1P/7r/4K3 w - - 2 51;d7d4 f4f3 d4f4 f3f4;581;rei igual
+MOcBd;6k1/6p1/P6p/8/2KB1p1r/2P5/8/8 b - - 0 37;f4f3 a6a7 g8f7 a7a8q;583;passado txp
+Ue6De;8/3b2kp/pp1P4/4n3/6P1/8/PP4P1/4R2K b - - 2 38;e5g4 e1e7 g7f6 e7d7;585;setima garfo desigual
+RsRO2;5rk1/1p4p1/5rPp/2pn4/p2p1N2/1PP5/PB3R2/1K3R2 w - - 1 35;f4d5 f6f2 f1f2 f8f2;585;setima desigual
+WWqst;4rk2/4r1bp/2R3p1/2N5/7P/1P2p3/1PP3P1/2KR4 w - - 0 31;c5e6 e7e6 c6e6 e8e6;585;desigual
+na5Dj;8/7p/4k1p1/3p1p2/BrPB4/1p1K3P/1P4P1/8 w - - 1 35;c4d5 e6d5 a4b3 b4b3;586;rei desigual
+nvBAs;1B4k1/4pp1p/6p1/3n4/4p3/1P4P1/6KP/R7 w - - 0 28;a1d1 d5e3 g2f2 e3d1;586;garfo desigual
+iV2z6;8/1kr2Q2/4P3/1p1p4/p2P4/1b2P1P1/5PP1/4K3 b - - 1 37;c7f7 e6f7 a4a3 f7f8q;588;passado desigual
+EzqWt;3r2k1/8/p2rp2p/6p1/8/1Pn5/PR1B1PPP/3R1K2 w - - 9 31;d1e1 d6d2 b2d2 d8d2;588;setima desigual
+nTu27;3r2k1/1p6/p2bppP1/2p3r1/8/2BR4/PP4P1/3R2K1 b - - 1 36;d6h2 g1h2 d8d3 d1d3;589;rei desigual
+NbKkk;r5k1/7p/3r3b/3P4/1p2NP2/1P6/P4RB1/6K1 b - - 2 37;d6d7 e4f6 g8h8 f6d7;591;garfo desigual
+fxuKT;3rr1k1/ppp3pp/8/3p4/2nRN3/P2K4/1PB3PP/7R b - - 6 22;d5e4 d3c4 d8d4 c4d4;593;rei desigual
+7pMlu;3b4/p7/P2p2k1/2pN2p1/4P2p/2BP1Kr1/2R5/8 w - - 1 48;f3e2 g3g2 e2f1 g2c2;593;setima espeto desigual
+Hy497;2r3k1/5bpp/3R1p2/8/3p1B2/5P1P/6P1/6K1 b - - 1 30;c8c4 d6d8 f7e8 d8e8;593;igual
+z8ECL;3R4/p5pk/8/1pb2N2/8/1P4P1/2r1rP1P/5RK1 w - - 7 34;g1g2 e2f2 f1f2 c2f2;594;setima desigual
+011Ob;1B6/5kpp/8/pp1K4/8/3N4/6rP/8 b - - 0 37;g2g4 d3e5 f7f6 e5g4;595;garfo desigual
+KQfa8;8/8/1p6/5k1p/6p1/2BK2P1/r7/3N4 b - - 11 53;a2g2 d1e3 f5g6 e3g2;596;garfo desigual
+jYBHk;2k4r/8/p3pp2/1p4pp/3p1n2/1P6/P4PPP/R2R2K1 w - - 2 31;d1d4 f4e2 g1f1 e2d4;597;garfo igual
+1fMM7;8/2r3k1/4B3/5PK1/6P1/8/8/8 b - - 1 62;c7e7 f5f6 g7f8 f6e7;598;passado garfo txp
+vZOQN;6k1/pp2rrbp/2p5/4B1R1/PP2K3/4P3/7P/6R1 b - - 0 33;h7h6 g5g7 f7g7 g1g7 e7g7 e5g7;598;setima desigual
+26zr4;8/8/8/3K4/5P2/2pkb1R1/8/8 w - - 0 64;f4f5 c3c2 g3g4 c2c1q;599;passado txp
+bqXDg;3r2k1/p6p/1p4p1/1P6/4N3/5P2/P4P1P/6K1 b - - 1 29;d8d5 e4f6 g8f7 f6d5;599;garfo txp
+7ErfR;6k1/pbP3P1/8/6r1/3K4/8/1R6/8 b - - 2 47;b7c8 b2b8 g8h7 b8c8;599;desigual
+PBny2;2r1bk2/2P4R/1p3p1p/p7/5P2/2P1K1P1/7P/8 b - - 6 37;e8g6 h7h8 f8e7 h8c8;606;espeto desigual
+E3c7L;5k1r/6p1/1n5p/R1p5/1p6/4P3/1P1N2PP/6K1 b - - 0 29;b6d7 a5a8 f8e7 a8h8;606;espeto igual
+NjO5u;3r2k1/pp3p1p/1n1b4/5p2/2P5/1P2PB2/P4PPP/3R2K1 b - - 1 20;d6h2 g1h2 d8d1 f3d1;607;rei desigual
+f4DtR;r7/8/pp2N1p1/1kp1P2p/7P/P1P5/1KP5/8 b - - 0 40;a8e8 e6c7 b5c6 c7e8;608;garfo txp
+KhK8C;1r6/1B2kppp/1R1n4/P7/8/8/5PPP/6K1 b - - 0 32;b8b7 b6b7 d6b7 a5a6 b7c5 a6a7;609;passado setima desigual
+OO66v;8/4R1pk/5p1n/6KP/8/5P2/8/8 w - - 0 68;g5h4 h6f5 h4h3 f5e7;611;garfo txp
+50ieN;4rr2/1R1R2pp/p3k3/3Np3/8/3n4/P4PPP/6K1 w - - 3 25;d5c7 e6d7 c7e8 d7e8;612;rei desigual
+79mhN;8/pp6/7p/8/6P1/PPkn1K1P/3r4/5R2 b - - 1 48;d2f2 f1f2 d3f2 f3f2;612;troca desigual
+xowm2;8/p7/1p5p/7P/1P2NR2/8/2K2pr1/5k2 w - - 4 46;e4f2 g2f2 f4f2 f1f2;613;troca setima desigual
+yOetS;8/8/8/8/8/n4P2/kpKN4/1R6 w - - 1 60;c2c3 a3b1 d2b1 a2b1;615;troca desigual
+3dPCg;8/p2r4/4k1pp/5p2/5P2/PN2NK2/7P/8 b - - 1 42;d7d3 b3c5 e6f7 c5d3;619;garfo desigual
+dxQWy;2k4r/1pprpp1p/p7/8/3b1B2/8/PPPR1PPP/2K4R b - - 1 15;d4b2 c1b2 d7d2 f4d2;623;rei desigual
+SenGz;8/8/R3bk2/P7/8/5n1p/8/7K b - - 2 46;f6e5 a6e6 e5e6 a5a6 f3e5 a6a7;624;passado desigual
+IPmiV;2r5/8/8/8/2NK2k1/3P4/5P2/8 b - - 4 54;g4f5 c4d6 f5e6 d6c8;625;garfo txp
+N5X8k;8/4k3/6Rp/3K1BbP/8/4r3/8/8 w - - 11 60;g6g7 e7f6 g7g6 f6f5;627;defesa rei igual
+hXOaf;3r2k1/3P1ppp/1p2p3/1P6/Pn3P2/6PP/5KB1/3R4 w - - 1 34;d1c1 b4d3 f2e3 d3c1;633;garfo igual
+UoqCr;r5k1/ppp2p2/3p3p/8/P2nN1PP/3P1K2/1PP2P2/R7 w - - 2 29;f3e3 d4c2 e3d2 c2a1;635;garfo igual
+wx4hc;8/p7/1p1k3p/6p1/2PK4/r2N3P/8/4R3 w - - 2 37;e1e5 a3d3 d4d3 d6e5;636;troca desigual
+MOL7T;4R3/p4kp1/b1p2p1p/5P2/8/2P3P1/PP5P/1K6 w - - 1 29;e8e4 a6d3 b1c1 d3e4;636;garfo txp
+TXfif;8/3k4/p2Bp3/4P2p/P1N5/6KP/2n3P1/r7 b - - 3 38;a1a4 c4b6 d7e8 b6a4;636;garfo igual
+LAr6o;6r1/8/p1k5/3pp3/Pp4bb/8/1PP1B3/1K1RR3 w - - 4 30;e1g1 g4e2 g1g8 e2d1;638;desigual
+m3ZZy;5k2/N2P1pp1/pp6/1pb4p/4b3/1B4PP/PP2K3/3R3r b - - 2 37;e4f3 e2f3 h1d1 b3d1;640;rei desigual
+Xo1AW;4r3/R3P3/Pp2bk2/3p4/8/6Pp/5K1P/8 b - - 0 48;e8e7 a7e7 f6e7 a6a7;642;passado setima desigual
+4OIrn;6k1/p6p/1p6/3r4/4N1P1/r2p1p1P/5P1K/3R4 b - - 1 37;b6b5 e4f6 g8f7 f6d5;643;garfo igual
+8cbrg;8/k4p2/2p1b2p/P3p1pP/4P1P1/RBK2P2/1r6/8 b - - 18 45;b2b3 a3b3 e6b3 c3b3;644;troca desigual
+fKNBU;8/8/8/4P3/7P/p1kn2R1/6P1/6K1 w - - 4 47;e5e6 a3a2 g3e3 a2a1q;645;passado txp
+IUfbH;8/1R3rk1/PP2p3/7p/6p1/4b1P1/6KP/8 b - - 1 46;f7b7 a6b7 e3b6 b7b8q;647;passado desigual
+Om2vt;8/8/8/2p5/2P5/1P2kp2/7R/1r1BK3 w - - 4 56;h2f2 b1d1 e1d1 e3f2;648;troca desigual
+o5EQw;8/4r2k/1P1p3p/5p2/3p4/3Pb3/2R3PP/5K2 b - - 2 37;e7b7 c2c7 b7c7 b6c7;649;passado setima desigual
+mUfWD;2r3k1/5pp1/3p3p/5N2/4P3/1pp3PP/6B1/3K4 b - - 1 29;c8c6 f5e7 g8h7 e7c6;652;garfo desigual
+6GvoY;2r3k1/p7/4p1Np/3b4/2pp3P/8/PP4P1/2R3K1 b - - 0 32;d4d3 g6e7 g8f7 e7c8;654;garfo igual
+tDhS5;8/8/8/p4KpR/5bP1/1k3P2/8/8 w - - 0 54;h5g5 f4g5 f5g5 a5a4 g5h6 a4a3 g4g5 a3a2 g5g6 a2a1q;655;passado txp
+jKp63;R4b2/8/5pk1/7p/P7/1P6/6r1/1K6 b - - 1 42;f8c5 a8g8 g6f5 g8g2;656;espeto desigual
+sJIAP;r6k/6p1/p2N1p2/8/5P2/3bK3/6PP/R7 b - - 4 31;a8d8 d6f7 h8h7 f7d8;657;garfo igual
+aDuUG;8/6p1/5p2/4nk1p/1R5P/6P1/6K1/8 w - - 2 48;g2f2 e5d3 f2e3 d3b4;657;garfo txp
+jkhuP;4k3/1b5p/p3r1p1/1p3p2/2pB3b/P1P2PPP/1PN2K2/4R3 b - - 0 32;h4g3 f2g3 e6e1 c2e1;660;rei desigual
+Gyb8i;7r/5p2/1k6/3n4/8/1P3PP1/1PP3KP/R7 w - - 2 30;a1d1 d5e3 g2g1 e3d1;661;garfo desigual
+Fbvmd;r4r2/1b3p1k/p4B2/1p3R1p/4p2P/P7/1PP3P1/R5K1 w - - 2 26;f5h5 h7g6 g2g4 g6f6;666;rei desigual
+ZgHCF;2r1r3/1R6/2p1P3/1p1k1Np1/3B4/1PP5/8/2K5 w - - 1 43;b7d7 d5e6 d7b7 e6f5;667;rei desigual
+fpAxD;8/pp4k1/2p1P3/4r3/3p4/PB6/1nPK1N2/8 b - - 2 44;g7f6 f2g4 f6e7 g4e5;667;garfo igual
+WASgA;3B4/1pPk4/1Pr5/4p2p/5p1P/5P2/4KP2/8 b - - 4 39;c6b6 c7c8q d7c8 d8b6;668;passado txp
+cw3Rr;6k1/1p1r1pp1/4p2p/6n1/2Pb4/BB6/P4PPP/3R2K1 b - - 5 31;d4f2 g1f2 d7d1 b3d1;669;rei desigual
+iLKtz;8/8/4p3/6n1/3P1k2/8/7K/4R3 w - - 4 44;e1e5 g5f3 h2g2 f3e5 d4e5 f4e5;669;troca garfo txp
+sP2Qn;8/1p1k4/1B4p1/4b1Pp/P1n2p1P/1R3K2/5P2/8 w - - 0 40;b6c5 c4d2 f3e2 d2b3;669;garfo igual
+LVKad;1r4k1/p4ppp/8/4N3/4pP2/2K1P3/P5PP/8 b - - 2 27;g8f8 e5d7 f8e7 d7b8;669;garfo txp
+uz1qh;4b3/ppr2pk1/6Pp/3p4/3N3P/2Pp4/P2K2P1/R7 b - - 0 28;f7g6 d4e6 g7f6 e6c7;669;garfo igual
+1M1PP;8/8/8/4Bp2/P5r1/6P1/R2p3P/2k2K2 w - - 0 39;e5f4 g4f4 g3f4 d2d1q;672;passado desigual
+xUMNX;3r2k1/p4p1p/1p2nP1B/4R2P/2P3P1/1P1pp3/P7/5K2 w - - 0 33;h6e3 d3d2 e3d2 d8d2;672;passado setima igual
+fU3vO;8/1p5p/1pnk4/3p1r2/2P1n3/3R3P/PP5K/3R4 b - - 0 37;e4f2 d3d5 f5d5 d1d5;673;desigual
+EMOpe;3r1k2/p7/b2N3p/2p3pP/2PR2P1/4PP2/P3K3/8 w - - 0 37;d4d5 a6c4 d6c4 d8d5;673;igual
+2yODF;8/4k1p1/1p1nr1P1/8/P2RB2P/3K4/8/8 b - - 8 56;d6e4 d4e4 e6e4 d3e4;674;troca desigual
+Ij96L;1r6/4k2p/b1Nn2p1/2pP4/4P3/1P1P2P1/2K4P/8 b - - 1 38;e7d7 c6b8 d7c7 b8a6;675;garfo desigual
+HQYnm;5k2/1p4p1/2pb4/p1r3P1/P2K1N2/2P2B2/1P4P1/8 b - - 2 53;c5g5 f4e6 f8e7 e6g5;678;garfo igual
+CV1fe;1k6/8/1P6/3Kp3/2BpP3/3P4/8/2r5 w - - 5 59;d5e5 c1c4 d3c4 d4d3 e5d4 d3d2;679;troca passado txp
+9pILh;4k3/8/2N3r1/1K6/P7/8/8/8 b - - 2 60;e8d7 c6e5 d7e8 e5g6;679;garfo txp
+nZ9hR;r2k4/p5R1/1p1n1pNp/2pP4/2P5/8/5PPP/6K1 b - - 0 30;d6c4 g7g8 d8c7 g8a8;680;espeto igual
+kKPWw;8/1k6/p2p3p/1p2n3/1K1NR2P/PP6/2Pr4/8 b - - 21 59;d2d4 e4d4 e5c6 b4c3 c6d4 c3d4;681;troca desigual
+SjuRd;3r2k1/p4pp1/1p6/2p1Pp2/4bB1R/P6R/r5PP/4K3 b - - 16 34;f7f6 h4h8 g8f7 h8d8;681;espeto desigual
+gd3Rw;8/p1p5/1p3k2/5r2/4K3/1P1P1N2/P1P2Rb1/8 b - - 0 40;g2f3 f2f3 f5f3 e4f3;683;troca desigual
+ZuH8x;4r1k1/1p3b1R/p1p3p1/4BnP1/8/2P5/PP3K2/4R3 b - - 0 29;g8h7 e1h1 f5h4 h1h4 h7g8 h4h8;683;mate desigual
+DI2FT;4r1k1/1b3p2/pp3p2/5N2/6P1/P7/3r1PP1/4RK1R b - - 4 29;b7g2 f1g2 e8e1 h1e1;684;rei desigual
+PLkMm;8/8/8/2k3p1/2rpP1P1/3K2P1/N7/8 b - - 0 66;c4c3 a2c3 d4c3 d3c3;684;troca txp
+aVHJL;6k1/8/8/2n5/pp3p2/5P1P/5KP1/1R6 w - - 0 48;b1b4 c5d3 f2e2 d3b4;684;garfo txp
+w1z5y;8/8/1r1k4/1B6/2P5/1PK5/8/8 b - - 8 55;d6c5 b3b4 c5d6 c4c5 d6c7 c5b6;684;garfo txp
+Z2EXM;8/5kb1/8/1N4Pp/p2P3r/P1P5/KP6/8 b - - 0 41;h4e4 b5d6 f7e6 d6e4;684;garfo desigual
+hzPj2;r2r2k1/5ppp/ppN5/2p2b2/8/K1P5/PP3PPP/R6R b - - 0 19;d8d2 c6e7 g8f8 e7f5;685;garfo desigual
+GFyem;2kr4/1pp2pBp/p2b4/5b2/8/5B2/PP3PPP/3R2K1 b - - 0 17;d6h2 g1h2 d8d1 f3d1;687;rei desigual
+FnGhB;R7/5pk1/P3p1p1/2p1n3/8/2K5/8/7r b - - 0 48;h1h8 a8h8 g7h8 a6a7;687;passado desigual
+cJFAu;r4k2/5pp1/1pp4p/3p4/P1nP4/2N1P2P/5PP1/1R4K1 w - - 4 34;g1f1 c4d2 f1e1 d2b1;688;garfo igual
+ygh2X;7r/8/2Bp4/KP1Pk3/4Pp2/5Pp1/6P1/8 b - - 0 69;h8h2 b5b6 h2g2 b6b7;689;passado txp
+Pynnn;8/5p2/3r2k1/8/6p1/4NbP1/5P2/2R3K1 b - - 7 52;g6g7 e3f5 g7g6 f5d6;689;garfo igual
+xClzi;8/1p3p1k/4PPp1/6Pp/8/1pB1K3/7r/8 b - - 0 47;f7e6 f6f7 h2c2 f7f8q;690;passado txp
+N5QrT;3R4/1p3r1k/p3nB2/P4KP1/8/8/1P6/8 b - - 0 59;e6d8 g5g6 h7g8 g6f7;693;passado garfo desigual
+hKFCu;4R3/pp4p1/8/3b1kP1/3p4/4p3/4K3/8 b - - 3 60;f5g5 e8e5 g5f6 e5d5;693;garfo txp
+lkciJ;8/3k4/p3p1b1/N2p4/Pr3PPK/8/8/R7 b - - 3 38;d7e7 a5c6 e7d6 c6b4;694;garfo igual
+3tXul;8/8/2r5/4Bp2/5Pp1/R1p3K1/3k4/8 w - - 4 48;e5c3 c6c3 a3c3 d2c3;695;troca desigual
+49I7R;2r3k1/6p1/2p4p/pp6/2n1NP2/8/P1P3PP/4R1K1 b - - 0 24;c8e8 e4f6 g7f6 e1e8;695;igual
+nw229;1r4k1/5p1p/6p1/2N5/1p6/2b1P1P1/5PKP/1R6 b - - 3 25;g8f8 c5d7 f8g7 d7b8;697;garfo igual
+qA25U;3R4/8/4k3/1p1r1pp1/p4b1p/1P1B3P/2P1KP2/8 w - - 2 46;d8d5 e6d5 b3a4 b5a4;698;rei desigual
+AxpHZ;8/1kb3R1/8/2p1p3/bpP1P1P1/pP2KP2/P6P/8 w - - 9 42;e3d2 a4b3 a2b3 a3a2;699;passado desigual
+5QiLP;8/6p1/r6p/2N1p3/8/p5P1/K1nk3P/2R5 w - - 9 51;c1c2 d2c2 c5a6 e5e4;700;defesa rei desigual
+msOrz;8/8/8/3p1k2/1p2pr2/p3Kp2/P1P2N2/4R3 b - - 3 53;d5d4 e3d4 e4e3 d4e3;701;rei desigual
+kB67I;6k1/4rppp/8/8/2p5/4B3/PP1K1PPP/8 b - - 2 27;g8f8 e3c5 f8e8 c5e7;701;txp
+6bJPj;3r4/p5p1/2p5/2N2k1p/1PP2P1P/8/P2p2P1/3K4 b - - 0 34;f5f4 c5e6 f4e5 e6d8;702;garfo txp
+flOuM;8/1k4p1/2p1rpp1/4n3/1N6/1P5P/5PP1/2R3K1 w - - 1 31;c1e1 e5f3 g2f3 e6e1;703;igual
+7qGsv;8/8/8/3pK2p/2pRb2P/2P3k1/8/8 w - - 4 51;d4d5 e4d5 e5d5 g3h4;707;troca txp
+ZfDHE;6k1/5ppp/1b2r3/8/1B6/4p3/1P4PP/R6K b - - 0 31;e3e2 a1a8 b6d8 a8d8 e6e8 d8e8;710;mate igual
+1PEAZ;8/6pp/2N1pp2/3k4/3P4/r2K4/2R3PP/8 w - - 8 37;c2c3 a3c3 d3c3 d5c6;711;troca desigual
+3cN85;6k1/5pp1/6p1/8/5P2/5K1P/r3B1P1/8 b - - 1 34;f7f6 e2c4 g8f8 c4a2;713;garfo txp
+JqcWs;2r3k1/p6p/1p3pp1/8/PP6/r3P1B1/1RPR1PPP/6K1 w - - 1 30;a4a5 a3a1 b2b1 a1b1 d2d1 b1d1;715;mate desigual
+lJO76;8/6p1/1r2pk1p/pPNp1p2/P2P1P2/4P2P/6P1/6K1 b - - 0 37;b6b8 c5d7 f6e7 d7b8;716;garfo txp
+Be0Uc;3r3k/1p2N2n/p2p1p1r/2p5/P1P1P2P/1P3P2/2KRB3/8 b - - 0 32;h6h4 e7g6 h8g7 g6h4;718;garfo desigual
+LXeTr;r4k1n/2b2p2/2p4p/1p3Rp1/1p1P4/PBP1R2P/5PP1/6K1 w - - 0 31;a3b4 a8a1 b3d1 a1d1 e3e1 d1e1;719;mate desigual
+UnLv2;2r5/4kp1p/4p1p1/4P3/p7/2BK1P2/r3BP1P/2R5 b - - 0 29;e7f8 c3b4 f8e8 c1c8;719;desigual
+6dfOz;r5k1/pp4pp/4pr2/3P4/2nP4/8/P4PBP/R4RK1 b - - 0 18;e6d5 g2d5 g8f8 d5c4;721;garfo desigual
+lsvSq;8/5pk1/1PR1pb2/5p1p/5P1P/r1P2KP1/8/8 b - - 0 38;a3c3 c6c3 f6c3 b6b7;723;passado desigual
+W3IDA;r5k1/p3r1pp/1nR1P3/8/1PP5/8/P6P/2KR4 b - - 0 29;a8c8 c6c8 b6c8 d1d8 e7e8 d8e8;724;mate garfo desigual
+4dncY;r6k/3RNpbp/6p1/8/4P3/5B2/p1P2PPP/K7 w - - 2 33;e4e5 g7e5 d7d4 e5d4 c2c3 d4c3;727;mate desigual
+1JIeK;5r2/3R1p1p/4pkp1/2P5/r2P4/2n3PP/5PB1/5RK1 w - - 3 33;f1c1 c3e2 g1h2 e2c1;727;garfo desigual
+14wQr;5k2/1p5p/2b3p1/1p6/3r1PP1/1Bn3KP/PP6/3R4 w - - 0 35;d1d4 c3e2 g3f2 e2d4;729;garfo igual
+ftRDo;k7/7R/1K6/2r1N3/Pn6/8/2r3P1/8 b - - 2 42;c5e5 h7h8 e5e8 h8e8 c2c8 e8c8;730;mate desigual
+foUPD;8/4r1p1/3kp1p1/2pnR1P1/3p1P2/PB1P2K1/8/8 w - - 1 47;b3d5 e6d5 e5e7 d6e7;735;troca desigual
+iwqDE;r5k1/5ppp/2b1p3/RR2P3/8/8/5PPP/3r1BK1 b - - 0 29;a8a5 b5b8 d1d8 b8d8 c6e8 d8e8;737;mate desigual
+JRlRn;5b2/5pkp/4p1p1/4P1P1/5P2/3pK2P/1prB4/1R6 b - - 3 46;f8c5 e3d3 c2d2 d3d2;741;presa rei igual
+4UnHU;b2r2k1/5pp1/p3p2p/1p6/8/2PB2P1/PP3P1P/3R2K1 b - - 2 27;a8f3 d3h7 g8h7 d1d8;743;igual
+HhZYA;8/1p3k2/5rb1/4KPR1/8/1P4P1/2P5/8 b - - 0 49;g6f5 g5f5 f6f5 e5f5;747;troca desigual
+qTqTU;6rk/pp5p/3pp3/2p1p2N/4P3/3P4/2P5/2RK2rR w - - 2 33;h1g1 g8g1 d1d2 g1c1;747;desigual
+NNMBZ;1r6/p3kp2/1bp1p2p/4P1p1/P4P2/2P3B1/5P1P/1R4K1 w - - 1 22;a4a5 b6f2 g1f2 b8b1;755;igual
+nGqRG;2k5/p1P2ppp/p3p3/3p4/3Pn3/b4N2/P3nPPP/1R3K2 w - - 0 30;f1e2 e4c3 e2d2 c3b1;759;garfo igual
+jqJro;8/5B2/5Kp1/5pPk/4r3/8/8/8 b - - 5 69;f5f4 f7g6 h5h4 g6e4;761;garfo txp
+BP7dS;8/7p/R2rkPp1/8/6P1/4K3/2b5/8 w - - 3 53;a6d6 e6d6 f6f7 d6e7 f7f8b e7f8;762;rei txp
+pCB4C;8/8/2p4p/2P5/3p1PK1/p2k1BPP/Pr2R3/8 w - - 10 46;g4f5 b2e2 f3e2 d3e2;763;troca setima desigual
+GorfS;8/8/8/r7/3N4/8/5KP1/3k4 b - - 1 47;d1d2 d4b3 d2d3 b3a5;763;garfo txp
+BNqyE;5r1k/3r1pp1/2R1p3/p2pb3/P7/3BP2P/5PP1/1R4K1 b - - 0 25;f8b8 b1b8 e5b8 c6c8 d7d8 c8d8;767;mate garfo desigual
+iZuWm;5k2/8/5bP1/p7/1pn5/8/PPP5/1K2R3 w - - 0 31;e1f1 c4d2 b1c1 d2f1;767;garfo desigual
+uxur4;8/7k/7p/8/2P1Pb2/3KNr1R/8/8 b - - 8 55;f3e3 h3e3 f4e3 d3e3;771;troca desigual
+ZSIvW;8/8/1R1P4/1P2n1k1/4P3/1r2N3/4K3/8 b - - 0 63;b3e3 e2e3 e5c4 e3d4;771;rei desigual
+gyn98;5n2/pp3k2/8/2Pp4/1P1P3P/B1n2Pb1/P7/4R1K1 w - - 0 35;e1c1 c3e2 g1g2 e2c1;771;garfo desigual
+LxDu9;8/4N1pk/8/6n1/1p2p3/pPr5/P7/1K3R2 b - - 3 39;g5f3 f1h1 f3h2 h1h2 c3h3 h2h3;772;mate igual
+5dxwX;8/4n3/4p1k1/R3P1pp/p2K4/Pb2P2P/1P3PP1/8 w - - 6 34;e3e4 e7c6 d4c5 c6a5;772;garfo desigual
+CTYEb;6k1/p4p1p/2p1b1p1/3rP3/3b4/1PBB3P/PKP3P1/3R4 w - - 2 28;d3c4 d4c3 b2c3 d5d1;774;desigual
+mTgwQ;8/2k2pp1/p2b4/3R1PP1/1pr5/8/PPr5/1KNR4 w - - 5 31;d5d6 c2c1 d1c1 c4c1 b1c1 c7d6;778;troca desigual
+Ees1a;6R1/pk5N/8/8/8/1p5K/8/8 w - - 1 70;g8b8 b7b8 h7f6 b3b2;778;passado rei desigual
+eeQe5;8/8/3r1pk1/1K4pp/3N4/4PRP1/5P2/8 w - - 12 59;d4f5 d6d5 b5c4 d5f5 f3f5 g6f5;779;troca desigual
+Wsuho;2r3k1/p5p1/1p3pN1/8/8/P1N4P/1P3PPK/4r3 b - - 1 27;e1f1 g6e7 g8f8 e7c8;780;defesa garfo igual
+NAG5O;r4rk1/1b1p2pp/p7/1p1N4/2p1BP2/P7/1PP2KPP/3R4 b - - 0 23;b7d5 e4d5 g8h8 d5a8;781;garfo desigual
+sZr71;4r3/2p2p2/1kb5/2p1BP1p/P2n4/1P1N4/1KP5/4R3 w - - 1 36;e5c7 b6c7 e1e8 c6e8;782;rei desigual
+o0wF5;8/4knp1/p4p2/2pP3P/PpPp3K/1P1Bb3/8/5R2 w - - 6 51;h4g4 f7e5 g4f5 e5d3;782;garfo igual
+OGNYk;8/8/r2kp1p1/P2n1p1p/R4P1P/6P1/3BK3/8 w - - 3 39;d2c1 d5c3 e2d3 c3a4;782;garfo igual
+8JfWQ;2r5/2P1pk2/8/2R5/1p1n4/1P3P2/2p3PK/4R3 w - - 3 48;g2g4 d4f3 h2g2 f3e1;783;garfo igual
+9Z2L9;r4rk1/4p3/5pp1/2p5/2N2PPp/7P/1p6/1K1R3R w - - 0 32;d1d7 a8a1 b1b2 a1h1;784;espeto desigual
+uKplx;8/p5p1/8/3n3k/p1p2R2/2P5/1P4K1/8 w - - 2 49;f4c4 d5e3 g2f2 e3c4;787;garfo txp
+jQ3bf;6k1/2r2ppp/p1r5/4p3/6P1/2p3BP/PP2N3/2K4R w - - 0 25;e2c3 c6c3 b2c3 c7c3 c1d2 c3g3;787;garfo desigual
+k7vLo;2k3r1/ppp4R/2b5/b1P1B3/8/P3pBP1/1P4K1/8 b - - 1 26;c6f3 g2f3 e3e2 f3e2;788;rei desigual
+mAJ16;1b6/p7/R3n1P1/3kp3/5p2/8/P2P1P2/5K2 w - - 5 40;a6e6 d5e6 g6g7 e6f7 g7g8q f7g8;788;rei txp
+26WvB;6k1/1p3rpp/4b3/NB1p4/3P4/2P1b1P1/1P4K1/5R2 b - - 3 30;e6h3 g2h3 f7f1 b5f1;790;rei desigual
+fNaAW;5r2/p2R4/2B5/3Pkrp1/1P6/P5P1/6P1/6K1 w - - 9 40;d7a7 f5f1 g1h2 f8h8 a7h7 h8h7;790;mate igual
+j6wla;8/6b1/4k1p1/p2np3/Pp2R3/6P1/1PPR2K1/8 w - - 0 41;e4c4 d5e3 g2f2 e3c4;790;garfo igual
+fZtjg;8/4k3/8/p4b2/3RNK1P/6P1/8/4r3 b - - 11 63;e1e4 d4e4 f5e4 f4e4;791;troca desigual
+2HYr8;8/8/1p6/p6k/2P3Rp/3n1P2/P6K/8 w - - 3 45;h2h3 d3f2 h3h2 f2g4 f3g4 h5g4;791;troca garfo txp
+OqU0t;5r2/1k5p/1BbP2p1/4N3/1P3n2/1p6/1P4PP/2R3K1 w - - 2 40;c1c6 f4e2 g1h1 f8f1 b6g1 f1g1;791;mate desigual
+Ju30Y;3r4/6k1/2np1p1p/3R3P/1p3PP1/1B3K2/2P5/8 w - - 1 34;d5b5 c6d4 f3e3 d4b5;791;garfo igual
+5MOIg;3r4/1p3p1p/p4k2/4RB2/2P5/8/PP3P1K/8 w - - 1 29;e5d5 d8d5 c4d5 f6f5 d5d6 f5e6;792;troca desigual
+TF63u;8/8/8/1k6/1ppn4/8/1K6/R7 w - - 4 88;b2c1 d4b3 c1b1 b3a1;792;garfo txp
+oxwgf;8/6K1/8/7p/6P1/1kp1R2P/pp6/1B6 w - - 0 47;b1a2 b3a2 e3c3 b2b1q;793;passado rei desigual
+Cmung;4r1k1/p7/6r1/2p3p1/5pR1/1P3B2/P4PP1/2R3K1 w - - 0 28;c1c5 e8e1 g1h2 g6h6 g4h4 h6h4;793;mate desigual
+Nnw2f;6k1/8/3Np1p1/8/6rp/1K3R2/1P6/8 w - - 0 43;f3h3 g4g3 h3g3 h4g3;793;desigual
+t2Ful;8/4r1kp/1p1N2p1/p6P/P2p4/P2Np3/6P1/6K1 b - - 0 35;e7c7 d6e8 g7f7 e8c7;793;garfo desigual
+92XjM;7r/7P/2p1p1K1/4k1B1/8/8/8/8 b - - 2 59;c6c5 g5f6 e5d5 f6h8;794;garfo txp
+wh8No;4r3/p6p/4P1k1/1p1P1R2/2n1K1P1/8/PP5P/8 w - - 1 39;f5f1 c4d2 e4e5 d2f1;795;garfo desigual
+KaYWo;8/8/p4kp1/1p6/2p1KB2/1r6/2B5/8 b - - 3 38;b3b2 f4e5 f6e6 e5b2;795;garfo desigual
+Fn1n1;r5k1/pp1P2pp/2p5/3n4/8/2P2R1P/PP2r1P1/5RK1 b - - 0 29;a8d8 f3f8 d8f8 f1f8 g8f8 d7d8q;795;passado desigual
+d9oMa;6k1/pp1R1p1p/5p2/4p3/5nPN/2K5/PP3r1P/8 b - - 1 30;f2h2 d7d8 g8g7 h4f5 g7g6 d8g8;796;mate igual
+7sCXg;8/2R5/pk2K3/1p5p/2p1B3/P1P5/6pr/8 w - - 7 61;c7c6 b6a5 e4g2 h2g2;797;defesa setima rei desigual
+tsBtS;8/8/7k/1R1R2p1/p7/P3bPKP/2r5/8 w - - 2 58;d5d6 h6h5 b5g5 h5g5;797;defesa rei igual
+jd6ye;6k1/2b2p1P/4p1p1/1K1n4/3B4/1P6/2r2P2/4R3 b - - 0 39;g8h7 e1h1 c7h2 h1h2 h7g8 h2h8;797;mate desigual
+vfIHS;8/2RR1pkp/4pNp1/4P3/1r3P1n/7P/r4P2/6K1 b - - 4 42;b4b1 g1h2 a2f2 h2g3 f2f3 g3h4;798;defesa rei desigual
+5IAcF;5r1k/5p1p/5p2/p3pP2/2r1Q2B/8/P6P/5R1K b - - 0 28;c4e4 h4f6 h8g8 f1g1 e4g4 g1g4;798;mate igual
+Diwty;r1Q3k1/p3rppp/8/8/4p3/1P2P1Pb/P2R1P1P/2R3K1 b - - 0 30;a8c8 c1c8 h3c8 d2d8 e7e8 d8e8;798;mate garfo desigual
+btvSy;8/p4kB1/8/2p2P2/2P3PK/1P6/P3r3/8 w - - 1 46;g7h8 e2h2 h4g5 h2h8;798;setima espeto txp
+18q78;8/4pk2/3p1n2/5K2/8/8/5R2/8 b - - 5 61;e7e6 f5g5 f7e7 f2f6;801;rei txp
+DLB9s;r5k1/6pp/P1b5/5N2/3p4/6P1/5K2/R7 b - - 7 45;a8d8 f5e7 g8f7 e7c6;801;garfo igual
+FyoOM;8/1pk2p2/p3p3/P2nR1p1/1P6/2P2PP1/3rBK2/8 b - - 0 41;d5c3 e5c5 c7d6 c5c3;802;garfo igual
+8n0OD;1n2r3/7k/3b1p1p/2p1p1p1/1p2N3/pP5R/P1P2P1P/1K6 b - - 1 37;d6f8 e4f6 h7g6 f6e8;810;defesa garfo desigual
+wI9jn;6k1/1r6/6p1/8/p7/3NP3/1p2KPP1/1R6 w - - 0 39;b1b2 b7b2 d3b2 a4a3 b2d3 a3a2;811;passado setima desigual
+OGiVU;2r5/5pk1/1Kp5/1p1bP1B1/p7/P5P1/7P/2R5 b - - 0 31;c8h8 g5f6 g7g6 f6h8;814;espeto igual
+jeXzY;4b1k1/5pbp/6p1/8/3n2P1/6BP/B4P2/R5K1 w - - 0 28;a1e1 d4f3 g1g2 f3e1;816;garfo desigual
+rUuuN;4r3/1p3k1p/p3nBp1/3BP1P1/P1Pp3P/1P2n1K1/8/3R4 w - - 2 37;d1d4 e3f5 g3f2 f5d4;817;garfo desigual
+xCpXM;8/6r1/3N4/KP6/8/8/5k2/8 b - - 0 52;f2e3 d6f5 e3f4 f5g7;820;garfo txp
+FD8jS;7r/3k1p1P/4p3/1p1pBn2/1P2n3/2P4R/4K3/8 b - - 4 39;e4g5 e5h8 g5h7 h3h7;821;setima desigual
+M051T;4r2k/3p3p/p5p1/1p6/7P/1B3K2/P2B1b2/8 b - - 2 39;f2h4 d2c3 e8e5 c3e5 h4f6 e5f6;822;mate igual
+YWi4v;4k3/N4bpp/1p6/2pn4/6P1/P7/P1K4P/3R4 w - - 0 29;a7b5 d5e3 c2d2 e3d1;822;garfo igual
+Rem4e;8/p4k2/p1r3p1/3n1p1p/8/1N5P/5PP1/R5K1 b - - 3 35;f7e6 b3d4 e6d7 d4c6;823;garfo igual
+2FtAY;8/8/2pkrpp1/2R4p/7P/4B1P1/4KP2/8 w - - 4 47;e2d3 e6e3 f2e3 d6c5;830;troca desigual
+LQ8F6;8/8/r3P2p/4K1k1/1P4P1/3N3p/4P3/8 b - - 2 55;a6e6 e5e6 h3h2 d3f2;830;defesa rei txp
+la0HH;4B3/8/7p/3kp3/5p1P/2R2P2/2p2PK1/2r5 w - - 5 46;e8c6 d5d4 c3c2 c1c2;831;defesa setima rei desigual
+2wQeC;8/1bp3pp/p3k3/6r1/2PBp3/1P4P1/P4R1P/6K1 w - - 1 32;g1g2 e4e3 g2f1 e3f2;833;passado igual
+v89cb;1r4k1/p4rp1/3p2np/5pB1/2B2P2/1P6/P1P3PP/4R1K1 w - - 0 24;c4f7 g8f7 g5h6 g7h6;834;rei desigual
+YU9RD;8/8/8/2P3N1/K3p1p1/P1r3P1/5k1P/8 b - - 2 58;e4e3 g5e4 f2g1 e4c3 e3e2 c3e2;834;garfo txp
+pDIIL;8/5pk1/p1R1n3/P3P2p/1bP1K2p/7P/6P1/8 w - - 2 43;c6a6 e6c5 e4f5 c5a6;835;garfo desigual
+wKz6A;8/4k1pp/4p3/pr1pN3/8/1PK1P3/P5PP/8 b - - 4 33;b5b4 e5c6 e7d7 c6b4 a5b4 c3b4;837;troca garfo txp
+Opejv;1kr2r2/pp6/2p2p1p/5Rp1/2n1P3/2P4P/PPB3P1/1K3R2 w - - 2 30;f5f6 c4d2 b1c1 d2f1;839;garfo desigual
+9qxa9;5k2/p4pp1/7p/8/3b1PP1/1P1p3P/P1r2BK1/5R2 b - - 5 35;c2f2 f1f2 d4f2 g2f2 d3d2 f2e2 d2d1n e2d1;840;troca desigual
+r5mSh;5r2/6B1/p2p4/1pp4k/4p1N1/P1P5/1P3PK1/8 b - - 0 36;f8g8 g4f6 h5g6 f6g8 g6g7 g8e7;842;defesa garfo desigual
+7rSk0;7k/pp5p/2p2n2/3p4/3P1r2/1PN3R1/P1P3P1/3K4 w - - 7 32;c3e2 f4f1 d1d2 f6e4 d2e3 e4g3;842;garfo igual
+yo9L0;8/8/1p6/p2pk3/4npp1/2P5/PP2K1P1/3R4 w - - 0 39;d1h1 e4g3 e2d3 g3h1;842;garfo txp
+1OsOB;2r4r/pp6/2p5/3pk1p1/6Pp/1PNP1P2/P2K4/5R1R w - - 4 34;d2e3 d5d4 e3f2 d4c3;844;garfo desigual
+7y4Mu;8/1p6/p2B2p1/Pk2p2p/1P2P2P/5PK1/1r4P1/8 b - - 5 34;b2b4 d6b4 b5b4 f3f4;847;troca txp
+xjJ6S;8/8/4k1pp/5p2/3RpK1P/1r6/2n1N1P1/8 b - - 5 48;c2d4 e2d4 e6f6 d4b3;847;defesa garfo desigual
+pftOO;6k1/1r3ppp/1P2pb2/8/P7/2n1BN2/5PPP/1R4K1 w - - 1 34;b1c1 c3e2 g1f1 e2c1;847;defesa garfo desigual
+arPVl;8/2p3pp/5p2/1k2p3/1P4P1/B3Pb1P/3r1P1K/R7 b - - 1 28;d2f2 h2g3 f2c2 g3f3;847;rei igual
+nrkiA;2r3k1/1p3p1p/p5p1/3N4/8/1P5P/1b3PP1/3R2K1 b - - 2 24;b2g7 d5e7 g8f8 e7c8;847;garfo igual
+7EStf;4r3/5k1p/1p4p1/p3RpP1/3PbP2/P6P/3B4/5K2 w - - 1 39;e5b5 e4d3 f1g1 d3b5;850;garfo igual
+oyShp;r7/p1p1R3/1pk3p1/6B1/3nN1P1/8/1P3PP1/6K1 w - - 0 26;g5f4 d4e2 g1f1 e2f4;851;defesa garfo desigual
+KcqU7;1r4k1/1PR2p2/2n2P1p/8/4p3/3b4/6PP/4K3 b - - 2 39;c6a5 c7c8 g8h7 c8b8 a5b7 b8b7;852;setima desigual
+9Jhiz;8/8/8/5np1/R7/2P2k2/P1K5/8 w - - 6 42;a4c4 f5e3 c2b3 e3c4 b3c4 g5g4;853;defesa troca garfo txp
+i3ZHa;8/5R1p/2N3p1/8/4k3/5nPK/r6P/8 w - - 4 41;f7f4 e4e3 f4f3 e3f3;853;defesa rei igual
+rV8Dh;8/ppp1R3/2b5/5k2/4np1P/P1P3PK/1P3P2/8 w - - 6 35;g3g4 f5f6 e7e4 c6e4;859;rei desigual
+ipPjY;8/3nkp2/R5p1/7p/4KP2/8/8/8 w - - 6 60;f4f5 d7c5 e4d4 c5a6;859;garfo txp
+8nLvi;r7/pR6/2np1p1k/2p2P2/4n1K1/8/PPP5/5R2 b - - 2 32;c6e5 g4f4 e4g3 f4g3;863;defesa rei desigual
+nwcmi;8/6pk/2K2p2/3n1r2/2P5/5R1p/7P/8 w - - 0 46;f3f5 d5e7 c6d7 e7f5;864;garfo txp
+vKbXW;8/8/6p1/R7/2k5/1pb3P1/4K2P/8 w - - 0 50;a5a8 b3b2 a8c8 c4b3;865;defesa passado txp
+m7RUY;2r5/pp5N/3kn1p1/1P3p2/8/8/7P/3R3K b - - 2 44;d6c5 d1c1 c5b5 c1c8;865;espeto igual
+J1YOw;6k1/N6p/1R4p1/2p1p1r1/2P4R/7K/1P6/6r1 w - - 5 44;b6b8 g8g7 b8b7 g7f6;866;defesa rei desigual
+xjRjq;2k5/p1p5/1p6/3R1p1p/1P3Np1/P1P3P1/2n3KP/7r b - - 7 35;c2e3 g2h1 e3d5 f4d5;866;rei igual
+TLrXx;6k1/6b1/4p3/2p2p1R/1P1p1Pp1/3R4/1PKN2r1/r7 b - - 0 42;a1c1 c2c1 g2g1 c1c2;866;rei desigual
+MAeCi;2k2r2/1pp5/p4p2/5n1p/2B2P1n/2P1B3/P1P1KP2/7R b - - 1 21;h4g2 c4e6 c8b8 e6f5;866;garfo desigual
+onRHY;8/6N1/6pp/8/8/3k2P1/2rp1P1P/3R1K2 w - - 4 41;g7e6 c2c1 e6f4 d3c2 f1e2 c1d1;867;defesa desigual
+FlxuD;6k1/2p2pp1/2p4p/2Nnr3/RP1pP3/3P1P1P/2P1K1P1/8 w - - 2 24;c5b3 d5c3 e2d2 c3a4;868;garfo igual
+zOfjF;8/1p1k2R1/p3r1p1/3p1p2/1Pn5/P1PK4/2N3P1/8 b - - 3 37;d7c6 c2d4 c6d6 d4e6;868;garfo igual
+G4frY;5r2/3R2k1/p5p1/8/1p6/1rn4P/6P1/5R1K b - - 2 37;g7h6 f1f8 b3b1 h1h2;871;defesa desigual
+9f2WF;8/2k5/1p1p4/r2P2NP/8/2N5/2b2PK1/8 b - - 0 37;a5c5 g5e6 c7d7 e6c5;871;garfo igual
+65JBr;8/p2R4/1ppn4/3k2p1/5pN1/8/KP6/8 w - - 3 46;g4f6 d5e6 d7d6 e6d6;874;defesa rei desigual
+M9Itt;6k1/p4rb1/1p5B/5P2/6K1/P2p4/6R1/8 w - - 0 43;h6g7 f7g7 g4f3 g7g2 f3g2 d3d2;875;troca passado setima desigual
+c7AHF;8/8/3nk1p1/2R1ppK1/1P6/8/8/8 w - - 4 63;b4b5 d6e4 g5g6 e4c5;875;garfo txp
+Eok6Q;6k1/1p1R1p2/p4B2/4P2p/1P2K3/7P/5P2/4r1n1 w - - 10 40;e4d5 e1d1 d5e4 d1d7;876;espeto igual
+tGZiH;8/8/1p5p/1P6/P6P/1P6/2b1Kpk1/2R5 w - - 2 46;c1f1 c2d3 e2d3 g2f1;877;troca txp
+7xdO6;5r2/pp1bk1p1/4pr1p/2Pp1P1P/3K1RP1/P2B4/8/5R2 w - - 5 35;f5e6 f6f4 f1f4 f8f4;878;desigual
+W3BvY;8/ppp4p/5p2/8/P1P4P/1Pkb1KP1/3RnP2/8 w - - 7 38;d2e2 d3e2 f3e2 c3b3 e2d3 b3a4;879;troca txp
+8UR9y;r1r3k1/6p1/2p1p1Np/p1P2p2/3PnP1R/8/6PP/3R2K1 b - - 2 28;a5a4 g6e7 g8f7 e7c8;879;defesa garfo desigual
+5Tmgv;8/8/8/pk6/1b5R/1K6/1P6/8 w - - 14 54;h4c4 a5a4 b3c2 b5c4;881;txp
+HG2M3;r2k4/P3R2R/1K4p1/2n2r1p/8/8/6P1/8 b - - 2 54;c5a4 b6b7 a8a7 b7a7;882;defesa rei desigual
+LV1R3;8/1p4kp/6p1/P1B5/6P1/5K1P/1P2r3/8 b - - 2 51;e2b2 c5d4 g7f7 d4b2;884;garfo txp
+GWLw0;1r4k1/5p1p/3p4/3P2p1/4PnP1/1p2R1KP/6B1/1N6 w - - 0 37;e3c3 f4e2 g3f2 e2c3;884;garfo desigual
+RfSOL;8/7p/R2b2p1/2p2pk1/2P5/PP4PP/3r2BK/8 w - - 1 43;h3h4 g5g4 a6d6 d2d6;886;defesa rei igual
+VpR1n;r7/p4pkp/1p1N1np1/8/1P6/P6P/3R2P1/6K1 b - - 0 31;a8d8 d6f5 g6f5 d2d8;886;igual
+mGI4U;6k1/5pp1/2b1p3/1pBpP1NP/1PnP4/8/r4PK1/3R4 w - - 1 40;g5f3 c4e3 g2g3 e3d1;888;desigual
+Ph81t;2b5/8/k5p1/2KBBp1p/5P2/7r/8/8 b - - 3 59;h3d3 d5c4 a6b7 c4d3;889;garfo igual
+9B1kz;3rk3/6R1/7p/8/p7/1B4Pb/P2r1P1P/2R3K1 w - - 0 29;b3f7 e8f8 g7g8 f8f7 g8d8 d2d8;890;defesa rei desigual
+vcpa3;8/8/1p3kp1/6Np/7P/1B4P1/Pb1r1P2/5K2 b - - 1 32;b2d4 g5e4 f6g7 e4d2;890;garfo igual
+EZBk6;8/5R2/8/8/2bp3P/2k1p3/8/4K3 w - - 4 61;f7c7 d4d3 c7c4 c3c4;892;troca txp
+cquLH;5r2/pp4k1/3p2np/2p3p1/8/2PB2P1/P1P3P1/5RK1 w - - 0 25;d3g6 f8f1 g1f1 g7g6;893;troca desigual
+fXIl7;8/pR6/2p3k1/6P1/7P/2bn4/P5P1/6K1 w - - 1 30;b7a7 c3d4 g1f1 d4a7;893;garfo desigual
+Jk7ma;6r1/8/3N4/4K1k1/8/8/3n4/8 b - - 9 69;g8d8 d6f7 g5g4 f7d8;894;defesa garfo desigual
+k1q4O;8/7p/8/6P1/5r1P/2kp1N2/3R1K2/8 w - - 1 46;f2e3 f4f3 e3f3 c3d2;895;troca desigual
+x0iqb;8/R7/p2kp3/1p1P4/8/8/1r1B2K1/8 w - - 0 48;a7a6 d6d5 g2f3 b2d2;895;setima rei desigual
+aoee7;8/1p1n2k1/p1p1B3/4p1pR/2prP1P1/4KP2/PP6/8 w - - 0 33;h5g5 g7f6 g5f5 f6e6;896;defesa rei igual
+uNTV2;3r4/1p4k1/1bb2pB1/p6p/5NpP/P5P1/1P3P2/4R1K1 w - - 1 37;f4e6 g7g6 e6d8 b6d8;898;rei desigual
+VUKJL;r2r3k/4bp2/2R5/p2pPRpp/3P2N1/1P4P1/P6P/6K1 w - - 0 35;c6h6 h8g7 h6h5 g7g6 g4e3 g6h5;899;rei desigual
+Bwwae;5kr1/pp3p2/8/2p5/5N1p/P1P2Rn1/1P5K/8 b - - 3 36;g8g5 f4e6 f8e7 e6g5;899;igual
+T4NCm;4R3/pp3p2/1kp2r2/3p4/3P1b2/2P5/PP1N4/2K2R2 w - - 0 32;e8g8 f4d2 c1d2 f6f1;900;defesa desigual
+HtpDE;3r4/8/8/p1p2k1p/PpN1pP2/1P4PK/4R3/8 w - - 2 45;e2d2 d8d2 c4d2 e4e3;901;setima desigual
+nJbiS;1b6/p4kpp/1pp2n2/8/4rN2/2P1B2P/PP3PP1/3R2K1 w - - 1 24;b2b3 b8f4 e3f4 e4f4;902;desigual
+PQ74E;2nr4/1R6/2P2kpp/p7/8/P7/1P1N4/2K5 b - - 0 36;d8d6 d2e4 f6e5 e4d6;907;garfo igual
+WUG1v;8/8/8/3N4/6p1/6P1/r4P2/3k1K2 b - - 21 54;a2a4 d5c3 d1d2 c3a4;911;garfo txp
+ugOqB;2k5/8/p1P2p2/3KBr2/6p1/8/P7/4R3 w - - 1 52;d5e6 f5e5 e1e5 f6e5 e6e5 g4g3;913;troca desigual
+6iMJp;3r4/5p1k/p4p1p/1p2nP2/2p1R1P1/2P3PP/P3R3/6K1 w - - 4 37;e4d4 e5f3 g1f2 f3d4;915;garfo igual
+OnESR;6k1/P4pp1/7p/4n3/3P1P2/7r/4n1K1/R7 b - - 2 39;h3g3 g2f2 e5g4 f2e2;919;defesa rei desigual
+0I50N;r3k2r/pp3pp1/2p5/5R2/PP1Pn3/4P1pP/6P1/R3B1K1 b kq - 0 25;g7g6 f5e5 e8d7 e5e4;919;garfo desigual
+nUs4i;8/3b4/1R4p1/2pB1pkp/2Pb4/8/P6K/8 w - - 1 50;b6d6 d4e5 h2h3 e5d6;919;garfo igual
+wO0Yu;8/pb3pp1/1p2k3/4p3/PP4n1/4r1P1/1B2N3/4R1K1 b - - 0 34;e3b3 e2d4 e6d5 d4b3;920;desigual
+BuNlu;R7/6pk/7p/3n4/p7/2K3P1/8/8 w - - 2 57;c3c4 d5b6 c4b5 b6a8;921;garfo txp
+FovYQ;8/p6r/1p3k1P/2p5/B2p1KP1/8/8/8 b - - 2 56;h7h6 g4g5 f6g7 g5h6;922;defesa garfo txp
+IDlfw;6k1/1R1P1p1p/p5p1/8/P2b1BKP/6P1/4r2r/8 b - - 3 30;h7h5 g4g5 d4f6 g5f6;923;rei desigual
+Jd07U;2k3r1/5p2/p4B2/2b1Pp2/2Rp4/1P6/P5bP/5RK1 b - - 1 29;g2f1 g1f1 c8d7 c4c5;924;rei desigual
+y8ats;8/6n1/4pk1R/7P/6P1/r7/6K1/8 b - - 0 50;f6g5 h6g6 g5f4 g6g7 a3a2 g2h3;924;defesa setima garfo desigual
+iMF6m;6k1/5p1p/6p1/3p4/1p6/1Prp2P1/R1B4P/6K1 w - - 0 35;a2a8 g8g7 c2d3 c3d3;926;rei desigual
+AjYL8;8/8/p7/1p3r2/2k3p1/P3K3/1P2N1P1/8 b - - 5 42;c4b3 e2d4 b3b2 d4f5;927;defesa garfo txp
+uvTac;2r2k2/4np1p/6p1/1P1p4/R2P4/3rP1N1/2p2PPP/2R3K1 w - - 1 38;a4a2 d3d1 g3f1 d1c1;927;desigual
+cBjY7;8/1pp1B1k1/1p2p1p1/4p2R/1P2P3/r4r2/2P2P2/2K3R1 w - - 0 25;h5e5 a3a1 c1b2 a1g1;927;espeto desigual
+CRq8a;8/2R3pp/p2k1p2/3n4/3N4/PP1Pr1P1/7P/2K5 w - - 9 37;d4f5 d6c7 f5e3 d5e3;928;rei igual
+nkXto;8/p3k3/1p3RBp/1Pp1p1p1/2Kp4/4r1P1/P6P/8 w - - 10 37;f6f7 e7e6 g6f5 e6f7;929;defesa rei desigual
+n0QR7;5r2/1R6/1p5k/p4p2/8/1P2n3/PBP5/1K6 b - - 0 36;f5f4 b2g7 h6g5 g7f8;929;garfo igual
+lIebB;8/1p6/2p1R3/5K2/P1Pk2BP/4bpr1/P7/8 w - - 0 48;e6e4 d4d3 g4f3 g3f3;930;defesa rei igual
+JJZoL;5k2/3R4/8/4NpPp/2P5/2n3P1/3prPK1/8 w - - 0 51;e5g6 f8e8 d7d2 e2d2;932;setima rei igual
+AcYOS;4r3/2k2p1p/Rp4p1/3Pbp2/2PBp3/1P6/1P4PP/6K1 w - - 0 25;d4b6 c7b7 a6a5 b7b6;934;defesa rei igual
+ukhpN;4r3/pp6/2kp2pp/8/2n5/5N1P/P4PP1/3R2K1 b - - 0 27;e8e2 f3d4 c6c5 d4e2;937;garfo igual
+Ubc8b;7r/p3kpp1/2p5/8/3pN1p1/8/PPP1KPP1/R1B4r b - - 0 22;h8e8 c1g5 e7d7 a1h1;938;desigual
+eOsO5;5R2/8/2K3p1/4kb1p/7P/6P1/8/8 w - - 4 47;f8a8 f5e4 c6c7 e4a8;939;espeto txp
+Cyy3g;6k1/1p2pp1p/1B2b1p1/2r5/8/5P2/5P1P/3R2K1 b - - 4 29;c5c3 d1d8 g8g7 b6d4 g7h6 d4c3;939;garfo igual
+l0Wez;4r3/2pR1p1k/p1p2p1p/2b2N2/4r3/2P5/PP3PPP/3R2K1 w - - 0 21;d7f7 h7g6 f7g7 g6f5;941;defesa rei desigual
+B1Tsf;6k1/p7/2p3p1/2pp1p2/4bR2/2P5/PP5P/6K1 w - - 0 32;g1f2 g6g5 f4g4 f5g4;946;presa txp
+JMAnm;1r6/5R2/p2k3p/1p1p4/3N4/8/7P/7K w - - 1 32;f7f6 d6e5 d4c6 e5f6;946;defesa rei desigual
+nixQ8;8/2k1n1R1/2p5/1pKP4/1P6/8/4r3/8 b - - 0 48;e2e5 g7e7 e5e7 d5d6 c7d8 d6e7;953;troca passado setima garfo desigual
+RCt0o;8/pp3pkp/1b4p1/8/8/1P4BP/1P2rPP1/3R2K1 b - - 6 27;e2b2 g3e5 g7f8 e5b2;953;garfo igual
+5zoI9;3k4/1b5p/6p1/pp2pp2/5n2/PB3P2/1P4PP/2K1R3 w - - 0 24;e1e5 f4d3 c1c2 d3e5;953;garfo igual
+koOpt;2r5/Rp2k1p1/3b1p1p/2N5/1P6/4PbP1/3K1P2/2R5 w - - 8 32;c5b7 d6b4 d2d3 c8c1;953;desigual
+1DBiI;5k2/3B4/1p5R/5p1P/8/8/4prP1/1K6 w - - 0 40;h6f6 f8e7 f6e6 e7d7;955;defesa rei desigual
+wxlr4;3r4/5ppp/1k1bp3/Rp6/3P4/1P2BP2/P4P1P/6K1 w - - 3 23;b3b4 d6b4 a5b5 b6b5;956;presa igual
+OnE2S;8/4npk1/1P6/K7/6pp/8/3R2P1/8 w - - 1 54;d2d4 e7c6 a5a6 c6d4 b6b7 d4c6;956;defesa garfo txp
+LxYXM;5k2/4rpp1/p6p/Pp6/1PnP4/8/4NKPP/2R5 b - - 1 35;c4e3 c1c8 e7e8 c8e8 f8e8 f2e3;957;igual
+pWq8h;8/5pp1/4p3/1n1k2p1/2RP4/2p2P1P/5KP1/8 w - - 0 42;c4c5 d5d4 c5b5 c3c2;959;passado rei txp
+AtL7l;8/6R1/8/p2k4/P1p2p2/2Kb4/8/8 w - - 0 56;g7g5 d5e4 g5a5 f4f3 a5a8 f3f2;959;defesa passado txp
+zXWBd;3n3k/1pp2rp1/p6p/4P3/5R2/2P5/PP4PP/6K1 w - - 0 26;f4f7 d8f7 e5e6 f7d6;960;defesa txp
+iej8B;8/2p2p2/2Nkp3/3R4/8/1P5P/r5PK/8 b - - 0 38;d6d5 c6b4 d5e4 b4a2;961;garfo txp
+yLFY2;8/p2r2k1/5P2/3P4/4K1N1/8/8/8 b - - 0 55;g7f7 g4e5 f7f6 e5d7;962;garfo txp
+m0G0m;6k1/R4p2/4p1p1/3p1n1p/5PPP/5K2/8/8 b - - 0 39;f5h4 f3g3 h4f5 g4f5;963;defesa presa rei txp
+0A4cc;4r1k1/pR4B1/3p3p/6p1/8/1P1n1P2/P4P1P/6K1 w - - 3 32;g7h6 e8e1 g1g2 d3f4 g2g3 e1g1;963;mate igual
+MleUh;5k2/2N2pp1/1p1p4/7p/2PPr1n1/5R2/PP6/2K5 b - - 0 28;e4d4 c7e6 f8g8 e6d4;963;igual
+OKTr5;8/p4pk1/3Nb2p/1P4r1/5K2/P3P3/8/1R6 b - - 0 42;g7f6 d6e4 f6g6 e4g5;963;garfo igual
+qnyMy;R7/3r2p1/p2N1pkp/1bP5/1P6/2B4P/5KP1/8 w - - 5 50;a8e8 d7d6 c5d6 b5e8;964;defesa desigual
+JOof4;5r1k/6pp/p4p2/1p1p1N2/b1rB4/P7/5PPK/4R3 b - - 1 31;g7g6 d4f6 f8f6 e1e8 f6f8 e8f8;965;mate desigual
+HGmWq;k7/p3R3/P2Np2p/2K1P1p1/r7/6rP/8/8 b - - 11 44;g3c3 c5b5 c3b3 b5a4;967;rei igual
+ng7ow;6k1/pR4pp/2pBp3/2P2r2/8/2n2PP1/P7/6K1 b - - 0 29;f5f3 b7b8 g8f7 b8f8 f7g6 f8f3;968;espeto igual
+y1bBj;2R2nk1/p4ppp/2N2n2/1p6/3p4/7P/1r3PP1/6K1 b - - 3 26;a7a5 c6e7 g8h8 c8f8 f6g8 f8g8;969;mate desigual
+wK0O2;8/6p1/pBr1p2p/Pk2K3/2p5/6P1/7P/3R4 w - - 3 35;e5d4 c6d6 d4c3 d6d1;971;espeto desigual
+mkudz;7k/pp1rn1pp/2p5/6B1/3b4/P5P1/3R2KP/5B2 b - - 2 26;h7h6 g5e7 d7e7 d2d4;973;desigual
+CgEQI;8/8/p4p1p/Pk1r1Pp1/1P1bK1P1/3R3P/8/8 b - - 4 44;d5d7 d3d4 d7d4 e4d4 b5b4 d4d5;974;defesa troca desigual
+wHIwN;r4rk1/ppp2pp1/3n3p/3N4/8/8/PPP2PPP/3R1RK1 b - - 1 16;c7c6 d5e7 g8h7 d1d6;975;desigual
+Ff0Hr;8/7R/8/1p2kp2/2b2N2/P1P3P1/1P1r3K/8 w - - 5 60;h2h3 c4f1 h3h4 d2h2 h4g5 h2h7;977;setima espeto igual
+96o5G;2r3k1/R4pp1/4pb1p/BB6/P7/4P1P1/1r3P1P/6K1 b - - 2 25;c8c2 a7a8 g8h7 b5d3 g7g6 d3c2;980;garfo desigual
+MBK8r;1Rbk2r1/2r1b3/p7/3pP2p/3P4/1P2N3/P5PP/2R3K1 w - - 8 32;c1c7 d8c7 e3d5 c7b8;983;rei desigual
+9rk0U;8/8/4R3/2p1kB2/5bP1/6r1/5K2/8 b - - 2 45;e5d4 e6e4 d4d5 e4f4;983;garfo igual
+cnu1z;5R2/r4pk1/2P1p2p/3pP1p1/3P4/4P2P/r4BP1/2R3K1 b - - 0 36;g7f8 c6c7 a7c7 c1c7 a2a1 g1h2;984;defesa passado setima igual
+vQzF6;7r/3r1p2/3bk3/4p1Bp/4P1p1/8/PPP3PP/3R1RK1 w - - 2 25;g5f6 d6c5 g1h1 d7d1 f1d1 e6f6;984;desigual
+AmilO;7k/N1R4p/1p4p1/1P6/1r6/p4P1P/6P1/7K w - - 0 43;c7c1 a3a2 h1h2 b4b1;986;passado desigual
+OnRmK;8/8/1p3k2/p3pr1n/P2P2pP/4N3/1P4K1/4R3 b - - 1 43;f5f4 e3d5 f6g6 d5f4;988;garfo igual
+m85cp;r5k1/p1R3pp/1p3p2/3p4/P2B4/4P1P1/4rnKP/R7 b - - 2 29;f2g4 g2f3 e2h2 f3g4;989;defesa rei desigual
+lO8wD;8/6kp/5p2/1B6/1rP5/3n2P1/P6P/2R3K1 w - - 4 36;c1c2 b4b1 g1g2 d3e1 g2f2 e1c2;989;garfo igual
+w0tGQ;3r4/pk3pb1/1pR1p1pp/1P1R4/2N5/7P/1P3PP1/6K1 b - - 0 31;d8d5 c4d6 d5d6 c6d6;989;igual
+dfT7Q;4r3/p4k2/5p2/8/1pp2b1B/2N5/PPK2PRP/8 w - - 1 30;c3d5 e8e2 c2d1 e2d2 d1e1 d2d5;990;setima garfo desigual
+AvyoG;6k1/bP3pp1/6p1/8/6P1/5K2/2r5/R7 b - - 3 44;c2f2 f3g3 f2b2 a1a7;991;setima rei desigual
+mB560;8/8/3k3p/3P1pp1/2n5/3R2P1/4K2P/8 w - - 2 50;e2d1 c4b2 d1e2 b2d3 e2d3 d6d5;994;troca garfo txp
+TB80P;1r6/7p/6p1/3N1p2/3k1P2/1B6/P5K1/8 w - - 1 37;g2f3 b8b3 a2b3 d4d5;996;troca desigual
+5zGSz;8/pR6/4r1k1/8/1P3n2/P6P/5KP1/8 b - - 0 46;e6e2 f2f3 e2a2 f3f4;997;defesa rei desigual
+tjK45;1R6/3p2B1/1Pb1k3/2P4p/4pP1P/8/4K3/1r6 w - - 1 54;b8e8 e6f7 e8h8 f7g7;997;defesa rei igual
+dOeXj;8/b5pk/2R5/p6p/6P1/5N1P/4r3/7K b - - 1 44;h5g4 f3g5 h7h8 c6c8 e2e8 c8e8;997;mate igual
+63Gt8;2r3k1/5ppp/4p3/P7/6P1/8/1b3PKP/2B4R b - - 0 31;c8c1 h1c1 b2c1 a5a6;997;desigual
+w4Xy1;3r4/2p5/4P1k1/p5P1/2p1NK2/8/PPP5/8 b - - 0 37;d8f8 e4f6 f8f6 g5f6;998;defesa troca txp
+F5O0d;7k/p4r2/R2P4/6p1/8/1PK5/P2B4/3r4 b - - 3 57;f7f3 c3c2 d1d2 c2d2;998;defesa rei igual
+oFZRO;2R4R/4k1pp/p3ppn1/8/P3PP2/1r6/5PKP/8 w - - 7 32;h8g8 g6f4 g2f1 b3b1 c8c1 b1c1;1002;mate igual
+suh7C;5r2/4NP2/1p5p/p1p5/2P1bk2/KP6/P7/4R3 b - - 0 55;f4e5 e7g6 e5f6 g6f8;1004;igual
+uyf78;8/8/2r3p1/p2k1p1p/3bp2P/1P2P1P1/2R2P2/3K4 w - - 0 38;c2c6 d5c6 e3d4 c6d5 d1c2 d5d4;1006;troca rei txp
+614sw;N7/1p3n2/r1k5/3pbPp1/1Pp5/2P4P/P2R4/R5K1 w - - 2 32;b4b5 c6b5 a8c7 e5c7;1016;presa rei desigual
+cuU0l;8/2k5/1p6/3K4/1rP5/8/2R5/5b2 b - - 4 57;b4c4 c2c4 f1c4 d5c4 c7c6 c4b4;1016;defesa troca desigual
+I6Lop;2r5/3b1p1p/1k2p1pP/1P1pP1P1/1K1N1P2/1Rp5/2P5/8 w - - 9 44;b3a3 c8c4 b4b3 c4d4;1017;garfo igual
+ZKTYm;2krr3/ppp2p1p/6p1/8/3b4/PR2P3/1PK3BP/7R w - - 0 23;e3d4 e8e2 c2c3 e2g2;1017;setima garfo desigual
+TSzOU;5k2/1P3ppp/2r1p3/2p1P3/2b2P2/2P1K3/2P3PP/r2R4 b - - 0 26;a1d1 b7b8q f8e7 b8b7 e7d8 b7c6;1019;passado garfo desigual
+VWg3C;2r5/4kppp/1N1p2b1/6P1/3Pp3/2P2P1P/8/4R1K1 b - - 2 28;c8c3 b6d5 e7d7 d5c3;1022;garfo igual
+1yG6k;5R2/5pp1/6kp/4P3/3r4/8/2p3PP/2B3K1 w - - 2 36;e5e6 d4d1 g1f2 d1c1 f8c8 f7e6;1023;garfo desigual
+OnvMG;8/p3Rpk1/bp3p1p/8/8/1P3P2/P4PKP/1B1r4 w - - 5 25;e7a7 a6f1 g2g3 d1b1;1026;igual
+l8MNo;3r4/2R4p/p3p1pk/1p3nN1/3n1P2/7P/PP3P2/4K3 b - - 3 28;f5g7 g5f7 h6h5 f7d8;1026;garfo desigual
+oKicw;8/p7/1p1kp1Rp/3p1n1P/5P2/4P3/2P2K2/8 w - - 10 43;f2f3 f5h4 f3e2 h4g6 h5g6 d6e7;1027;defesa troca garfo txp
+1ylf8;8/1p3pk1/1R3np1/8/8/PPr5/5K2/3R4 w - - 2 42;d1d6 f6e4 f2e2 e4d6;1027;garfo igual
+5xDyU;8/8/p1b5/P3kp2/2P3pp/5p2/2P4P/2K2NR1 w - - 1 38;c1d2 f3f2 g1g3 h4g3;1028;passado presa desigual
+U6L6m;6k1/p4n2/bp2PP2/5Kp1/4B3/1P6/P3r3/3R4 b - - 1 38;e2f2 f5g6 f7e5 g6g5;1028;defesa rei desigual
+JIu4H;1k1b4/8/4K3/6p1/6P1/5P2/4R1P1/2r5 b - - 4 62;c1c6 e6d7 b8b7 d7d8;1033;defesa rei desigual
+02myt;8/5r2/5P2/1p1pBk2/p1pP4/P1P2K2/1P6/8 b - - 4 46;f7f6 e5f6 f5f6 f3f4;1036;defesa zugzwang troca txp
+rC2Js;5rk1/p5pp/1p6/2p1p3/2P3R1/3PN2P/P1P1n1P1/7K w - - 0 31;g4e4 e2g3 h1g1 g3e4;1038;garfo igual
+XezJJ;8/p1r5/1pB5/4Rppk/6b1/4K3/P4B2/8 w - - 2 45;e5e6 f5f4 e3e4 g4e6;1039;desigual
+jqO2O;8/5p2/1pR1pk2/1P4p1/6K1/1P2b3/8/8 b - - 0 58;e3c5 c6c5 b6c5 b5b6;1040;troca txp
+GRgqm;8/pp3pkp/3r1pn1/8/8/1PB1R2P/1P3PPK/8 b - - 3 30;g7f8 c3b4 f8g7 b4d6;1040;igual
+eAjgj;4r3/1P3k2/P5p1/8/8/2p1RKB1/1r5P/8 b - - 0 55;e8e3 f3e3 c3c2 e3d2;1041;rei desigual
+7S35K;8/kp5P/2p4r/p2n1B2/P7/6R1/5PK1/8 w - - 5 53;g3h3 d5f4 g2f3 f4h3;1041;garfo igual
+EGa5M;4rk2/pR3pp1/1bB5/3p1p2/3P4/2P4P/PP1n1PP1/6K1 b - - 0 33;e8e2 b7b8 f8e7 b8e8 e7d6 e8e2;1041;espeto desigual
+nZ69k;6k1/1p4p1/pPp5/2Pp4/1n1P1RPP/8/5K2/8 w - - 0 39;h4h5 b4d3 f2f3 d3f4 f3f4 a6a5 f4e5 a5a4 e5d6 a4a3;1043;troca garfo txp
+Q6xoK;r7/p3Pkp1/1pp4p/5N2/2b2p2/5P2/P1P3RP/6K1 w - - 1 33;g2g7 f7f6 f5d6 f6g7 e7e8q a8e8;1044;defesa rei igual
+A2apI;6b1/6R1/1b5p/4KP1k/5P2/pp1P4/7P/B7 w - - 1 41;g7g8 b3b2 a1b2 a3b2;1045;passado presa desigual
+D0b7K;3r4/7R/5p2/1p3k2/b7/3p2P1/5P1P/2R1K3 w - - 0 41;c1c5 f5g6 e1d2 g6h7;1048;defesa rei igual
+e7Sxk;8/2P2k2/4bp2/p2p4/P2K1n2/1P3P2/7r/2R3R1 b - - 2 44;h2d2 d4e3 d2d3 e3f4;1048;defesa rei desigual
+0D6Yp;4r2k/2p2R2/1p1p3p/p1bP2pN/2P1r1P1/1P5P/6P1/5R1K b - - 0 32;e8e7 f7f8 h8h7 h5f6;1048;desigual
+tleL6;8/3R2k1/5rP1/4n2P/8/6K1/8/8 b - - 4 63;g7h6 d7h7 h6g5 g6g7 f6f3 g3g2;1050;passado setima desigual
+SyGEm;8/1bp1r1k1/1p6/pP3R1p/P4K2/4p2P/4B1P1/8 b - - 4 50;b7g2 f5g5 g7f6 g5g2;1051;garfo igual
+xQH5N;8/3PB3/4K1k1/1r6/8/8/8/8 b - - 0 64;b5b6 e7d6 b6d6 e6d6;1052;defesa troca txp
+TCWdE;8/1p4k1/p3n3/4R1p1/1PPr4/4K1P1/2P3P1/8 b - - 0 30;g7f6 e5e6 f6e6 e3d4;1052;troca desigual
+D75KV;8/8/8/8/5pR1/5k2/r4B2/5K2 w - - 3 47;g4g2 a2a1 f2e1 a1e1 f1e1 f3g2;1052;troca desigual
+RbmhS;3r2k1/6pp/p5p1/1p1p4/2pK1n2/1PP3R1/P5PP/R7 w - - 1 29;g3g5 f4e6 d4e5 e6g5;1052;garfo igual
+PfmhN;3r4/pp3kp1/3bpn1p/8/2B1p2B/4P3/PP3PPP/3R2K1 w - - 2 21;a2a4 d6h2 g1h2 d8d1;1055;desigual
+x57QT;8/1p6/2b5/2K5/8/p1k5/3R4/8 w - - 4 68;d2a2 c3b3 a2e2 a3a2;1056;passado rei txp
+k9V9f;8/1p3Rp1/p6p/3p3k/3bn3/4B1PK/P7/8 w - - 0 41;e3d4 e4g5 h3g2 g5f7;1056;garfo desigual
+VC7bh;1k5r/1p3R2/1n2P3/p7/3PN3/3K4/Pr6/2R5 w - - 0 37;e6e7 h8h3 e4g3 h3g3 d3e4 b2e2;1056;setima desigual
+sdZ7l;4k3/7p/3pN3/3PnPBP/2r1n3/4R3/6P1/6K1 w - - 6 44;g5f4 c4c1 g1h2 e5g4;1057;desigual
+4lamy;2k5/1p5p/4n3/p5Pp/1r2NPK1/8/PP2R3/8 w - - 0 34;g4f5 e6d4 f5e5 d4e2;1057;garfo igual
+kEFRR;6kr/4R1p1/1Bp2pp1/p7/6P1/6Kn/PPPr4/5R2 b - - 2 24;h3g5 e7e8 g8f7 e8h8;1058;espeto desigual
+mvgk9;6k1/5pp1/p1R5/p3r2p/4N3/5K2/8/8 b - - 5 42;e5e6 c6c8 g8h7 e4g5 h7g6 g5e6;1059;garfo desigual
+gLAGE;1R6/6pk/p1p5/7K/2BP4/2Pb3p/PP4r1/8 w - - 6 36;c4d3 g7g6 d3g6 g2g6 b8b7 g6g7 b7g7 h7g7;1065;troca desigual
+n9qi2;2k5/4r1Rp/1Bp4P/8/2P1r1p1/1p2p1P1/3pK3/R7 w - - 6 45;a1a8 c8b7 a8a3 b7b6;1065;rei desigual
+TWyWH;5r1k/6p1/7p/8/4B1PN/5P1P/1b4K1/8 b - - 0 46;f8c8 h4g6 h8g8 g6e7 g8f7 e7c8;1065;garfo igual
+sNrI0;R7/2p2Pk1/2nb2pp/6N1/5P2/2P3PP/5P1K/3r4 w - - 0 30;g5e6 g7f7 e6d8 c6d8;1066;rei desigual
+ADxU6;R3N3/1p6/2k5/7p/5B1P/6P1/3p2PK/1r2b3 w - - 2 52;a8c8 c6d7 c8c7 d7e8 f4d2 e1d2;1066;defesa rei desigual
+LqP9v;2bb4/7R/8/2PBp3/5k1p/2P2P2/2K5/8 w - - 2 50;c5c6 c8f5 d5e4 f5h7;1068;garfo igual
+kkFzQ;5R2/8/8/Rp4p1/2pk4/3b1P2/3K2n1/8 w - - 6 43;a5b5 c4c3 d2c1 d3b5;1069;igual
+rEYYv;6k1/5p2/1r2p1p1/7p/3P1P2/b2KP2P/1pN3P1/1R6 b - - 1 39;b6b3 d3c4 b3b6 c2a3;1072;defesa rei igual
+ENG15;8/8/p4k2/2N3r1/P1K5/8/8/8 b - - 5 49;a6a5 c5e4 f6f5 e4g5 f5g5 c4b5 g5f5 b5a5;1074;troca garfo txp
+L9Ry4;8/8/k1p5/pp1n4/2NP4/PKP2P1R/1P3r2/8 w - - 0 38;c4d6 a5a4 b3a2 d5c3 a2a1 f2f1;1074;mate igual
+mvfkF;8/5R1p/3pNppk/3P4/p3bPP1/P3K2P/2r5/8 b - - 6 45;e4d5 g4g5 f6g5 f4g5 h6h5 f7h7;1074;mate setima igual
+ZV9SJ;8/8/8/3r4/8/1p1K3P/1B1R1P2/1k6 w - - 3 60;d3c3 d5d2 c3d2 b1b2;1075;troca setima desigual
+6F6HC;8/8/8/1pNk4/pP6/P1K3r1/8/2B5 w - - 13 51;c5d3 d5e4 c3c2 g3d3;1075;rei desigual
+GQqrT;k7/p5R1/2p1p1P1/5b1p/7P/1P6/5b2/3K4 b - - 0 35;f2h4 g7g8 a8b7 g6g7;1076;passado desigual
+49EhB;8/8/8/1p3k2/2b1pp2/2P5/2P2K2/7R w - - 0 42;h1h5 f5g4 h5e5 e4e3;1079;defesa rei txp
+C5Tfv;b7/R7/1p1kp1B1/3pr3/8/5P2/P1PK4/8 b - - 0 27;a8c6 f3f4 d5d4 f4e5;1080;presa igual
+r6x4S;8/8/6p1/3k1bP1/1pp1p3/4P3/1K3R2/8 b - - 3 45;d5c5 f2f5 g6f5 g5g6 f5f4 g6g7;1082;troca passado txp
+nSN7d;8/3k4/2R5/2p3Kp/3b4/7P/P7/8 w - - 9 42;c6h6 d4e3 g5h5 e3h6 h5h6 c5c4 h6g5 c4c3;1082;troca espeto txp
+7oyef;7r/2r1k1pp/RNpB1p2/4pn2/8/2R2P2/1P3P1P/6K1 b - - 0 23;f5d6 b6d5 c6d5 c3c7;1083;setima desigual
+hTKBM;8/p2r1p2/1pR2kp1/1P1p1n1p/P2N4/4PPP1/5KP1/8 b - - 2 36;f6g5 f3f4 g5h6 d4f5;1083;igual
+5pxbx;8/6p1/8/3BR2p/1r2n2K/5k2/8/8 w - - 2 48;d5e4 b4e4 e5e4 f3e4 h4h5 e4f5;1084;defesa troca desigual
+17VSx;8/6Bp/R7/4p1p1/r5Pk/7P/5P1K/8 b - - 0 43;a4a6 g7e5 a6a3 e5g3 a3g3 f2g3;1084;mate troca txp
+kJBaY;5r2/r4p2/2pRNRpk/1bP1P2p/1p6/1P5P/6P1/7K b - - 0 40;a7a1 h1h2 f7e6 f6f8;1086;defesa rei desigual
+auG8u;8/7R/8/8/3p4/p1bK4/8/k7 w - - 2 55;h7h1 a1b2 h1h2 b2b3 h2h7 a3a2;1087;defesa passado rei txp
+uRVX8;8/p5R1/5N2/2p3p1/2P2p1k/PP1n3P/3r4/K7 b - - 1 45;f4f3 g7h7 h4g3 f6e4 g3g2 e4d2;1087;setima garfo igual
+kb3wV;8/8/5k2/2NR1p2/2P2Kp1/8/r6p/8 w - - 0 72;d5f5 f6g6 f5g5 g6h6;1089;defesa rei desigual
+N4V6p;8/pR6/2N1p2k/3p4/3P4/KPn5/3r4/8 w - - 2 51;b7a7 c3b5 a3b4 b5a7;1089;garfo igual
+CO38L;8/p5p1/1ppk4/3b2p1/PP1R1p2/5P2/4K1PP/8 w - - 0 35;e2d3 c6c5 d4c4 d5c4;1090;presa txp
+fnFjC;3r2k1/pb3pbp/1p1B2p1/4P3/NP6/P2p3P/3R1PP1/6K1 w - - 0 35;d2d3 g7e5 d6e5 d8d3;1091;desigual
+6KohM;6k1/1p4p1/p2B3p/n1Prp3/4Rr2/2Pp1P2/1K4PP/3R4 b - - 3 27;f4e4 f3e4 d5d6 c5d6;1096;presa desigual
+Dxg2V;6k1/2R5/p3r3/8/2PPb2b/B3PpN1/P4K2/8 w - - 4 39;c7d7 h4g3 f2g3 e6g6;1097;desigual
+xMwtJ;6k1/8/6N1/7p/r3PR2/2n4P/8/6K1 w - - 1 45;e4e5 c3e2 g1f2 e2f4;1097;garfo igual
+OqLZg;7r/1p3pkP/p1p1p3/P1PpPnK1/3P4/4B3/5P2/7R b - - 4 44;f5e3 f2e3 h8h7 h1h7 g7h7 g5f6 h7g8 f6e7;1098;troca setima desigual
+rbN9w;2k5/1p6/1B6/r6p/2p3p1/2P5/2K3bP/3R4 b - - 1 35;a5a2 c2b1 a2d2 d1d2;1098;rei igual
+Hpmvr;6k1/6p1/7p/P7/2p1K3/3r2PP/1B3P2/8 b - - 4 42;c4c3 e4d3 c3b2 d3c2 b2b1q c2b1;1099;troca rei txp
+FsNjZ;8/1p2k3/2p1PP2/6Pn/PP1r4/3p1K2/8/4R3 b - - 0 43;h5f6 g5f6 e7f6 e6e7 d3d2 e7e8q;1101;passado desigual
+UHtCO;2r2r2/p5pp/4kp2/4b3/4N1P1/1P6/P4KP1/2R2R2 w - - 7 32;e4c5 c8c5 c1c5 e5d4 f2e2 d4c5;1103;garfo desigual
+mQhL8;6k1/4pp2/p2r1bp1/1pp4p/4P2P/P3BPP1/1PP5/2KR4 w - - 1 24;e3c5 f6b2 c1b2 d6d1;1105;igual
+T3ytn;2R5/4P3/1p3Bp1/3n1pP1/8/1kp5/r7/3K4 b - - 2 45;d5e3 d1e1 e3g2 e1f1;1106;rei igual
+4hqHJ;1k6/1r4p1/R5Bp/K3n2P/2P1P3/1p6/1P4P1/8 w - - 9 53;a6b6 e5c4 a5b4 c4b6;1106;garfo igual
+S1g7s;r4k2/1bp4R/pp2pNB1/3p2n1/P2P4/8/1PP2PP1/2K5 w - - 4 28;h7h8 f8g7 h8a8 b7a8 f6e8 g7g6;1109;rei desigual
+UKSp6;r4r2/p1pn1p2/1p1pp2k/8/2PPN1R1/2P5/P4P1P/2KR4 b - - 2 23;f7f5 g4h4 h6g6 d1g1;1109;desigual
+djvSO;5R2/pp1r1Npk/2p4p/2n5/8/1P2P3/P5PP/6K1 b - - 0 27;c5e6 f8h8 h7g6 f7e5 g6f6 e5d7;1112;garfo igual
+uu4xj;8/6p1/p3p2k/1p1rP1b1/2p3K1/2P5/8/1B3R2 b - - 2 38;d5e5 f1h1 g5h4 h1h4 e5h5 h4h5;1116;mate igual
+ViIyl;3k4/2n1n3/1p5p/1P2Pp2/1r6/6KP/1B6/1BR5 w - - 14 48;b2a3 b4b3 g3f2 b3a3;1119;garfo desigual
+kaIZ2;4r1k1/ppp2pp1/7p/3P1P2/1PP3n1/PR4P1/2B4P/6K1 w - - 1 37;h2h3 e8e1 g1g2 g4e3 g2f2 e3c2;1123;garfo igual
+VXQHV;8/6p1/5p1p/kp1p3P/1prP4/pR2P3/N4PP1/1K6 w - - 6 49;f2f3 a5a4 b3d3 b4b3;1125;rei desigual
+WrVLU;8/8/8/4rNp1/2k3P1/4P3/4K3/8 b - - 6 45;e5e4 f5d6 c4d5 d6e4 d5e4 e2f2 e4d3 f2f3;1128;defesa troca garfo txp
+nRRAO;r4rk1/p2RRp1p/1p4p1/2p5/2B5/2n5/P1P2PPP/6K1 b - - 3 23;b6b5 c4f7 f8f7 e7f7;1128;setima desigual
+1QtiM;3k4/3P1pp1/3K4/2N1P3/7r/8/7P/8 b - - 1 49;h4h6 e5e6 h6e6 c5e6 f7e6 d6e6;1129;defesa troca txp
+7bLj5;2k5/1p5p/8/p1P3B1/3K2NP/5r2/r7/6R1 w - - 0 34;g1d1 a2a4 d4e5 a4g4;1129;espeto desigual
+ANC7B;2r4r/pknR1R1p/1p4p1/1P6/P7/8/2P2PPP/2K5 b - - 1 23;h8f8 d7c7 c8c7 f7f8;1134;setima desigual
+E4jJZ;8/8/7p/2k3p1/P4pP1/r1N2P1P/3KB3/8 w - - 2 45;d2d3 c5b4 e2d1 a3c3;1135;rei desigual
+BLhF6;r5k1/p1R2p2/1p3P2/3bPNpp/8/P7/1P6/4K3 b - - 1 31;g5g4 f5e7 g8h7 e7d5;1137;garfo igual
+K33Bv;8/p1p2kpp/8/2prn3/4N3/1PR1P3/P5PP/6K1 w - - 4 28;c3c5 d5d1 g1f2 e5d3 f2e2 d3c5;1137;garfo igual
+eiR7D;8/8/4R3/2p4p/3b2k1/4p3/2P1K1P1/8 w - - 0 44;e6e3 d4e3 e2e3 g4g3;1140;troca txp
+iCpgN;2B4r/1PK5/3p4/2kP4/7b/8/8/8 b - - 8 66;h4d8 c7d7 d8a5 b7b8q;1141;passado rei desigual
+LXpj0;8/r4k2/2Pb1P2/P2p4/3P4/1K3b2/3B4/2R5 b - - 0 48;f7f6 c1f1 f6e6 f1f3;1141;desigual
+SK5VC;7k/4r3/2R4R/4p1pP/5bP1/1r3P2/6K1/8 b - - 0 46;e7h7 c6c8 h8g7 h6g6 g7f7 c8c7;1142;setima desigual
+66faz;8/p6p/1p3K2/2prB3/8/6R1/P4k2/8 w - - 4 45;f6e6 d5e5 e6e5 f2g3;1143;troca desigual
+BWvCr;8/2RR4/4r1pp/3pk1b1/8/7P/5P2/4K3 w - - 4 43;c7c5 e5d4 e1d1 d4c5;1143;rei igual
+0c3LB;5r2/p4Bkp/2p5/4N2p/4p3/8/PPP1KP2/8 b - - 0 29;f8f7 e5f7 g7f7 e2e3 f7e6 e3e4;1144;troca txp
+EurcA;3R4/r2nk2p/pR2b1p1/8/3P4/4PP2/1P1K2PP/8 w - - 4 34;d8h8 d7b6 h8h7 e6f7;1146;defesa desigual
+yEwR3;8/p5k1/1p2b1p1/4P1N1/4Bn2/PP5r/R2K1P2/8 b - - 0 41;h3b3 g5e6 f4e6 e4d5 b3b5 d5e6;1148;garfo desigual
+VkFxp;8/8/8/6pp/1b6/6kP/3pK3/7R w - - 2 48;e2d1 g3g2 h1g1 g2g1;1149;presa rei txp
+6ci0h;r7/6k1/2pBPb2/7p/P5p1/8/2P1K2P/5R2 w - - 3 31;e2d3 a8d8 d3c4 d8d6;1150;igual
+E3Fph;1r6/5pp1/2kp3p/pR6/P1P5/1nK1P2P/6P1/8 b - - 4 32;b8b5 c4b5 c6c5 c3b3;1152;troca desigual
+YlU5o;8/5k1p/4p3/P3Pp2/r7/2B4P/1K6/8 b - - 3 52;f7g6 b2b3 a4a5 c3a5;1153;rei txp
+cip5M;2r5/5ppp/N3pn2/bk1p4/1Bp5/4PP2/4K1PP/3N3R w - - 7 27;b4a5 b5a5 d1c3 a5a6;1154;presa rei desigual
+PPzD3;3R4/4B1p1/8/2p2K2/3b1P2/3k4/8/r7 b - - 9 49;a1a7 e7c5 a7a5 d8d4;1156;igual
+YxrJu;1r4k1/3R1b2/p1p4p/2N5/Pb4p1/4PpP1/5K1P/1R6 w - - 0 34;c5a6 b4e1 b1e1 b8b2 e1e2 b2e2;1156;setima desigual
+k7iw1;5R2/3k3r/2pPn1K1/1pP5/1P6/6P1/1P6/8 b - - 2 43;h7g7 g6f6 g7g3 f8f7 d7d8 f6e6;1157;defesa setima rei desigual
+R42ah;r5k1/ppp2p2/2n4p/3p3P/3P3p/2P1rN2/PPB3K1/6R1 b - - 1 24;e3e2 g2f1 g8f8 f1e2;1159;rei desigual
+fO9Dc;1k1K2B1/p6r/6R1/1pb5/8/8/PP6/8 b - - 14 52;c5b6 g6b6 a7b6 g8h7;1160;igual
+N3a4B;8/1p3k2/p1pK1n1p/3p4/4p1p1/1P2P3/P1PP1R2/8 b - - 1 56;h6h5 d6e5 f7g6 f2f6;1162;rei txp
+CQHf7;8/5k2/3KP3/8/4N3/8/8/6r1 b - - 0 60;f7e8 e4f6 e8f8 e6e7 f8f7 e7e8q;1163;passado txp
+KbQR6;r4b2/3R1p2/pp3k1p/2p5/5N2/4P2P/PP3PP1/6K1 w - - 0 35;f4d5 f6e6 d5b6 a8b8;1164;defesa rei igual
+RdTGZ;8/5rp1/1p5p/3k4/2p1p3/3p2P1/PP2KPNP/2R5 w - - 0 38;e2e1 d3d2 e1d2 f7f2 d2c3 f2g2;1164;passado setima garfo desigual
+HSRSZ;6bk/1R3P2/7r/5K2/8/1p6/8/8 b - - 0 65;h6h5 f5g6 g8h7 g6h5;1165;defesa rei desigual
+vEEDm;8/8/4kp2/p4R2/7P/r5N1/5PK1/8 w - - 3 43;h4h5 a3g3 f2g3 e6f5 h5h6 f5g6;1168;troca desigual
+7Zbv6;8/1p6/p3kp2/4n1PR/P7/4K3/8/8 w - - 0 44;h5h6 e5g4 e3d4 g4h6 g5h6 e6f7;1170;defesa troca garfo txp
+Ywyx5;5R2/pp2KBk1/2p4p/6p1/8/7P/PP3r2/8 w - - 6 37;a2a4 f2e2 f7e6 e2e6 e7e6 g7f8;1171;troca setima desigual
+PAEi1;8/8/8/1n4R1/k1p3P1/1p6/1K3P2/8 w - - 0 53;g5c5 c4c3 c5c3 b5c3 b2c3 a4a3;1171;defesa troca txp
+HsXSk;1rb5/Rp2k3/1PP1pn2/1p1p1p1p/3P1P2/3B2PP/8/6K1 b - - 0 35;f6e8 c6c7 e8c7 b6c7 b8a8 a7a8;1172;passado presa desigual
+bPYHq;5r1k/pR3R1p/8/5bpN/2P2p2/1P3n2/P6r/5K2 b - - 1 38;f8f7 b7b8 f5c8 b8c8 f7f8 c8f8;1172;mate desigual
+uPGln;2r5/8/R7/1P3p2/4k1nP/P5P1/8/6K1 w - - 1 35;a6a4 e4f3 a4f4 f3g3;1174;defesa rei desigual
+Tm5Xy;8/p1p5/1p3p2/2k1b1p1/4P1P1/4K3/P1P2R2/8 w - - 9 36;f2d2 e5f4 e3d3 f4d2;1176;espeto txp
+n8mew;1r2k1r1/3p2P1/3PpP2/p1p5/4n3/1P1B4/P1P4P/2K3R1 b - - 0 24;e4f6 d3g6 e8d8 g6f7 b8b6 f7g8;1177;presa desigual
+mhNV1;3k4/7R/2pNb2p/2P3p1/8/2r5/6K1/8 b - - 13 44;c3c5 d6b7 d8c8 b7c5;1177;garfo igual
+kPRVL;6k1/ppp2R2/1b3pp1/8/6P1/1B4KP/P4r2/8 b - - 1 29;f2d2 f7d7 g8f8 d7d2;1178;setima igual
+pmWf5;8/6p1/4p3/R2b3p/P1p3kP/8/1P6/1K6 b - - 0 36;g4h4 a5d5 e6d5 a4a5;1179;defesa troca txp
+ddSUH;3r2k1/5pbp/R5p1/4N3/8/1P2RP1r/P1P2P2/1K6 w - - 0 34;e3d3 h3h1 b1b2 g7e5;1179;desigual
+XHm1C;3Rr1k1/1p2P1pp/2p1K1n1/p7/P7/1P6/6P1/8 b - - 4 39;g6f4 e6d7 g8f7 d8e8;1180;defesa rei desigual
+k8xCj;8/7R/5Nk1/6P1/p6P/5r2/6K1/3b4 b - - 1 43;f3f6 h7h6 g6f5 h6f6;1180;espeto desigual
+GkVwf;8/3rn3/p7/1p1Pk1pp/3NP3/P3K1P1/1P5P/5R2 w - - 0 30;f1f7 e7d5 e4d5 d7f7;1181;igual
+bnbKS;5rk1/3P3p/3N2p1/3P4/5pP1/2rB1R1P/1p6/6K1 w - - 0 34;g1f2 c3d3 f3d3 b2b1q;1181;passado desigual
+yD8rX;6n1/6K1/4b1P1/2k5/R7/8/8/8 b - - 0 53;c5d6 a4a6 d6d5 a6e6 d5e6 g7g8;1183;troca presa desigual
+2hqE5;6r1/pp1Rk2p/2p5/2P2p2/6b1/r5P1/P2R1K1P/8 b - - 1 35;e7f6 d2d6 f6g5 h2h4 g5h5 d7h7;1184;mate setima desigual
+TWJJp;8/5k2/2p2pRp/1p5P/p2P1K2/P1Pb4/1P6/8 w - - 2 37;g6h6 f7g7 h6f6 g7f6;1185;presa rei txp
+1WUjy;8/2p3kp/1p3Rp1/p2r4/P2PN3/2P3P1/1P3K1P/2b5 w - - 2 33;b2b3 d5f5 f6f5 g6f5 e4c5 b6c5;1185;presa igual
+R5525;8/6pp/3k1b2/8/5R2/3p1P2/8/4K3 w - - 6 42;e1d2 f6g5 d2d3 g5f4;1185;txp
+1juqA;3r3r/8/1p3k2/p1p5/4BKP1/1PPP4/1P6/5R2 b - - 0 39;h8h2 f4g3 f6g7 g3h2;1186;rei igual
+DjKJJ;3r2k1/3r1p1p/pp6/2p5/P4R2/1b4P1/1B5P/4R1K1 b - - 3 30;d7d1 f4g4 g8f8 b2g7;1186;desigual
+rldFi;8/4k3/1p3p2/1B6/P5K1/6P1/1r5b/3R4 b - - 13 44;b2b4 g4h3 h2g3 h3g3;1187;defesa presa rei igual
+I1v7G;8/3r1n1R/5p2/1pBk1Np1/1P6/6P1/6K1/8 w - - 7 37;g2f3 f7e5 f3e2 d7h7;1189;desigual
+WKF20;8/7R/4k3/8/3Bn3/7P/P4KP1/1r6 w - - 1 40;f2f3 e4g5 f3e3 g5h7;1190;garfo igual
+YVQOy;8/8/1R2pkp1/5p2/4nN2/KP2r3/8/8 b - - 11 39;e4c5 f4d5 f6e5 d5e3;1190;igual
+ErVfH;8/p3k3/1p1nP3/3R1b2/2pP1K2/P1P5/2P5/8 b - - 1 38;f5c2 f4e5 d6f7 e6f7;1191;passado rei desigual
+cuYXF;4k3/5p1p/1p1r1Pp1/p2BK1P1/P1P4P/8/8/8 b - - 2 35;d6d7 d5c6 e8d8 c6d7 d8d7 e5d5;1192;defesa troca txp
+KuHWi;8/8/p6p/1p6/1P5P/1B6/P3K1k1/2r5 b - - 0 45;c1h1 b3d5 g2g1 d5h1 g1h1 e2f3 h1h2 f3g4;1193;defesa troca espeto txp
+6KzRR;8/p5b1/4p2p/2N1k3/5pP1/5R1P/PP1r1P2/6K1 w - - 0 31;c5d3 e5e4 f3f4 e4d3;1193;defesa rei igual
+dd0fd;8/3K1k2/5r2/6N1/4P3/8/8/8 b - - 2 51;f7f8 g5h7 f8f7 h7f6 f7f6 d7d6;1194;defesa troca garfo txp
+XgblM;8/2R3bk/2Pp4/3P2p1/3pPpNp/5PnP/1r1N2PK/8 w - - 1 37;g4f6 h7g6 f6g4 b2d2;1194;defesa setima rei desigual
+A4yJc;r5k1/1pp3p1/p2p3p/6r1/3NPR2/3P3P/PPP3PK/8 b - - 0 30;a8f8 f4f8 g8f8 d4e6 f8f7 e6g5;1195;garfo igual
+QaAlN;8/5k1p/p1R2p2/rp3b2/7B/6P1/1K3P2/8 b - - 1 40;a5a4 c6f6 f7e8 f6f5;1195;garfo igual
+jcNwN;5r2/3R2nk/p7/8/2N3R1/1P2P3/P4rKP/8 w - - 7 38;g2g3 f8f3 g3h4 f2h2 h4g5 f3f5;1201;mate setima desigual
+qTDs0;8/p5k1/2p5/1p4P1/4K1P1/3B4/P1Pr4/8 b - - 1 39;g7g6 e4e3 d2d3 e3d3;1203;troca rei txp
+6TncL;8/1p5p/p3k3/2R3P1/P1B1rP2/1n2p1P1/8/5K2 b - - 1 42;e6d6 c5d5 d6c6 c4b3 e3e2 f1e1;1203;igual
+eI7ya;8/8/5p1p/4p1pP/3kP3/2NP1P2/8/r1BK4 w - - 8 42;d1c2 a1c1 c2c1 d4c3;1204;troca desigual
+wSuYh;8/8/5kp1/5b1p/6rP/3BR1K1/6P1/8 w - - 5 38;g3h3 g4e4 h3h2 e4e3;1204;igual
+1Ecgx;r7/4p3/8/2P4k/P2B1b1p/1P4pP/1K6/6R1 w - - 0 44;b2c3 e7e5 d4e5 f4e5;1207;presa igual
+s0bIJ;8/pp6/3k2p1/2pP2r1/2P3Bp/7P/PP3P2/5K2 b - - 0 39;a7a6 f2f4 g5d5 c4d5;1208;presa txp
+Inj4U;8/5ppp/3Rbk2/1R1n4/2r5/P2K4/5PPP/8 b - - 4 38;d5c7 d6e6 f6e6 d3c4 c7b5 c4b5;1208;troca desigual
+CSIw7;8/3rk3/6p1/3P1Rp1/3P1n1p/2N5/5K1P/8 w - - 0 36;f5g5 f4h3 f2e3 h3g5;1208;garfo igual
+ilsWp;8/p5p1/1pRbkp1p/8/2P5/7P/P5P1/1K6 w - - 0 34;b1c2 e6d7 c6d6 d7d6;1209;troca presa rei txp
+amuzF;2r5/5pp1/1PP5/8/1k1N3p/3KP2P/5rP1/8 b - - 0 45;b4c5 b6b7 c8b8 c6c7 b8b7 c7c8q;1209;passado desigual
+jJP76;8/p2P1p1k/1p2p3/5p2/7r/P2K1R2/1P1B4/3r4 b - - 2 41;h4d4 d3d4 d1d2 f3d3 d2d3 d4d3;1210;troca rei igual
+lFg5y;8/5R2/8/p6p/P6K/2b1kp2/8/8 w - - 2 56;h4h5 f3f2 h5g4 e3e2;1212;defesa passado txp
+9oznM;8/3k2p1/3B1p2/pPp4p/1bP1r2P/1K1R2P1/8/8 b - - 2 31;e4d4 d3d4 c5d4 d6b4 a5b4 b3b4;1213;troca igual
+ahzFE;8/2p2p2/pp2b1k1/7N/4P1P1/1P3P2/PBP1RK2/6rr b - - 4 35;h1h2 f2g1 h2e2 h5f4;1213;rei desigual
+Gum9s;2b5/r4ppp/1P6/P1kp4/8/6P1/5P1P/R5K1 b - - 0 29;a7a6 a1c1 c5d6 c1c8 a6a5 b6b7;1213;passado espeto desigual
+97okL;8/8/3R1p1p/8/6P1/2n3KP/5r2/2k5 b - - 1 65;c3d1 d6d1 c1d1 g3f2;1214;troca desigual
+7KFst;R7/5pkp/5rp1/3n4/P2N2P1/1PK2P2/8/8 w - - 1 38;c3c4 d5b6 c4d3 b6a8;1214;garfo igual
+g4CkK;8/2p5/pp1kbN2/8/1PP2Kp1/P3RpP1/5P2/3r4 w - - 10 46;f6g4 d1d4 e3e4 d4e4 f4e4 e6g4;1215;igual
+VZvH2;2r1rk2/p7/1p5R/7p/3Pb2P/P1P5/3K1P2/6R1 b - - 0 27;e4f3 h6f6 f8e7 f6f3;1216;garfo desigual
+uH2Zu;3r4/2R4k/p6p/5p2/P7/2B4P/5bPK/2r5 b - - 2 38;h7g6 c7g7 g6h5 g2g4 f5g4 h3g4 h5h4 c3f6;1217;mate setima desigual
+Ov0uz;8/p6R/2p3p1/2b5/2B3k1/2BP2P1/PPr4P/7K w - - 1 35;h7g7 c2c1 c3e1 c1e1 h1g2 e1g1;1219;mate desigual
+Incob;4k3/N5pp/3PP3/3K4/8/8/2r5/8 b - - 2 37;h7h5 d6d7 e8e7 a7c6 c2c6 d5c6;1220;troca passado txp
+lb6iv;N6r/pp1k1pp1/2n4p/4p3/8/P2bP3/1P4PP/R4RK1 w - - 0 17;f1d1 e5e4 a8c7 d7c7;1221;presa desigual
+FLMpF;8/4R1p1/4n3/P3k1Pp/5r1P/4K3/8/8 b - - 1 48;e5d6 e7e6 d6e6 e3f4;1223;troca desigual
+69M4j;5r2/8/b7/6B1/1P4PP/2b5/k6K/4R3 w - - 1 43;g5e7 f8f2 h2g3 c3e1;1223;setima desigual
+Vmyib;5R2/1p1b2pk/5P2/1p4P1/1Kp5/8/8/8 b - - 0 52;g7f6 f8f7 h7g6 f7d7;1225;setima garfo txp
+zRTZt;8/8/7k/3B2Rp/2p2K2/P7/5r2/8 w - - 1 44;d5f3 f2f3 f4f3 h6g5;1229;troca desigual
+FkJhD;8/5pkp/3r2p1/pR1B1b2/1p6/6P1/PP4KP/8 w - - 2 39;b5a5 d6d5 a5d5 f5e4 g2f2 e4d5;1237;garfo igual
+DgJrF;8/2p3r1/5k2/2ppR3/6K1/2P1p1B1/2P3P1/8 w - - 8 48;g4f3 g7g3 f3g3 f6e5 g3f3 d5d4;1240;troca desigual
+YC4dC;8/4P3/R6r/Pp1b2k1/8/6K1/8/8 b - - 0 60;d5f7 a6h6 g5h6 a5a6 b5b4 a6a7;1240;passado desigual
+w5qvC;5k2/7R/5pp1/4p2p/4P2P/6P1/r3NK2/8 w - - 5 51;h7h6 f8g7 h6h5 g6h5;1243;presa rei desigual
+4QGAZ;8/3r1p2/1b2k1p1/1p2PpPp/1BpP1P1P/4K3/1P1R4/8 w - - 14 40;b4c5 b6c5 d4c5 d7d2 e3d2 e6d5 d2c3 d5c5;1243;troca setima igual
+Bjeya;1k6/p7/2R5/6rp/N7/1P3n2/P4P1P/5K2 w - - 1 35;h2h3 g5g1 f1e2 f3d4 e2e3 d4c6;1245;garfo igual
+3gQ10;8/1pp5/1p1p1k2/6Rp/1PP1r3/2P1B1K1/P7/8 w - - 1 32;g3f3 e4e3 f3e3 f6g5;1247;troca desigual
+M9ulH;8/4nk1p/3p4/1p1P1p2/1P1K1P2/2B3P1/4R2P/r7 w - - 6 34;e2e6 a1d1 d4e3 e7d5;1247;igual
+q09MJ;3r1rk1/p4R1p/1p4p1/1P1B4/1b6/6P1/P4P1P/3R2K1 b - - 0 22;d8d5 f7f8 g8f8 d1d5;1248;desigual
+YHX72;8/8/7p/5RbP/1p1k4/1Pn2K2/P7/8 b - - 0 41;c3a2 f5g5 h6g5 h5h6;1251;desigual
+HICT3;8/5pk1/1p2p3/2b1P1p1/p3B3/2P2KP1/P1R2P2/4r3 w - - 0 36;c2e2 g5g4 f3g4 e1e2;1252;setima igual
+zWhfi;6k1/5p2/7p/2RP1Pp1/5n2/r1N4P/5K2/8 w - - 1 42;d5d6 f4d3 f2g2 d3c5;1255;garfo igual
+0zSdR;2r5/6pp/ppn1k3/4p2b/3pP3/P2P3P/1PR3PB/5KN1 b - - 3 26;c6e7 c2c8 e7c8 g2g4;1255;desigual
+AegTC;3r4/pp2R2p/2p2k2/3b4/1P1b4/P2P1B1P/6K1/R7 w - - 3 32;a1e1 d8g8 g2h2 d5f3;1259;desigual
+gfh7Q;4r3/1pb1r3/3k4/p1N1p3/P1Pp2RP/3P3K/1P4R1/8 w - - 1 38;c5b7 d6c6 b7a5 c7a5;1260;defesa presa rei desigual
+tRRpt;8/8/8/4pB2/4Pk2/6p1/4rpK1/1R6 w - - 2 62;b1f1 e2e1 f1f2 g3f2;1261;zugzwang passado desigual
+RBlDB;rn6/pp2k1bp/5p2/3BN1p1/7B/8/PP3PPP/6K1 b - - 0 22;f6e5 h4g5 e7d6 d5b7 b8c6 b7a8;1263;presa desigual
+x0bVI;8/ppp3p1/6kp/4p3/2Pn2PP/3P4/P1PK4/5R2 w - - 5 33;f1e1 d4f3 d2d1 f3e1 d1e1 h6h5;1263;troca garfo txp
+cZHgV;8/p7/2Rb4/P3k3/1P5P/5pr1/5K2/8 b - - 0 49;e5d5 c6d6 d5d6 f2g3;1263;troca desigual
+li2jG;8/8/3kp3/7p/3P4/4nPK1/7p/7R w - - 1 60;h1h2 e3f1 g3h3 f1h2 h3h2 d6d5 h2h3 d5d4 h3h4 d4e3;1266;troca garfo txp
+OhgfC;2r5/pp2knp1/3pp2p/8/3PN2P/2P5/PP4P1/5RK1 b - - 0 23;b7b6 f1f7 e7f7 e4d6 f7f6 d6c8;1266;setima garfo igual
+nFNsF;1r2k3/8/p1p1pp2/2B2n1p/3PP2p/1P6/P4KP1/7R b - - 0 34;f5g3 h1h4 g3e4 h4e4;1267;presa igual
+Y6M2F;8/8/2r4p/2k3p1/2P5/5N1P/6PK/8 b - - 0 50;c5c4 f3e5 c4d5 e5c6 d5c6 h2g3 c6d5 g3g4;1267;troca garfo txp
+amm9h;8/Rb1r1kpp/1p1p1p2/1Pp2P2/2PpPBP1/3P4/7P/7K w - - 3 29;f4d6 b7e4 d3e4 d7a7;1267;igual
+Rs19Q;8/2k5/2Pp4/1P1K3p/r1N5/8/8/8 b - - 11 55;a4b4 b5b6 b4b6 c4b6 c7b6 d5d6;1268;troca txp
+QaDK6;8/3b2kp/P5p1/2B1pp2/1PK5/2N2P2/2r3PP/bN6 b - - 0 37;d7e6 c4d3 c2c3 b1c3;1268;rei desigual
+dmRbN;8/1b4kp/p5p1/1pb5/8/P1P3PP/4RP2/6K1 b - - 0 34;b7d5 e2e5 c5a3 e5d5;1268;desigual
+hc2aX;3r1k2/5pbN/r1p3p1/8/p7/2P5/P1R3PP/5RK1 b - - 0 27;f8e7 c2e2 g7e5 e2e5;1269;desigual
+sSUob;8/5k2/p1p1R1p1/Pb3p1p/1P3P1P/6P1/4pK2/8 w - - 26 54;e6e2 b5e2 f2e2 f7e6 e2e3 e6d5 e3d3 c6c5 b4c5 d5c5;1270;troca txp
+IAnBw;R7/2k1r1p1/2b4p/4p3/3p4/6P1/7P/2R3K1 b - - 5 46;e5e4 a8a7 c7d8 a7e7 d8e7 c1c6;1270;setima igual
+rKaQw;8/1r1k1p2/3p1p2/RnpNp2p/1p2P3/1P1P1P2/6PP/6K1 b - - 1 31;d7e6 a5b5 b7b5 d5c7 e6e7 c7b5;1272;garfo igual
+7IneQ;5k2/8/3N1pP1/6p1/6P1/1KP5/1P3r2/8 w - - 0 39;d6f5 f2f5 g4f5 g5g4 c3c4 g4g3;1276;troca txp
+urFNH;8/ppr1b2p/2p1kpp1/2P5/1PN1PP2/P7/4K2P/3R4 b - - 0 29;c7d7 f4f5 g6f5 e4f5 e6f5 d1d7;1276;setima igual
+8KEde;5R2/8/8/5n2/5k2/5pp1/8/6K1 w - - 4 90;f8e8 f3f2 g1g2 f5e3 e8e3 f4e3;1277;troca passado txp
+QdT4S;3k4/p1R4p/4p1p1/rNK1P3/3p4/5P2/7P/8 w - - 1 31;c5b4 a5b5 b4b5 d8c7;1277;troca desigual
+fMSIQ;4r2k/p5R1/1pp1N3/6P1/3p1P2/8/PPP4n/1K6 w - - 1 32;f4f5 e8e6 f5e6 h8g7;1277;igual
+vCyi0;3bR1k1/pp1P2p1/6p1/2P5/6P1/P7/1r5r/R5K1 b - - 1 36;g8f7 a1f1 b2f2 f1f2 h2f2 g1f2;1277;desigual
+0AsMw;8/p1p2rp1/1pnrk3/3Rp2P/2P1K3/2P1B3/P2R1P2/8 b - - 2 35;f7f5 d5d6 c7d6 d2d6 e6d6 e4f5;1280;desigual
+sQvJl;5R2/8/3p4/p2Pk3/1bP1n3/PK6/8/8 b - - 0 62;b4c3 f8e8 e5f5 e8e4 f5e4 b3c3;1283;troca desigual
+zqfn3;4r3/p7/1p1P4/2bR3P/P3kP1K/6P1/8/8 w - - 3 47;d5e5 e8e5 f4e5 e4e5 d6d7 c5e7;1285;desigual
+cZecm;5rk1/pb2p2R/1p2Nbp1/2p1p3/2P1P1P1/4B3/PP3P2/3K4 b - - 2 25;f8f7 h7f7 g8f7 e6d8 f7e8 d8b7;1286;setima garfo desigual
+fcJKy;6k1/pr1b1p2/3P1p1p/1p6/2n2N2/6PP/6K1/R1R5 w - - 1 33;f4d5 d7c6 g2g1 c6d5;1287;desigual
+veCO7;6k1/3r1p2/R2b2p1/4p2p/4n2B/p6P/6P1/3R2K1 w - - 2 44;a6a3 d6c5 g1h2 d7d1;1288;garfo desigual
+dOU2m;8/4bpp1/2k1p2p/p3p3/4P3/2P2P1P/rPK3P1/3R4 b - - 3 37;a5a4 c2b1 a2b2 b1b2;1289;presa rei desigual
+b0tKf;8/p2k4/4p1p1/1R2P3/1KP2b1p/5P1P/8/8 w - - 0 45;b5a5 f4d2 b4a4 d2a5 a4a5 d7c6;1290;defesa troca espeto txp
+uxAde;8/4R3/p2k4/1p2n3/4K3/r3B1P1/8/8 w - - 9 35;e7e5 a3e3 e4e3 d6e5;1292;troca desigual
+qF5LP;8/6p1/4R2p/7k/r4KNP/6P1/8/8 w - - 1 56;e6e4 a4e4 f4e4 h5g4;1292;troca desigual
+r2sJM;bR4k1/5p1p/r5pb/2p5/2PpP1P1/3P3N/6BP/6K1 b - - 1 38;g8g7 g4g5 h6g5 h3g5;1294;presa desigual
+u0izt;8/5pk1/8/3R2pp/8/5n2/PP6/1K6 w - - 0 44;a2a4 h5h4 b1a2 h4h3;1294;txp
+VfhB8;6r1/4bk2/pp4P1/2p4K/2Pp3P/1P1P4/P7/4R3 b - - 0 44;g8g6 e1e7 f7e7 h5g6;1295;troca setima desigual
+UyfBw;1r2r1k1/5p2/6pb/p2Pp3/2p1N1P1/P1N2P1P/1P3K2/1R6 b - - 2 30;g8g7 g4g5 h6g5 e4g5;1296;presa desigual
+T6q73;8/7P/4p3/3p4/b2b4/1pkB4/6K1/2R5 b - - 2 40;c3d3 c1d1 d3c3 d1d4 c3d4 h7h8q;1298;passado desigual
+W8AzY;6k1/7p/R2N2p1/p4p2/2Pb1r2/3P3P/6P1/4K3 w - - 0 38;a6a5 d4c3 e1e2 c3a5;1300;garfo igual
+etunf;r7/2R2pk1/4p2p/p3P1p1/2b1p3/B1P4P/2P2PP1/4K3 b - - 3 26;c4d5 c3c4 d5c4 c7c4;1301;presa igual
+qpJho;4r3/p5k1/1pp2n1p/5R2/1PP2N2/3P2P1/7P/4rRK1 w - - 3 30;g1f2 f6g4 f2g1 e1f1;1302;desigual
+FWooo;3rn1k1/5ppp/1p6/2p1p3/PRn1P1P1/2P1BP2/4NK1P/8 w - - 0 22;b4c4 e8d6 c4c5 b6c5;1304;presa desigual
+wbVFf;8/5r2/4n2R/4k3/4P2p/4KP2/8/8 b - - 5 51;f7f4 h6e6 e5e6 e3f4 h4h3 f4g3;1305;troca desigual
+KxMqu;r7/B2R1pkp/4p1p1/4b3/4P3/5P2/P5PP/6K1 w - - 3 29;a2a4 a8a7 d7a7 e5d4 g1f1 d4a7;1308;garfo igual
+VScgc;7R/pp6/2p5/2P5/1P1P2k1/P3Kn2/7p/8 w - - 8 47;e3f2 f3h4 h8h4 g4h4;1309;troca txp
+yqwyo;5R2/3r3k/6p1/7p/8/2Bp3P/b3rRPK/8 b - - 3 43;g6g5 f8h8 h7g6 f2f6;1310;desigual
+NXR6Y;2r4k/7N/2r4p/n3p3/3p4/Pp1P1P2/1P2P1R1/1K4R1 w - - 2 37;g2g7 c6c1 g1c1 c8c1 b1c1 h8g7 h7g5 h6g5;1311;presa desigual
+jmNdR;5r2/p5pk/1p2B3/3p4/1P6/P5nP/6P1/1R4K1 w - - 1 38;e6d5 g3e2 g1h2 e2c3 b1b3 c3d5;1312;garfo igual
+fVn5o;7k/p4pp1/7p/4Pp2/r4n2/2B3R1/3K1P2/8 b - - 3 42;g7g6 e5e6 h8g8 e6e7 a4e4 g3e3 e4e7 e3e7;1313;passado setima igual
+xQk1P;6k1/ppp3p1/2pb1r1p/5P2/2bN4/1PN5/P1P3PP/4R1K1 b - - 0 21;c4f7 c3e4 d6e5 e4f6;1316;presa desigual
+jmRS3;8/2P5/3KPk2/8/2B5/3P4/2r5/4r3 b - - 0 56;e1e6 c4e6 c2c7 d6c7 f6e6 c7c6 e6e5 c6c5;1320;defesa troca desigual
+8Yfyq;8/8/R7/p3n3/P3k3/1P1p1p2/3K4/8 w - - 1 55;a6e6 f3f2 e6f6 e5f3 f6f3 e4f3;1320;troca passado txp
+dgxGH;8/5pR1/p1krp1p1/P2n4/1pp5/2P5/1PB1KPPP/8 b - - 0 40;d6d7 c2a4 c6c7 a4d7;1320;espeto igual
+T2YGA;8/8/4p3/pR1p4/Pbp2kp1/8/P1P3K1/8 b - - 7 43;f4e4 b5b4 a5b4 a4a5 d5d4 a5a6;1325;troca txp
+IdbL0;8/5pkp/3r2p1/1pb1p3/2n1P3/1PP3PP/2B1R1K1/2B5 b - - 0 31;c4b6 b3b4 d6c6 b4c5;1326;presa desigual
+Nf451;8/4P3/3Br1p1/3K1k1p/5P1P/8/8/8 b - - 3 53;e6e2 d6e5 e2e5 f4e5;1326;troca txp
+QjDPc;6k1/6p1/p1n1p3/PprpP1p1/8/7P/BP3PP1/4R1K1 b - - 1 30;c6a5 b2b4 c5c3 b4a5;1327;garfo igual
+KsZ5e;7r/3b4/4k3/ppR5/2p1BR1P/P1P1K3/1r6/8 w - - 0 47;e4f5 e6d6 f5d7 d6c5;1329;defesa presa rei desigual
+eICEj;1r2k3/ppR2pp1/2p3bp/8/1P1p2PP/P2P4/2P2PB1/6K1 w - - 3 33;h4h5 e8d8 c7b7 b8b7;1330;presa rei igual
+8AxdG;8/8/1p2pk2/p1b1n3/4P1R1/1P3P2/P3K2P/8 w - - 8 35;g4f4 f6g5 f4f5 e6f5;1332;defesa presa rei desigual
+vLwPe;4r1k1/2p2pp1/p2p3p/3P3N/2P2PPb/3R3P/1P2K3/8 w - - 1 35;d3e3 e8e3 e2e3 g7g6 h5g3 h4g3;1332;presa igual
+xxCo5;3r2k1/pp2R2p/1np3p1/5p2/4n2B/5B1P/P1P3P1/6K1 w - - 1 27;e7e4 f5e4 h4d8 e4f3 d8b6 a7b6;1332;troca desigual
+H3DjI;5B2/1p6/3R2p1/p1k1P3/8/r6P/1r4PK/8 b - - 5 37;c5b5 d6d5 b5a4 f8a3 a4a3 d5a5;1337;igual
+XmB5z;8/pp5p/2p2p2/4pp1k/3P2rP/2P1K2R/PP2N3/8 w - - 18 42;e2g3 g4g3 h3g3 f5f4 e3f2 f4g3;1338;troca garfo desigual
+TCIc8;8/5p1k/5R2/p5P1/2b5/1p4KP/1Bp1r3/8 b - - 5 39;a5a4 f6h6 h7g8 h6h8;1338;igual
+OAnZQ;2kr4/p2p1p2/1p4p1/3K1p2/2B5/1P2B3/P6r/R7 b - - 1 29;d8e8 c4a6 c8d8 e3g5 f7f6 g5f6;1338;desigual
+FEOuT;8/pb4kp/4Br2/1P1PN1p1/P7/6P1/3r3P/2R3K1 b - - 7 41;b7d5 c1c7 g7f8 e5d7;1338;setima desigual
+g4Hhx;8/5k2/p1r3p1/3pBp2/1K1P1P2/1P4R1/6R1/r7 w - - 5 48;g3c3 a6a5 b4b5 c6c3;1339;desigual
+crhqE;7k/R7/7P/5p2/4b3/P2prpP1/1P5R/6K1 w - - 2 41;a7d7 e3e1 g1f2 e1e2;1339;setima igual
+yUpGI;8/7R/8/8/6P1/1r3Pkn/4K3/8 b - - 0 51;b3f3 h7h3 g3h3 e2f3 h3h4 f3f4;1341;defesa troca desigual
+HsrJ5;8/8/3R4/kpN3bP/2p5/6PK/5r2/8 b - - 6 47;c4c3 d6a6 a5b4 c5d3 b4b3 d3f2;1342;garfo igual
+An07O;5rr1/7R/pp1kp3/8/2PBK3/1P5P/P5P1/8 b - - 2 31;g8g2 d4e5 d6c5 h7c7 c5b4 e5d6 b4c3 d6f8;1342;setima garfo igual
+TKMGw;8/8/1p2k1p1/pP1pn3/P2P2r1/2P1R3/6P1/6K1 b - - 0 54;g4e4 e3e4 d5e4 d4e5 e6e5 g1f2;1345;defesa troca desigual
+hv4Cj;8/8/3b1r2/3P4/4R3/6P1/5kBK/8 w - - 3 52;e4h4 d6g3 h2h3 g3h4 h3h4 f2g2;1345;garfo igual
+oLAlw;8/8/3pk3/6R1/6PP/3n1r2/6K1/8 b - - 2 62;d3e5 g5e5 e6e5 g2f3;1346;troca desigual
+NlDUt;4r3/1p2P2k/p5pp/3P4/bpB2n2/7P/P5P1/4R1K1 b - - 0 39;a4b5 c4b5 a6b5 d5d6 f4d5 d6d7;1347;passado desigual
+FmkzC;8/pp1kn2K/7P/7N/2p3r1/4R1P1/8/8 b - - 1 47;g4g6 e3e7 d7e7 h7g6;1348;setima igual
+ab0fF;5r2/pppk4/8/5p1R/3PpKp1/2P2nP1/PP6/5R2 w - - 10 31;h5f5 f8f5 f4f5 e4e3 f1c1 e3e2;1349;passado igual
+XxMqf;3r4/R7/8/8/1k2pN2/4P2P/3K1P2/6n1 w - - 24 77;d2e1 g1f3 e1e2 d8d2 e2f1 d2d1 f1g2 d1g1;1349;mate setima igual
+nkMkw;1nR5/1P3pk1/p4Rp1/3p2P1/P2Ppb2/5r2/4K3/8 b - - 5 38;f4g5 f6f3 e4f3 e2f3;1354;desigual
+lSpIc;4r3/2b3k1/1p3p1p/p1p2PP1/P2pN1P1/1P1P4/4P1K1/7R b - - 0 33;h6g5 h1h7 g7h7 e4f6 h7h8 f6e8;1355;setima garfo igual
+o92AM;6r1/pb6/1p2k3/2pNp3/2P2p1P/1P3P1K/P2R4/8 w - - 0 37;d2g2 g8g2 h3g2 b7d5 c4d5 e6d5;1356;troca setima igual
+IUFnF;3k4/8/P2P2p1/1B6/3p4/1P2p2P/5rP1/4K3 b - - 2 45;f2g2 a6a7 g2a2 b5a4 a2a1 e1e2 a1a4 b3a4;1356;troca passado txp
+UEsEd;1k2r3/pp3p2/8/1PR3P1/8/1P1KBn2/8/8 b - - 0 36;f3e5 c5e5 e8e5 e3f4;1360;igual
+30os1;8/r5k1/1p1R1n1p/1PpP4/2Pb1P2/p6P/6P1/1B3R1K w - - 0 37;b1a2 f6e4 f1e1 e4d6;1360;desigual
+NpwIl;5k2/5ppp/p7/2pP1P2/1p1b4/1P6/P3rPPP/3R1RK1 w - - 0 25;f1e1 d4f2 g1f1 e2e1 d1e1 f2e1;1360;garfo igual
+ABMXJ;2k5/1p5p/6p1/3r4/2K5/2Prb1R1/7P/R3B3 w - - 3 32;g3e3 b7b5 c4b4 d3e3;1361;desigual
+tyToK;8/6p1/4k2p/4p2P/2RbNPK1/6P1/7r/8 w - - 1 45;f4f5 e6d5 f5f6 g7f6;1363;rei igual
+pZiJ7;7r/4P3/2k1K3/p1p5/Pp5B/1P3p1P/2P5/8 b - - 0 44;h8h6 h4f6 h6f6 e6f6 c6d7 f6f7;1364;defesa troca txp
+vqipH;2r3r1/3bk2p/p3p1p1/1p3p2/5P1P/1B6/PPP5/2KRR3 b - - 0 24;c8c5 d1d7 e7d7 b3e6 d7d6 e6g8;1367;setima garfo desigual
+Qlqcy;b5k1/6pp/p4p2/2n1pP2/2P1P3/4K1P1/P6P/1R6 b - - 2 31;a8e4 b1b8 g8f7 b8c8 e4f5 c8c5;1369;desigual
+BTqzx;3r2k1/2pb1R2/p2p3p/2p3pB/2P2P2/2P3P1/P5P1/6K1 w - - 3 32;f4f5 d7e8 f7c7 e8h5;1369;espeto igual
+2qYXc;8/p2k1pp1/2p4p/1pR5/1r2B3/5PP1/4KP2/8 w - - 0 41;c5c6 b4e4 f3e4 d7c6;1371;troca desigual
+MGvau;6k1/p2b1ppp/8/3p4/1r1P4/r6P/P2R1PP1/R2B2K1 w - - 5 28;d1b3 b4b3 a2b3 a3a1;1372;desigual
+NKy0J;r5k1/5p1p/p2p2p1/2pP4/Pp2RB2/5P2/Nb3P1P/6K1 w - - 0 23;f4d6 b4b3 a2c1 b2c1;1373;presa desigual
+XSa8D;8/6p1/P6p/4k3/3RP3/8/2b3K1/8 w - - 1 52;a6a7 e5d4 a7a8q c2e4 a8e4 d4e4;1373;troca garfo rei txp
+pOspe;6k1/4p2p/2p2pp1/pb6/3pP1PP/5P2/P5K1/2R5 w - - 2 31;c1c5 d4d3 c5b5 c6b5;1376;troca txp
+CCk0W;2r2bk1/5p1p/p3p2p/1p2N3/1P1P4/P1r1B2P/5P1K/3R4 b - - 3 30;c3a3 d1g1 f8g7 e3h6 c8c3 g1g7;1376;setima desigual
+Jdi3f;7k/R5p1/p3N3/Pp2pP2/1P2P3/4nPK1/4r2P/8 w - - 3 42;a7g7 e2g2 g3h4 g2g7;1380;setima igual
+9w3zD;8/p1r2kpp/5n2/2P1K3/5P2/7P/P1R3P1/8 b - - 2 36;f6d7 e5d6 c7c5 c2c5 d7c5 d6c5;1382;defesa troca rei desigual
+vxBJ3;r5k1/5ppp/3p4/4b3/2P1PP2/6P1/7P/N4RK1 b - - 0 29;a8a1 f4e5 a1f1 g1f1;1382;troca desigual
+MmMOu;r3r3/pp3pkp/2p3p1/3bP3/8/2PB4/2P3PP/2K1R1R1 b - - 4 21;e8e6 c3c4 d5c4 d3c4;1383;presa desigual
+8cqt8;8/p3r3/1p6/7k/3P2Rp/4N3/PP4K1/8 w - - 1 48;g2f3 e7e3 f3e3 h5g4;1386;troca desigual
+EFJJI;3r2k1/p1p3p1/5p1p/4n3/N4P2/1P4P1/P3R1KP/8 b - - 0 35;e5g4 h2h3 f6f5 h3g4;1388;presa igual
+s8May;2kr4/p4p2/7p/2p1p1p1/2PnP3/8/P4PPP/1R1R1K2 w - - 0 22;b1b5 d4b5 d1d8 c8d8 c4b5 d8c7 f1e1 c7b6;1389;troca igual
+dJXsL;8/1R6/2pk4/3b4/8/1pK5/8/8 w - - 10 63;c3d4 c6c5 d4c3 d5b7;1389;txp
+iLgEw;6k1/2p3pp/4p3/P2p4/P2P4/1B5b/NP5P/1r4BK w - - 3 29;a2c3 b1b2 g1e3 b2b3;1390;setima desigual
+QkLDQ;2B5/3RP3/1p2k2p/5p1b/5K2/r7/7P/8 b - - 1 41;a3a4 d7d4 e6e7 d4a4;1391;igual
+8MX9y;8/6k1/8/5p2/PR4np/2P5/1P3r2/6K1 b - - 0 33;h4h3 b4g4 f5g4 g1f2 h3h2 f2g2 h2h1q g2h1;1392;troca desigual
+UUoVE;3R4/5P2/1rkb4/1p3K2/p1p5/2P5/8/8 b - - 0 52;b6a6 d8d6 c6d6 f7f8q;1392;passado desigual
+YiFLQ;8/N7/3p3p/p2Pk1p1/P1r1PpP1/5P2/3K4/8 b - - 10 51;c4b4 a7c6 e5f6 c6b4 a5b4 a4a5;1393;defesa troca garfo txp
+ItuZS;8/R5pp/4p1k1/3bPp2/1p3P2/8/p5PP/K7 w - - 0 34;a7a2 d5a2 a1a2 g6h5 a2b3 h5g4;1394;troca txp
+CCbYY;3k2r1/3P4/4BK1P/8/8/p3P3/8/8 b - - 1 41;g8h8 f6g7 a3a2 e6a2 h8h6 g7h6;1395;presa rei txp
+K0695;8/5p1k/1R4n1/2p4p/6P1/1P4Br/5P2/6K1 b - - 0 53;h5h4 g1g2 h4g3 g2h3;1396;presa rei igual
+UBA3k;8/8/8/7k/1r3KRp/8/6B1/8 w - - 3 66;g2e4 b4e4 f4e4 h5g4 e4e3 g4g3;1397;defesa troca desigual
+O2RJh;8/8/p1p5/2Bbpk2/2Np4/1P1P4/P1P1rp2/3K2R1 w - - 0 42;g1f1 d5f3 f1f2 e2f2;1397;setima desigual
+H0x2e;5r2/3k4/1p4Rp/p3pn2/2Pp3P/1P1P4/P7/5RK1 w - - 2 34;g6h6 f8g8 g1f2 f5h6;1398;igual
+hlxvd;r5k1/p4pp1/2N1b2p/2r5/8/P3P2P/1P3PP1/R4RK1 w - - 0 21;c6e7 g8f8 e7g6 f7g6;1399;defesa presa rei desigual
+QuJm6;8/2pk2p1/1pR1p2p/p2nK1p1/P2P4/7P/5P2/8 w - - 3 31;c6e6 d5f4 d4d5 f4e6;1400;presa txp
+V9imx;6k1/2R5/2p3N1/2b2p2/8/P1p2P2/2P1r1KP/8 w - - 2 35;g2g3 c5d6 f3f4 d6c7;1400;garfo igual
+Yr2Gm;8/pp3kbp/2p1R1p1/5p2/3P4/2P3PP/PP3P2/5K2 w - - 1 30;e6d6 f7e7 d6c6 b7c6;1403;presa rei txp
+BILCo;8/7k/6R1/2pPNr2/7p/4K3/8/8 w - - 1 47;e3e4 f5e5 e4e5 h7g6 e5e6 h4h3;1403;troca desigual
+D8UfH;3r4/pp2k2p/8/8/b1P1p3/P1K1P3/1PN3PP/7R w - - 0 29;h1f1 d8d3 c3b4 a4c2;1403;igual
+mXkDi;3r3k/6pp/5p2/1p6/2Bn4/8/PP3PPP/3R2K1 w - - 2 26;c4f1 d4f3 g2f3 d8d1;1403;igual
+p4TzS;7r/1p1kbp2/p3p1p1/3pP1P1/PP1B1P2/1rP5/3K1R2/R7 b - - 4 30;h8h3 d2c2 b3b4 c3b4;1408;presa rei desigual
+6q9YB;r5k1/5ppp/1ppB4/3n4/8/P4P2/1KP2P1P/3R4 b - - 0 24;f7f6 c2c4 g8f7 c4d5;1409;presa igual
+pD6Y6;8/p7/1p3p2/2p2kp1/5rNp/P1P1K2P/8/5R2 w - - 4 43;g4h6 f5g6 f1f4 g5f4 e3f4 g6h6;1409;defesa troca rei desigual
+9x6aH;8/4k2p/3R4/2K1P1p1/2N5/8/2r5/8 w - - 2 52;e5e6 c2c4 c5d5 c4d4 d5d4 e7d6;1410;troca desigual
+XABLC;8/8/1p4pp/p1p1p3/1nPpP1P1/1R3P2/k7/3BK3 w - - 4 61;e1d2 a5a4 b3b4 c5b4 c4c5 b6c5;1411;presa desigual
+LTksL;7k/pp4NP/6K1/8/4P3/1P4P1/P1pr4/2R4n w - - 0 43;c1h1 d2d1 h1d1 c2d1q;1412;passado desigual
+LOIYO;8/6p1/4k2p/P2R1p2/5P2/5K2/r5B1/8 w - - 5 43;f3g3 a2g2 g3g2 e6d5 a5a6 d5c6 a6a7 c6b7 a7a8r b7a8;1413;troca setima desigual
+oWKDB;r4k2/6p1/2Np2p1/2bP4/2P5/pr6/6K1/5R2 b - - 1 50;f8g8 c6e7 g8h8 f1h1 b3h3 h1h3;1413;mate desigual
+WBBO9;8/1R3k2/5b2/5P2/1P5r/6K1/8/8 b - - 5 62;f6e7 b7e7 f7e7 g3h4;1414;troca setima desigual
+BRxOF;6k1/1p4pp/p7/2P1Np2/PP6/4P1P1/5PKP/1r6 w - - 2 27;b4b5 a6b5 a4b5 b1b5 c5c6 b5e5;1414;txp
+VosAR;8/p1r2kbp/B5p1/2p5/3pp3/4P3/P1N2PPP/2R3K1 w - - 0 27;e3d4 c5d4 c1d1 c7c2;1415;setima desigual
+K70mr;5k2/3Rbp1p/4p1p1/pp2P3/5P2/P4KP1/1Pr2B1P/8 w - - 4 27;d7a7 c2f2 f3f2 e7c5 f2e2 c5a7;1416;setima garfo igual
+8rLIl;6k1/1p1r1pp1/p1pn3p/5N2/PP1P4/8/5PPP/4RK2 w - - 1 31;e1e7 d7e7 f5e7 g8f8 e7c6 b7c6;1417;presa igual
+mqLRt;r5k1/2p3pp/5p2/prP5/3P4/R1n2N2/5PPP/R4K2 b - - 6 32;b5b1 a1b1 c3b1 a3b3 a5a4 b3b1;1417;presa desigual
+SK5nw;6r1/1p6/3bk3/3N1p2/p1P1pP2/P3R1P1/1P2K3/8 w - - 0 33;d5c3 d6c5 e3e4 f5e4;1417;presa igual
+6fcVS;8/pp2r1p1/2p3kp/6p1/3Pp2P/1PP1b3/P1K1N1P1/5R2 b - - 2 29;e7f7 h4h5 g6h5 f1f7;1417;setima igual
+Bmgui;8/6pp/p3k3/2P1p3/2n5/P3KR2/6PP/8 w - - 1 40;e3e4 c4d2 e4d3 d2f3 g2f3 e6d5;1418;troca garfo txp
+jZCkY;8/8/8/1kpr2N1/1p3RKP/8/8/8 w - - 4 67;f4f5 d5f5 g4f5 b4b3;1418;desigual
+x55A9;r4rk1/ppp3p1/2p4p/8/8/1NPR2P1/PP4p1/R3K3 w - - 0 21;e1e2 a8e8 d3e3 e8e3 e2e3 f8f1;1419;desigual
+vFnz7;8/2k3p1/3Rp1Pp/1K1bP2P/8/2p5/8/8 w - - 0 47;b5b4 c3c2 d6d5 e6d5;1421;troca txp
+i3CRO;2r5/1rP4p/5k2/pN1ppp1b/P4p2/7P/5KP1/1RR5 b - - 0 40;h5e8 b5d6 b7b1 c1b1;1421;garfo desigual
+ei3g8;8/3n4/2pkp3/1pR4p/1P1KP3/r1NP1P1P/8/8 w - - 7 38;c5h5 e6e5 d4e3 a3c3;1423;igual
+8XVQz;4r3/8/p3kp1R/1p6/3B4/n5P1/5PKP/8 b - - 1 40;e8f8 d4c5 f8f7 c5a3;1428;garfo igual
+qtmMi;1rb5/5pk1/p4pp1/1p1N4/1Rn5/6P1/PP3PBP/6K1 w - - 0 25;b2b3 a6a5 b3c4 a5b4;1431;presa desigual
+Fn5XD;3r1k1r/p1p2p2/5P2/2N5/1PbN4/P5P1/5KP1/3R4 b - - 0 35;h8h6 d4e6 f7e6 d1d8;1431;desigual
+eBbsz;8/8/2k5/6Pp/P4p2/1P1K1P2/1r1N4/8 b - - 0 48;h5h4 g5g6 b2d2 d3d2;1432;troca txp
+5vMS9;8/8/R6p/6pk/1rP2p2/4b2P/6PB/5K2 w - - 0 41;a6c6 b4b1 f1e2 b1b2 e2f3 b2f2;1432;setima igual
+4NQMw;3r4/4b3/p3k3/1pp1P2p/6p1/1P2P1R1/PB2K1PP/8 w - - 0 28;h2h3 e7h4 h3g4 h4g3;1435;presa igual
+QGp7F;8/8/3p4/2pP4/2P2R2/2r2K2/3k4/3N4 w - - 7 59;f3e4 c3c4 e4f3 c4f4 f3f4 d2d1;1437;troca desigual
+Il7oJ;8/7p/1p1brkp1/p1pRp3/P1P1Kp2/1PB2P1P/2P2P2/8 b - - 3 35;g6g5 d5d6 e6d6 c3e5 f6e6 e5d6 e6d6 e4f5;1437;troca garfo igual
+rA3Qw;7R/pp2kp1P/2pr4/5P2/4r3/8/PPP1b1P1/2K4R b - - 0 31;e4d4 h8e8 e7e8 h7h8q;1437;passado desigual
+y9qod;6k1/6p1/7p/8/1P2N1PP/1nB4K/8/1r6 b - - 2 46;b3c1 e4d2 b1b4 c3b4;1439;presa igual
+9W8c3;8/3k1r2/5R2/2p5/2r4P/2B2KP1/1P6/8 w - - 11 55;h4h5 c4c3 b2c3 f7f6;1439;igual
+k7U2V;3r4/1k1p1p1p/b2Bp1p1/R3P3/1P3P2/5K2/6PP/8 b - - 0 36;b7b6 d6c5 b6b7 b4b5 a6b5 a5b5;1441;presa igual
+jIaSm;1r4k1/6p1/1p2ppN1/p2p2p1/P2P4/1PP5/2R3K1/8 w - - 2 41;g2g3 g8f7 g6e5 f6e5;1442;presa rei desigual
+mqoHB;8/4kp2/r1p5/1p1pPpP1/1P3Pr1/5K2/4N3/2R5 b - - 4 35;e7e6 e2d4 e6d7 d4f5 g4f4 f3f4;1442;presa igual
+k9ElV;3rr2k/p1R3p1/1p4bp/3B1p2/1P2P3/P4PP1/1R4KP/8 w - - 3 27;b2e2 d8d5 e4d5 e8e2;1442;setima desigual
+Z1zfV;5b2/r7/P3k1pp/R3Pp2/3K1PP1/7P/8/8 b - - 8 54;a7c7 a6a7 f8c5 a5c5;1442;passado desigual
+CPW0h;8/p4k1p/2p2B2/1p1p4/8/2P1rP2/P1P1B2P/5K2 w - - 2 31;f1f2 e3e2 f2e2 f7f6;1446;troca setima desigual
+Ev1eR;5Rr1/1kp3Pb/7P/2P5/p7/K7/8/8 w - - 2 55;f8g8 h7g8 a3a4 b7c6 a4b4 c6d5;1446;txp
+ZoMDi;8/8/8/5p2/3pbP1P/2k3P1/2PR4/3K4 w - - 5 52;d2e2 e4f3 d1e1 f3e2 e1e2 c3c2 h4h5 d4d3 e2e3 d3d2;1447;troca passado txp
+REnbf;6k1/1R6/2p3pb/4K2p/3nPP1P/8/8/8 b - - 18 52;h6g7 b7g7 g8g7 e5d4;1447;troca setima desigual
+js2AP;8/5k1p/2n3p1/1pp2r2/4KP1B/8/6PP/4R3 b - - 3 38;c6d4 g2g4 f5f6 h4f6;1448;presa igual
+PDKSK;4r3/pp3pk1/2p2bp1/8/3P4/2P1BP2/PP4KP/7R w - - 1 30;g2f2 f6h4 f2e2 h4g5 f3f4 g5f4;1451;igual
+JRUsD;4r3/b4k1p/2P3p1/pp1pBp2/4rP2/P2RP3/5K1P/2R5 b - - 0 33;e4c4 c1c4 b5c4 d3d5;1454;desigual
+LOIFy;8/B7/R1pr2p1/1p1P1pk1/2n5/2PK1P2/5P2/8 w - - 1 33;a6c6 c4e5 d3e2 e5c6;1458;garfo igual
+sNPcm;8/2b1B3/2p5/1p6/1P4k1/6P1/P3R2K/1r6 w - - 1 47;e2e4 g4f3 e4f4 c7f4;1458;defesa rei igual
+sQxGB;8/R6p/1n4pk/8/8/1B6/PP1r1rPP/R5K1 w - - 0 28;a7f7 f2g2 g1f1 g2h2;1460;setima desigual
+ripUR;8/p1r5/PpNk1r2/3Bp2p/4P3/2R3P1/5PK1/8 w - - 1 37;c3f3 f6f3 g2f3 c7c6 d5c6 d6c6;1461;troca desigual
+bzTrg;4r3/5k2/3Rbp1p/pN6/2p5/7P/PP4P1/6K1 b - - 0 36;f7e7 d6e6 e7e6 b5c7 e6e7 c7e8 e7e8 g1f2;1464;defesa troca garfo igual
+d2dxj;6rR/6P1/4b2P/8/1p1k4/pP6/P1PK4/8 w - - 2 51;h8g8 e6g8 c2c4 b4c3;1464;txp
+9Qck9;8/5R2/3p4/4p2P/1p2kb2/1P3p2/5K2/8 b - - 4 57;d6d5 f7f4 e4f4 h5h6;1468;troca txp
+Ubcsi;8/7p/6pk/1B6/7P/5KP1/P1p1R3/2r5 w - - 0 41;b5d3 c1f1 e2f2 f1f2;1468;setima desigual
+QPcZT;6r1/2k5/2p1Rp1p/4p3/4PpPb/2N2P2/P1P5/5K2 w - - 0 36;a2a4 c7d7 e6c6 d7c6;1471;presa rei igual
+BP2O5;4k3/1p3R2/p1b5/P1P1K3/8/5p2/8/8 w - - 5 64;e5e6 c6d5 e6d5 e8f7 c5c6 b7c6;1473;troca txp
+V2VOM;8/p5p1/1p3k2/1P2p2p/2PR1PnP/4p1P1/P7/6K1 w - - 0 35;d4e4 f6f5 e4e5 g4e5;1474;presa rei txp
+RcCoR;8/2r4k/p1P2b2/2pNp3/2P1Pp2/1P5P/P4P1K/8 b - - 3 42;c7f7 c6c7 f7c7 d5c7;1474;passado desigual
+RaT0F;7R/kp6/3p4/8/2P5/p4KP1/1r4N1/8 w - - 3 43;g2e3 a3a2 h8h1 b2b1 h1h2 a2a1q;1474;passado desigual
+rVkjq;2r3k1/8/8/3Pbp2/PN6/KP2p3/4B1PP/8 w - - 2 40;g2g3 e5d6 a3b2 d6b4;1477;igual
+pe34N;8/3r4/3P2p1/2k4p/2R2B1P/2K3P1/8/1r6 b - - 1 52;c5b5 c4c7 d7d6 f4d6;1479;setima igual
+T57J0;2r5/2r4p/1k4p1/2np1p2/Pp1N4/1P3P1P/2R3P1/2R3K1 b - - 1 31;c5a4 c2c7 c8c7 c1c7 b6c7 b3a4;1479;setima desigual
+Xj2oe;8/7p/3p1kp1/p4p2/PrP2K2/1P2R1P1/2nN3P/8 w - - 5 40;e3d3 g6g5 f4f3 c2e1 f3e2 e1d3;1479;garfo igual
+3cCJA;r5k1/1p3ppp/4b3/p2p4/8/2PP4/rB3PPP/2KR1R2 b - - 1 18;a5a4 c1b1 a2b2 b1b2;1483;presa rei desigual
+YVHZB;1r6/5R2/1k2pp1r/2b1p1p1/2P5/p1B3P1/P1K2P2/3R4 b - - 3 35;h6h2 d1b1 b6c6 b1b8;1484;espeto desigual
+uYrli;8/r7/6p1/1Rp2k1p/3p1P2/1P1PbR2/8/5K2 w - - 0 47;b5c5 f5g4 f3e3 d4e3 f1e2 g4f4;1486;defesa presa rei igual
+VxFSY;8/7R/4k3/4P3/8/1b1K4/p5rP/B7 w - - 0 35;h2h4 b3c2 d3c3 c2h7;1488;espeto igual
+NRUes;7k/R2P2p1/1p3r1p/1b6/6P1/1B2r3/PP4KP/2R1n3 w - - 0 41;c1e1 b5c6 b3d5 c6d5 g2g1 e3e1;1489;mate desigual
+532yt;5bk1/R7/8/2p1p2P/4Pp2/5rp1/1N6/2K4R w - - 2 43;h5h6 g3g2 h1d1 f3f1;1491;passado desigual
+g6cmd;8/p6p/1kpb2p1/8/P1R2P1P/6P1/7r/5K2 b - - 0 36;h2h3 f1g2 h3h4 g3h4;1493;presa rei desigual
+PpMqN;8/1p4p1/p3b2p/P2pk3/1PrN1RPP/2P5/3K4/8 w - - 1 35;d4e6 c4f4 e6f4 e5f4;1493;troca desigual
+FzKHs;8/3k4/2Rb4/1P1n1pKp/5P2/7P/8/8 b - - 11 47;d5f4 c6d6 d7d6 g5f4;1495;troca desigual
+jXA5y;4k3/3R4/4P3/p1p5/P6K/1r5B/8/8 w - - 2 60;e6e7 b3h3 h4h3 e8d7 e7e8r d7e8;1495;troca desigual
+82oDk;8/p7/1p6/2p2k2/2P2b2/1P1r4/P2BR1K1/8 w - - 9 41;e2f2 d3d2 f2d2 f4d2;1495;setima igual
+VYIzL;5k2/4R2p/5Np1/8/6bP/8/PP5r/1K6 w - - 3 38;f6g4 h2h1 b1c2 f8e7;1495;desigual
+hCjr0;5r2/2R5/p6p/1p2k2B/4b3/2P1P3/P1P1K2P/8 w - - 1 24;c7c5 e5d6 c5b5 a6b5;1500;defesa presa rei igual
+qs4jI;8/pRn5/3bpk2/P5p1/2P3Pp/7K/1P6/8 b - - 0 47;e6e5 c4c5 d6c5 b7c7;1501;setima desigual
+borUX;8/8/2p4p/5kp1/4R1N1/8/2r3PP/5K2 w - - 4 39;g4f2 c2f2 f1f2 f5e4;1502;troca setima desigual
+JpIIy;8/4k3/4Pr1p/1PK5/2B5/8/8/8 b - - 0 57;f6e6 c4e6 e7e6 c5c6;1503;defesa troca txp
+3zPJI;2k3nr/pp4pp/2p5/5N2/2P5/6P1/PP3K1P/R7 b - - 0 20;g7g6 f5d6 c8c7 d6f7 g8f6 f7h8;1503;presa igual
+R0qde;1R6/5pkp/6p1/2bP4/1P1n4/8/5KPP/8 b - - 0 33;d4c6 b4c5 c6b8 c5c6 b8a6 d5d6;1503;desigual
+EsV82;5k2/3R1p2/p4Np1/6P1/2p5/2n2K2/Pr2P2P/8 b - - 2 37;b2e2 d7d8 f8e7 d8e8;1504;igual
+OLASi;4r1k1/6pp/1pp2p2/1p6/8/P2N2P1/1P1nrP1P/2RR2K1 b - - 3 28;e8c8 d3f4 d2f3 g1g2;1504;defesa desigual
+5QWCr;3r4/1p4p1/7k/p2pr1p1/4p3/PB6/1P2RKP1/3R4 w - - 4 31;e2d2 e4e3 f2e2 e3d2;1504;passado garfo desigual
+qxq6m;r1r3k1/6pp/5p2/1B2p3/P1P1R3/1b2P2P/1P4P1/R5K1 w - - 0 27;g2g4 b3c2 e4d4 e5d4;1506;presa desigual
+dJriz;8/4kp2/p1nNp1p1/7p/r1P2P2/P2R2P1/7P/6K1 b - - 4 46;c6a5 d6c8 e7e8 c8b6 a4c4 b6c4;1507;presa igual
+NU7Hg;8/1p1k1p2/p2Pb3/8/1Pr1R2P/P4PN1/3b1PK1/8 b - - 0 30;d7d6 e4c4 e6c4 g3e4 d6e5 e4d2;1508;garfo desigual
+rqURD;3r4/pp1Pk1p1/7p/4p2P/2K1PpB1/P1P5/6P1/8 b - - 8 37;d8d7 g4d7 e7d7 c4d5 g7g5 h5g6;1509;troca txp
+adSJG;8/5R2/8/4k3/7P/4b3/3p1p2/3K4 w - - 4 66;h4h5 e3f4 f7f4 e5f4;1511;troca txp
+Uuu9O;8/4k2n/1p3p1P/1P3Rp1/4P1N1/1K3Pr1/8/8 w - - 9 53;e4e5 e7e6 f5f6 h7f6;1511;presa rei igual
+BMfEI;8/8/7R/2pk4/8/p2P4/p2K1P1P/Br6 w - - 3 47;a1c3 b1b2 c3b2 a3b2;1512;passado setima desigual
+0ADxz;2r2k2/r1p3b1/4R1K1/3P4/8/p7/R7/8 b - - 1 41;c8e8 a2f2 g7f6 f2f6 f8g8 e6e8;1514;mate desigual
+Vcf2D;3r4/p6p/7P/3N1k2/1PRP4/3KPp1b/5P2/8 b - - 0 39;d8d5 e3e4 f5g4 e4d5 h3f1 d3c3 f1c4 c3c4;1515;troca desigual
+jgw8T;6k1/5ppp/2p1r3/B1n5/8/6P1/5P1P/5RK1 b - - 0 34;c5b3 f1b1 e6e8 b1b3;1517;igual
+BzqJE;8/5p1k/p4Pb1/1rB1PNp1/2K3P1/8/P7/8 b - - 0 47;g6f5 g4f5 g5g4 e5e6 b5c5 c4c5;1519;troca desigual
+K5xOo;2r3k1/1pp2ppp/6b1/P7/4p3/1BR4P/3r1PP1/2R3K1 b - - 4 28;d2d3 c3c7 c8c7 c1c7;1523;setima desigual
+LypqX;2r2k2/8/4P3/p4N1p/Bp6/1P2K3/P1P5/7b b - - 1 33;h1c6 e6e7 f8e8 f5d6 e8e7 d6c8;1526;passado garfo igual
+Nvxjh;5k2/2p3p1/P5P1/1pbpp2p/8/2PP4/1r1N4/R2K4 b - - 2 39;c5a7 d1c1 b2d2 c1d2;1529;presa rei igual
+ce5XO;2B3k1/5p2/7p/1R4p1/1P2Pp2/5P1P/1r1n2P1/7K w - - 1 42;b5b8 b2b1 h1h2 d2f1 h2g1 f1g3 g1f2 b1f1;1529;mate igual
+qCGyu;8/5P1R/4p3/pk5P/2n1N3/pK5r/2P5/8 w - - 1 43;e4c3 h3c3 b3c3 a3a2;1531;passado igual
+ZbWo2;6k1/5p1p/b3p1p1/3p4/1p1N4/pPr5/P1B2PPP/3R2K1 w - - 0 34;g2g3 e6e5 c2b1 e5d4;1532;presa desigual
+tIBzk;3r4/1p4p1/p4k2/5n1p/8/2P1bP2/PP2BN2/4K2R w - - 0 28;h1h5 e3d2 e1f1 f5g3;1533;desigual
+vtb6g;8/5pk1/6p1/3N1p1p/7r/5K2/5P1P/1R6 b - - 5 36;h4h2 f3g3 h2f2 g3f2;1534;presa rei desigual
+7Eh1k;4r1k1/pp4pp/2p2b2/8/2P3b1/P1N1B1P1/1P2P2P/2R1K3 w - - 4 24;e1f2 e8e3 f2e3 f6g5 e3d3 g5c1;1536;espeto desigual
+93730;2k5/p1p3p1/2r2p2/4p2p/3bP3/1P1N2P1/P2KP2P/2R5 b - - 1 28;c6b6 e2e3 b6d6 e3d4;1539;presa igual
+sEsWa;8/1p2rpk1/p2p1R2/b1pP4/2P1pP2/1P2P3/2B1K3/8 w - - 2 49;f6d6 a5c7 d6e6 f7e6;1540;presa igual
+VXba1;3r4/4k2p/2B3p1/B2P4/P3P3/6P1/6KP/2r5 b - - 0 37;c1c6 a5d8 e7d8 d5c6;1541;troca desigual
+wDUOD;2r5/pr6/4kp2/4b2R/4p3/2B5/PPK2P2/3R4 w - - 1 37;d1e1 b7b2 c2b2 e5c3 b2b3 c3e1;1542;setima garfo desigual
+7ZrEq;8/2B5/p2Pk3/8/5p1K/8/4pr2/4R3 w - - 0 48;h4h3 f4f3 h3g3 f2f1;1545;desigual
+w0rvC;r5k1/p2b3p/4p1p1/4P3/1PBN4/P3n3/6PP/5RK1 w - - 0 34;f1c1 a8c8 c4e6 d7e6 c1c8 e6c8;1546;desigual
+XUYlx;8/8/4k3/R2b2pp/5p2/3K1n1P/5N2/8 w - - 11 51;f2e4 f3e5 d3c3 d5e4;1547;igual
+nuT1M;3r4/pp3pkp/2brp1p1/4P3/8/1P3B1P/P4PP1/2RR2K1 b - - 0 25;c6f3 d1d6 d8d6 e5d6;1547;desigual
+2d7qn;3r4/p4kp1/1p3p1p/4p3/2P5/1P1rB3/P2NRKPP/8 w - - 4 27;d2e4 f6f5 e4d2 f5f4 e3b6 a7b6;1548;presa desigual
+E9krX;1r6/6p1/1K2kp2/1PBbp1bp/2N5/3P2P1/1P5P/4R3 w - - 1 35;b6a5 d5c4 d3c4 g5d2 a5a6 d2e1;1551;garfo desigual
+IOoud;6k1/6pp/p4p2/2b5/1P2rP2/P2p4/3B3P/5R1K b - - 0 34;c5e3 f1e1 e3d2 e1e4;1554;igual
+NnoLf;8/8/3R1p2/5P2/4K3/2r5/8/2kb4 b - - 6 65;c3f3 d6d1 c1d1 e4f3 d1d2 f3e4 d2e2 e4d5 e2f3 d5e6 f3e4 e6f6;1555;troca desigual
+tRIDt;r5k1/1P1nppbp/p2p2p1/3P4/3N1P2/2P4P/R5P1/5BK1 b - - 0 28;a8b8 f1a6 g7d4 c3d4;1555;desigual
+VhBvv;6k1/7R/8/p3prN1/3p4/3P2K1/8/8 w - - 3 47;g3g4 f5g5 g4g5 g8h7 g5f5 a5a4;1556;defesa troca desigual
+CWiOR;8/p6R/1p4p1/3Pp3/6b1/3PKpk1/PP6/8 w - - 3 43;h7e7 f3f2 e7f7 g4f5 f7f5 g6f5;1556;troca passado txp
+AKoXF;3r2k1/p4ppp/2P1p3/1PK1P3/B2r4/P7/6PP/7R b - - 2 27;d4d5 c5b4 d5d4 b4a5;1556;defesa rei igual
+hZKDc;8/8/k7/Pr6/2N5/1PK5/8/8 b - - 20 76;b5a5 c4a5 a6a5 c3c4 a5b6 c4b4;1557;defesa zugzwang troca txp
+WtgLr;rn1r4/pp3k1p/2P5/b4p2/8/8/PP3PPP/3R1RK1 b - - 0 25;d8d1 c6b7 b8d7 b7a8q;1557;passado presa desigual
+pIAgD;8/1R6/4p3/8/3p1Pk1/2b3P1/rNK3P1/8 w - - 1 41;c2b1 a2b2 b7b2 c3b2 b1b2 g4g3;1557;troca setima igual
+p3Kx7;1kR5/1p6/p7/3p1b2/3N4/KP1P4/P4r2/7R b - - 0 35;b8c8 h1h8 c8c7 h8f8;1561;igual
+8uLjk;8/7k/7p/1p6/p1pP4/2P5/rPK2P1P/3N4 b - - 1 39;a4a3 c2b1 a2b2 d1b2;1562;presa rei txp
+y14Gu;8/1p4p1/4kp1p/p1P5/1n2KPPP/3rB3/8/1R6 w - - 5 39;b1b4 d3e3 e4e3 a5b4;1563;troca desigual
+KVFpz;8/1k6/4N3/K7/1P6/8/8/2r5 b - - 19 60;c1c6 e6d8 b7c7 d8c6 c7c6 a5a6;1565;defesa troca garfo txp
+XtZNV;8/2R5/6p1/8/3k2K1/3b3P/2p5/8 w - - 0 53;g4f3 d3c4 c7c4 d4c4;1570;troca txp
+3Nlqy;8/1p6/p2p4/3P4/2P5/1P1rNp1k/P4P2/4K3 b - - 0 50;d3c3 e1d2 c3b3 a2b3;1570;presa rei txp
+CqrC7;8/5kp1/p6p/Pr1p1K1P/R1pP4/2B3P1/1P6/2b5 w - - 3 35;a4b4 b5b4 c3b4 c1b2;1572;igual
+QKyUG;8/2k5/3p4/K3p3/2P2p2/P4BrP/1P4P1/8 w - - 1 35;a5b5 g3f3 g2f3 e5e4;1573;troca txp
+03C7W;6k1/5pp1/5b1p/2R5/P7/2pK1P1P/3r4/1R6 w - - 2 31;d3e3 f6d4 e3e4 d4c5;1573;garfo igual
+ArT6y;3kb3/r7/4p3/ppRpPp2/3K1Pp1/PP2P1P1/6B1/8 b - - 0 34;a7c7 c5c7 d8c7 d4c5;1574;setima igual
+T1PDs;6k1/pp3pp1/2p1p3/6Pp/5K2/P6r/1P3N2/R7 b - - 1 29;h3h2 f4g3 h2f2 g3f2;1575;presa rei desigual
+41CJV;8/1p4k1/5rP1/8/p2p4/P2B4/1P4PK/8 b - - 0 49;f6g6 d3g6 g7g6 h2g3 g6g5 g3f3;1580;defesa troca txp
+iZ0A4;3k4/8/pp4p1/2p5/P4n2/5K2/1P6/7R b - - 9 47;f4d5 h1d1 d8e7 d1d5;1581;txp
+s4DXv;4r1k1/1p2b1p1/2p1p2p/4P3/3PRP2/1P6/rB4PP/2R4K w - - 1 26;c1c2 e7a3 e4e2 a3b2 g2g3 a2a1;1583;desigual
+61Yl7;8/2k5/2pR4/1pK1np2/8/6P1/7P/8 w - - 7 53;h2h4 e5d7 d6d7 c7d7;1584;troca txp
+QHgdu;8/6p1/2N3k1/P7/4r3/2P2n2/1P5p/1K5R w - - 2 53;b2b4 e4e1 h1e1 f3e1;1584;igual
+f3cZ0;2k4r/1pp4p/p3p3/4P1Pr/PP5P/5N2/2P2K2/7R b - - 0 26;h8f8 f2g3 h7h6 g3g4 h6g5 g4h5;1586;presa rei igual
+xlrUX;8/8/6k1/4p1Np/4Pr1P/5P1K/6P1/8 b - - 22 53;g6f6 g2g3 f6e7 g3f4;1586;presa txp
+DAa08;3r2k1/5pp1/5p1p/p3n3/2p5/2P3PP/PP3PB1/1K2R3 w - - 0 26;e1e4 d8d1 b1c2 d1g1;1586;igual
+tUd7q;8/pR6/1b2k3/8/4p3/1Pn5/P3KN2/8 w - - 0 48;e2d2 e4e3 d2e1 e3f2;1588;passado garfo igual
+OImHy;4r3/2b5/2k2p1p/1p1p1Pp1/R1pP4/P1P3P1/1P1B3P/5K2 w - - 0 36;a4a7 c6b6 a7c7 b6c7;1591;presa rei igual
+1ZRx6;4r1k1/p7/b2p3p/1p1P2pP/4r3/2P1N1P1/3KR3/R7 b - - 1 38;b5b4 a1a6 b4c3 d2d3;1594;desigual
+UmYek;8/1r3p1k/p4n1p/6p1/2P5/PP3K2/4NPPP/3R4 w - - 3 35;d1d6 b7b3 e2c3 b3c3;1594;igual
+ONhLo;r5k1/5p2/p3pp1p/2r5/P1Nb4/7P/1P3PP1/R1R3K1 w - - 1 27;b2b4 c5c4 c1c4 d4a1;1594;desigual
+3eHQh;8/p1p5/1p1n4/3kp3/6PR/5PK1/P7/8 w - - 1 38;g4g5 d6f5 g3g4 f5h4 g4h4 d5e6 h4h5 e6f7 h5h6 f7g8 h6g6 c7c5 g6f5 c5c4;1595;defesa troca garfo txp
+uYu6v;6k1/p4p1p/b2Np1p1/1p6/1P1P4/3RP1PP/r4P2/4K3 b - - 1 32;a2b2 d3a3 b2b4 a3a6;1595;presa igual
+eizUN;8/2k5/2B1R3/1p2p1K1/1P3rP1/5P2/3n4/8 b - - 10 65;d2f3 c6f3 f4f3 e6e5;1595;igual
+uzlZX;r4k2/pp3ppp/3Rb3/8/2p5/2P2N1P/PP3PP1/6K1 w - - 1 26;f3d4 f8e7 d4e6 e7d6;1596;presa rei igual
+SUyxq;8/8/8/7p/r3p1p1/5bPk/5R1P/4R1K1 w - - 4 58;f2f1 a4a2 f1f2 a2f2 g1f2 h3h2;1597;zugzwang setima igual
+bQL5S;8/p5k1/2r1p1p1/5pB1/3p1P1P/1P4K1/P6R/8 w - - 0 37;g3f3 c6c3 f3e2 c3c2 e2d3 c2h2;1597;setima espeto desigual
+F48TZ;2r5/5pk1/2BR2p1/p3P1P1/5P2/7p/2PK4/8 w - - 0 34;c6d7 h3h2 d7c8 h2h1q;1597;passado desigual
+86KPV;4r3/1kp1PR2/pp5p/2p5/4N3/P1P2K2/5P1P/4r3 b - - 2 32;e1d1 e4f6 e8e7 f7e7;1599;setima igual
+PWI2D;r1bk4/p4p2/2p1p2p/3p2p1/8/2PK2B1/P4PPP/b4B1R b - - 0 18;c8a6 d3c2 a6f1 h1f1 a1c3 c2c3;1600;defesa presa rei desigual
+9XjHc;8/p3kp2/1p2npp1/3p1r2/3P1N2/2P1K1PP/PP6/6R1 w - - 4 29;g1f1 g6g5 f4d5 f5d5;1600;igual
+D3CcA;8/8/p1kb4/2p1p3/1pP1r3/1P3R2/P1KB1P2/8 b - - 4 42;e4e2 c2d3 e5e4 d3e2;1602;presa rei igual
+rvjvO;6k1/1p3p1b/1pp2P2/3p2Pp/7P/P1P4B/2r5/3KR3 b - - 1 30;g8f8 h3d7 h7e4 e1e4 d5e4 d1c2;1602;igual
+3Nlgx;4rbk1/3R1p1p/8/p1r2NPp/1p3R2/P7/1PP4P/1K6 b - - 0 28;e8e5 f5h6 f8h6 g5h6;1604;desigual
+VzzEk;8/5pkp/p4p2/3R4/P3pP2/5n2/1P1p1PKP/8 w - - 0 37;b2b4 f3e1 g2f1 e1d3 f1e2 d3f4 e2e3 f4d5;1604;garfo txp
+04ovF;8/p5k1/1p6/1Rb3P1/2P5/1P4K1/b6P/8 w - - 3 44;h2h4 a7a6 b5c5 b6c5;1605;presa desigual
+vRwaV;8/R5b1/6k1/6p1/P3P2p/4K3/5Nr1/8 b - - 0 40;g2f2 a7g7 g6g7 e3f2;1605;troca setima desigual
+YRzq6;5k2/pBp2p1p/5p2/5b2/2Pn4/1PN4P/P1r2PP1/4R1K1 w - - 1 22;e1e3 c2c3 e3c3 d4e2 g1f1 e2c3;1605;garfo desigual
+z07Mn;8/p1R5/6p1/P3k2p/3n3P/4p3/8/7K w - - 0 44;c7a7 e3e2 a7e7 d4e6 e7e6 e5e6;1608;defesa troca passado txp
+bTHwW;6k1/1p4pn/p1pp4/4pr2/PP6/3PB2P/5PP1/R5K1 b - - 0 27;h7f6 g2g4 f5f3 g1g2 f3e3 f2e3;1609;presa igual
+yjoxw;3r4/2k4p/1ppN2pn/p1PbNp2/PP3P2/7P/2K3P1/6R1 w - - 0 27;c2c3 a5b4 c3b4 b6c5 b4c5 d8d6;1609;desigual
+rRNYz;8/4kpp1/4p2p/8/N1p1P3/1p5P/2r2PP1/1R3K2 w - - 5 37;b1b2 c2b2 a4b2 c4c3;1609;setima desigual
+SQLVn;8/4R3/4p1k1/4K1p1/7p/7P/b4P2/8 w - - 1 46;e7e6 a2e6 e5e6 g5g4;1612;troca txp
+KDfrU;3r4/3bR1p1/1p4k1/p2B4/P2p2p1/3P2K1/1PP3P1/8 w - - 0 31;d5e4 g6f6 e7d7 d8d7;1613;defesa presa rei igual
+ceAeP;rn6/ppp3k1/3p4/6p1/N2Np1b1/1P2P1P1/P1P4K/R7 b - - 3 21;g4f3 d4e6 g7g6 e6c7 b8c6 c7a8;1613;presa desigual
+Wolxh;6r1/2k5/2Pb4/1P1K4/6p1/4B1P1/5P2/8 b - - 10 55;g8f8 b5b6 c7c8 d5d6;1616;desigual
+IPcaI;8/8/2n3R1/2k5/2P2r2/3K2P1/8/8 b - - 0 43;f4c4 g6c6 c5c6 d3c4 c6d6 c4d4 d6e6 d4e4 e6f6 e4f4 f6g6 f4g4;1617;defesa zugzwang troca desigual
+cjcEh;2r5/5k2/3R4/2p2r2/6N1/1b6/6P1/4R1K1 b - - 1 50;c8e8 g4h6 f7f8 e1e8 f8e8 h6f5;1617;garfo desigual
+Acepp;3k4/1R6/3p2p1/2pPb1P1/2P1K3/4B3/8/4r3 w - - 6 42;b7b8 d8c7 b8g8 e5d4;1619;defesa rei igual
+nDn19;3rr1k1/p3pp1p/6p1/8/3b4/BP6/P4PPP/3RR1K1 w - - 2 23;e1e7 e8e7 a3e7 d4f2 g1f2 d8d1;1619;desigual
+ohMF2;rB6/P7/2p5/2P5/6kp/8/5K2/8 b - - 8 49;g4h3 f2f3 a8a7 b8a7;1620;zugzwang rei txp
+I7eM7;8/1pb2k1p/p1p2pp1/P1Pr4/1P1p3P/3KRNP1/5P2/8 w - - 0 35;f3d4 c7e5 e3e4 f6f5 e4e5 d5e5;1620;igual
+d2Uda;6k1/2P1np1p/p5p1/1p6/8/r4PK1/7P/2R5 b - - 1 54;a3a5 c1e1 g8f8 e1e7 f8e7 c7c8q;1621;passado setima desigual
+usSkY;3r4/5p2/p1p1knp1/1p4P1/2PP1K2/3R1B2/P7/8 b - - 0 29;b5c4 d3e3 e6d6 g5f6;1622;igual
+f20f1;5k2/2r2bRR/3p1p2/3PpP2/2P1P3/nK6/6P1/8 b - - 5 58;a3c4 g7f7 c7f7 h7f7 f8f7 b3c4;1623;troca setima desigual
+hASQ3;2k1r2r/pp3p2/5R2/1PpP2n1/2P5/P2P2P1/6K1/RN6 w - - 1 24;b1d2 e8e2 f6f2 h8h2 g2h2 e2f2;1623;setima garfo desigual
+L6uwP;8/8/p1k1p2p/1b1pP3/1P1B1Kp1/2P2P1r/5R1P/8 b - - 1 38;g4f3 f4g4 h3h2 f2h2;1625;presa rei igual
+PLGE7;8/2R5/8/1p2Pk2/b2K4/P7/2p5/8 w - - 1 62;d4d5 a4b3 d5d6 b3c4 e5e6 c2c1q;1625;passado txp
+NEiQa;8/6pk/7p/2n5/8/PR6/r5PK/2B5 w - - 7 42;b3e3 a2c2 a3a4 c2c1;1627;setima presa igual
+YEely;5b2/2Br4/2RPk1pp/p3pp2/P1K5/5PP1/7P/8 w - - 4 35;c4c5 d7c7 c6c7 f8d6 c5c6 d6c7;1628;garfo igual
+SPylv;2r5/4k3/3RN1p1/3P1p2/p1P1p2p/P3P3/6PP/6K1 w - - 1 43;d6c6 c8c6 d5c6 e7e6 c4c5 e6e7 g1f2 e7d8;1630;defesa troca desigual
+rK0fp;6k1/1p2rpb1/p1p3p1/2B4p/8/P1P2P1P/1P3P2/3R1K2 b - - 4 23;e7c7 d1d8 g8h7 c5d6 g7f6 d6c7 f6d8 c7d8;1631;presa igual
+oxO3A;2nk4/2R1b3/2p1p2p/2p1Pp2/2P2P2/1P2BK2/7P/r1N5 w - - 10 38;c7c6 d8d7 c6c8 d7c8;1632;presa rei desigual
+o33Ir;8/7p/4k2b/1PBpNp2/3P4/4r3/5KPP/8 b - - 3 39;f5f4 e5g4 e3b3 g4h6;1635;garfo igual
+jaJMY;r5k1/5p1p/3b1p2/pp6/1P1P4/P4N2/2R2PPP/6K1 w - - 0 26;c2c6 a5b4 g1f1 b4a3;1637;igual
+s4n2T;8/7R/1N4p1/p7/4b3/2k1K3/6rP/8 b - - 1 42;g2b2 b6a4 c3b4 a4b2;1639;garfo igual
+C0dkU;4r3/5kpp/p1bp4/2p3N1/2p5/P7/1PP2PPP/4R1K1 b - - 3 24;f7g8 e1e8 c6e8 g5e4 d6d5 e4c5;1640;igual
+inaqW;5rk1/pp4pp/2p2r2/2P5/3P1bP1/4p3/PP3PN1/4RRK1 w - - 0 24;f2e3 f4h2 g1h2 f6f1 e1f1 f8f1;1641;desigual
+XXtof;8/1k3r2/1p6/1P1Kp3/3bP2R/8/8/8 b - - 0 45;f7f4 h4f4 e5f4 d5d4 b7c8 e4e5 f4f3 d4e3 f3f2 e3f2;1642;troca desigual
+vB3tn;4NR2/8/4p1pk/2p1P3/6p1/rp2P2P/4K3/8 w - - 0 38;h3g4 b3b2 f8f1 a3a1;1645;passado desigual
+PEURR;8/2R5/3K2pk/8/2pp1P2/2r1n3/5R1P/8 w - - 0 42;d6e5 e3g4 e5d4 c3d3 d4c4 g4f2;1645;garfo igual
+qHJJ9;8/8/7k/3R3P/2nPp3/1KP5/7r/8 b - - 0 45;h2h5 d5h5 h6h5 b3c4 h5g5 d4d5;1649;defesa troca desigual
+4lFDl;5kB1/1p5p/3P2p1/4Pp2/5P1P/3r2P1/5K2/8 w - - 1 37;g8h7 f8g7 h7g6 g7g6 g3g4 f5g4;1649;presa rei txp
+6h1yC;6k1/4Rp1p/6p1/1B1n1p2/P6P/5P2/r5P1/5K2 w - - 3 29;b5c4 a2a1 e7e1 d5e3 f1f2 a1e1;1650;igual
+ywBpx;r7/p2nbk2/R4p2/4p1p1/1P6/1NP2PB1/1P2KP2/8 w - - 2 27;b3a5 d7b8 a6c6 b8c6;1651;presa desigual
+LFarT;8/4R3/1p1p3p/p2P4/6P1/3np3/PP1k3P/5K2 w - - 1 35;h2h4 d3e5 e7e5 d6e5;1651;troca txp
+6PWPp;2k5/R2n4/3K4/p1P5/b7/8/8/8 b - - 0 59;c8b8 a7d7 a4d7 d6d7 b8a7 c5c6;1652;troca setima desigual
+WL4rj;r7/2P1B3/2K5/8/2k5/8/8/8 b - - 2 129;c4d4 c6b7 a8g8 e7d8;1653;defesa rei txp
+wP4rl;7r/3k2p1/7p/p7/P1B5/1P6/6PP/7K b - - 0 28;h8e8 c4b5 d7d8 b5e8 d8e8 h1g1;1654;defesa troca espeto txp
+4JUZ9;8/6k1/2r2R2/2n1P2p/3K2pP/6P1/2P5/8 b - - 4 55;c6f6 e5f6 g7f6 d4c5 f6e5 c2c4 e5e4 c5d6 e4f3 c4c5 f3g3 c5c6 g3h2 c6c7;1655;troca passado desigual
+Ym16N;8/3k2bp/1R1p4/1p4P1/1P2K3/2pP3P/8/8 w - - 1 41;e4e3 g7d4 e3d4 c3c2;1656;passado txp
+bZJmU;2k5/pp6/8/8/1P2NP2/2P2rP1/3K4/8 b - - 2 58;c8d7 d2e2 f3g3 e4g3;1662;presa rei txp
+ctdQd;5rk1/p1R3bp/4p1p1/4p3/6P1/4B1P1/Pr5P/3R2K1 b - - 3 26;e5e4 c7g7 g8g7 e3d4 g7g8 d4b2;1662;setima garfo desigual
+AWoiE;2r3k1/PR3p2/1p4p1/3p4/4p1P1/7p/5b1P/2rB1R1K b - - 0 33;e4e3 b7b8 g8h7 a7a8q c8b8 a8b8;1662;passado desigual
+5LsFD;5k2/5pp1/4p1p1/1p6/1Pn1R2P/6P1/5PK1/8 w - - 4 44;g2f3 c4d2 f3e3 d2e4 e3e4 f8e7;1663;defesa troca garfo txp
+SFdeX;2br4/ppp5/5k2/3PN1p1/2P2pPr/5P2/PP4KP/R3R3 w - - 3 25;a1d1 d8h8 e1h1 f6e5;1663;desigual
+W1Ft6;8/p7/8/k1N5/Pr6/K2P4/8/8 b - - 3 60;a7a6 c5b3 b4b3 a3b3;1664;troca txp
+6DiFe;8/p6p/8/6k1/5ppN/P3K1P1/1PR4P/7r w - - 0 32;e3f2 h1h2 h4g2 f4f3 f2g1 h2g2 c2g2 f3g2;1665;troca passado setima desigual
+ej7Bz;8/8/5r1k/p7/1p2p1B1/1P2KbR1/8/8 w - - 0 51;g4f3 f6f3 g3f3 e4f3 e3f3 a5a4 b3a4 b4b3 f3e4 b3b2;1665;troca passado desigual
+yqkmp;8/7R/8/5pkB/4p3/6K1/P4nP1/7r b - - 2 37;h1h5 h7h5 g5h5 g3f2 h5g4 a2a4;1666;defesa troca desigual
+E2NVj;8/2k5/4R3/p7/2N3K1/1P1p4/P7/2r5 w - - 0 53;e6d6 c1c4 g4f3 c7d6 b3c4 d6c5;1667;troca desigual
+TpeFL;8/r5k1/p6p/R7/P2PK1P1/7P/6B1/7r b - - 4 39;h1h2 e4f3 a7b7 f3g3 h2g2 g3g2;1667;presa rei igual
+mjrZ9;3r4/pp3p2/4bkpp/3P4/3R4/1B6/PP3PPP/6K1 b - - 0 25;e6d5 d4d5 d8d5 b3d5;1671;igual
+5QlVx;8/6R1/2pb4/1k1r2p1/2NpK1P1/1p1P4/8/8 w - - 4 50;c4d6 d5d6 g7b7 b5a4;1671;defesa desigual
+0AlSg;5r2/2p1k2R/pp3b2/4p3/8/2P1P3/1nBBKP2/8 b - - 1 35;f8f7 h7f7 e7f7 c2b3 f7f8 d2c1 b2a4 b3a4;1672;setima presa desigual
+j83zE;8/1p5p/6k1/3p1R2/5BK1/7P/Pr6/8 w - - 0 35;h3h4 b2g2 f4g3 g2g3 g4f4 g3f3 f4f3 g6f5;1673;troca setima desigual
+fKG0i;r5k1/1p3ppp/8/2B5/8/P7/1b3PPP/1R4K1 b - - 4 25;b2a3 b1a1 a3c5 a1a8;1674;igual
+cXFL2;8/p6R/1bb2kp1/7p/1P6/7P/4N1P1/7K w - - 3 36;h7h6 f6g7 h6h5 g6h5;1675;presa rei igual
+jbXRt;5r2/pp3n1k/2p3p1/5n1p/1P6/1B5P/PBP5/3R3K b - - 1 39;f8d8 d1d8 f7d8 b2f6;1675;desigual
+T7Jl8;8/6k1/1R4b1/8/1p1P3p/3nP2P/4K3/8 b - - 1 42;b4b3 b6g6 g7g6 e2d3 b3b2 d3c2 b2b1r c2b1;1677;troca desigual
+8p3tg;6k1/p4r2/8/2pPB3/3b4/4N3/P4Kp1/2R5 w - - 0 27;f2e2 d4e3 e2e3 f7f1;1677;desigual
+9wava;8/8/2N4p/3R2bk/8/2PK2R1/r6P/3r4 w - - 8 40;d3e4 a2e2 e4f3 e2e3 f3f2 d1d5;1677;setima desigual
+EswVQ;2r3k1/1p4pp/p3N3/2b2r1N/5p2/8/PP3PPP/R1B3K1 w - - 4 25;e6c5 f5c5 c1f4 c5h5;1678;desigual
+SD9d0;8/4R2p/pb4p1/5p2/1Pk1pPP1/P2p4/1P1K3P/8 w - - 0 36;h2h4 e4e3 e7e3 b6e3 d2e3 f5g4;1683;troca txp
+q2lqm;8/3k4/4p2p/1p1n4/1P2Kb2/P7/3R3P/8 w - - 0 41;d2d5 e6d5 e4f4 d7e6;1684;defesa troca txp
+bx2Ai;5k2/6pp/2R2b2/1P1P1p2/8/P7/4rP1P/2K5 b - - 0 38;e2b2 c6f6 g7f6 c1b2;1684;troca desigual
+ps81q;5k2/1b3pp1/2p1p3/4P1P1/5PK1/1r2r1B1/2R4P/3R4 b - - 6 40;f8e8 c2d2 b3d3 d2d3 e3d3 d1d3;1687;desigual
+u3Zrw;2rn1b2/3R1pk1/4p2P/3pP1N1/3P2P1/8/5PK1/8 b - - 0 37;g7h6 d7d8 h6g5 d8c8;1692;desigual
+D5T6Y;8/4k3/8/1p2B2R/1Pp5/2P3pp/5r2/5K2 w - - 4 48;f1g1 h3h2 g1h1 f2f1 h1g2 f1g1;1699;passado desigual
+Wm8ys;8/p2nkp2/1p4p1/2pR3p/8/1P2K2P/P4PP1/8 w - - 4 29;e3e4 d7f6 e4e5 f6d5 e5d5 e7d7;1700;defesa troca garfo txp
+TxXrh;r7/5kR1/p2Pp2B/Pp1nP3/2pp3r/8/1P3PP1/6K1 b - - 2 34;f7f8 g7a7 h4h6 a7a8 f8g7 d6d7;1700;setima desigual
+07Y0h;8/5kpp/3p1p2/1b6/3P4/1P5P/rN2RKP1/8 w - - 0 29;b2c4 a2e2 f2e2 d6d5;1702;setima igual
+Wunxx;8/R7/1p2k2P/p2N4/2Pbp1P1/1r6/6K1/8 b - - 0 44;d4e5 a7e7 e6d6 e7e5 d6e5 h6h7;1704;passado setima igual
+S2J3j;4r3/pp3pkp/3p4/3PnpN1/8/P5PP/1P1R1P2/6K1 w - - 1 27;d2c2 h7h6 f2f4 h6g5;1705;presa igual
+snJb2;8/8/4k3/5ppp/1B3n2/P4PP1/2r2K2/3R4 w - - 1 37;d1d2 f4d3 f2g1 d3b4;1705;igual
+eZgD3;4r3/4P1p1/p5k1/1p2RbB1/2pPp2K/2P1P3/PP6/8 w - - 3 42;e5c5 e8h8 h4g3 g6g5;1706;igual
+mEn9x;r7/p3kpr1/1p1pb2p/8/4PN2/1P1B1PP1/P2K3P/2R5 b - - 2 23;a8c8 f4e6 c8c1 e6g7;1707;desigual
+Xog7d;8/8/p7/3k4/3B3P/5P2/1Pr3P1/6K1 w - - 0 37;d4c3 c2c3 b2c3 a6a5;1708;defesa troca txp
+6G8mc;8/8/8/5kp1/5n2/5K2/6p1/6R1 w - - 6 65;g1g2 f4g2 f3g2 f5g4;1709;defesa zugzwang troca txp
+vzRYB;8/1p4r1/2b5/4R3/p1k5/2P2pK1/1P3R2/8 w - - 2 45;g3f4 g7g2 f2g2 f3g2;1710;passado setima igual
+k9ymH;8/p1rb4/2p1k1p1/P1R2p1p/2P2P1P/4r3/2PR2BK/8 w - - 3 38;g2d5 e6d6 d5c6 d6c5;1711;defesa presa rei desigual
+376No;5k2/1Bp2p2/3p3r/p7/2P3R1/P7/rPK2P2/8 b - - 2 37;h6f6 c2b1 a2a3 b2a3;1711;presa rei igual
+iNxtf;8/8/8/1p1p3p/p3k1p1/P1B3P1/1P2KP2/2r2N2 b - - 5 42;c1c2 f1d2 e4f5 e2d1 c2c3 b2c3;1712;presa desigual
+gO4Gs;1r2k3/4bpp1/7p/3pP3/2pP1KP1/n1P2N1P/R2N4/8 b - - 5 33;b8b3 d2b3 c4b3 a2b2;1712;desigual
+dch11;8/5p2/3kp1p1/2pP3p/2P2P2/6Pb/1r2B2P/2R1K3 w - - 0 33;c1d1 b2e2 e1e2 h3g4 e2e1 g4d1 e1d1 e6d5;1715;troca setima espeto igual
+vy8AP;6k1/4R1p1/8/1rB4p/5P2/p5P1/b3r2P/2R3K1 b - - 3 35;b5b1 c1b1 e2e7 b1b8 g8f7 c5e7;1715;desigual
+TLBH6;8/4b1p1/pkp2p1p/4p3/1P4PP/P1K3B1/2P4r/6R1 b - - 1 36;h2e2 c3d3 e2c2 d3c2;1716;presa rei igual
+jrgfO;6k1/p4pp1/b1p1p2p/2Pp4/8/2P5/PrBK1PPP/R7 b - - 6 23;a6b5 d2c1 b2c2 c1c2;1716;presa rei igual
+Q7h4d;6k1/pp3p1p/6p1/3r4/2Rbr3/P3B3/1P3PPP/3R2K1 b - - 1 24;d4e3 c4c8 g8g7 d1d5;1717;desigual
+cHRRd;8/1b1Rrk2/1p4p1/7p/2B1P2P/4bP2/6PK/8 b - - 5 37;f7f6 e4e5 f6e5 d7e7;1718;setima desigual
+4uQNa;8/8/3k4/1P3R2/2P2Pp1/4r1P1/6b1/2K5 w - - 0 43;c1c2 g2e4 c2d2 e3d3 d2e2 e4f5;1718;garfo desigual
+gj3M1;8/3k1pp1/1r1Pb2p/3B4/6PP/1p2KP2/1P1R4/8 b - - 4 51;b6d6 d5e6 d7e6 d2d6 e6d6 e3d4;1719;defesa troca igual
+wLpo4;8/kB4p1/P4p2/7p/4P1rP/5KP1/8/8 b - - 2 42;g7g5 b7c8 g5h4 c8g4 h5g4 f3g4 h4g3 g4g3;1722;troca presa txp
+nZrdj;8/5pkp/6p1/4P3/1p3P2/RP1rB2P/5P2/5K2 w - - 0 33;f1e2 d3e3 f2e3 b4a3 e2d3 a3a2;1723;troca passado desigual
+XYAcg;2r3k1/1R5p/1p2N1p1/5p2/8/4PP2/6PP/b5K1 b - - 0 32;c8c6 b7b8 g8f7 e6d8 f7f6 d8c6;1723;garfo igual
+G1I1N;1n6/p6p/1p1k1ppB/1P2p3/P1rP4/6P1/5P1P/3R2K1 b - - 0 35;c4d4 d1d4 e5d4 h6f4 d6c5 f4b8;1723;espeto igual
+1D9AK;3r4/p4k2/1p1PpN2/1K2P3/5p2/P1P5/8/8 b - - 1 46;d8d6 e5d6 f7f6 b5c6;1724;troca txp
+3q7Lt;8/pp2k3/2p1P1P1/5BK1/8/8/PP1r4/8 b - - 0 48;d2b2 g6g7 b2g2 f5g4 g2g4 g5g4;1724;defesa troca passado txp
+FNasn;8/8/5k2/1pb3p1/p5R1/P1Pr2B1/1P3PP1/6K1 w - - 1 33;c3c4 f6f5 g4g5 f5g5;1724;presa rei igual
+QcvWn;8/8/pRpk2p1/1b1p1p1p/1P1P1P1P/3P4/3K4/8 w - - 10 45;d2e3 d6c7 b6b5 c6b5;1725;troca presa rei txp
+5lrAH;2b2rk1/r6p/p5N1/6p1/3P2p1/P3P2R/1P2K3/7R w - - 2 33;h3h7 a7h7 h1h7 g8h7 g6f8 h7g7 f8e6 c8e6;1725;presa desigual
+1tnAK;R7/P5k1/2pNp1p1/2P1P2p/r7/3b4/5P1P/6K1 w - - 1 37;d6c8 a4g4 g1h1 d3e4 f2f3 e4f3;1727;mate igual
+wR5Ct;4rNk1/2p1P2R/p2p4/3P3P/2p5/P1b2K2/8/8 w - - 0 49;f3e4 c3g7 h7g7 g8g7;1727;igual
+hvA4v;8/8/7k/5p1P/1p4pK/1Pp2b2/2P4R/8 w - - 18 65;h4g3 h6g5 h5h6 f5f4 g3f2 g4g3 f2f3 g3h2;1729;troca passado garfo txp
+Lzs8F;8/6k1/5R1p/6p1/8/P1NKP3/1r3p2/8 w - - 4 41;f6f3 g5g4 f3f4 g4g3 c3e2 g3g2;1729;passado desigual
+xKzag;r7/1pp5/2kp1N1p/1p4p1/2bP2P1/1P5P/5P2/2R3K1 b - - 0 32;a8f8 d4d5 c6c5 f6d7 c5b4 d7f8;1730;garfo igual
+dpaft;8/4k3/6p1/pB1K1pp1/P7/2b2rP1/5P1R/8 b - - 4 41;e7f6 b5e2 f3g3 f2g3;1731;presa igual
+Oyfce;r5k1/2p2ppp/2p5/p1P5/4P3/1B2n1PP/2P5/R5K1 b - - 2 29;h7h5 g1f2 e3c2 b3c2;1731;presa rei igual
+QlaOX;4Rr2/3K1Pk1/3p2p1/3B4/2P2b2/8/8/8 b - - 3 48;g6g5 d7e7 f8f7 d5f7;1731;rei igual
+Umfhk;3b4/pp4p1/2p1k2p/7R/2P3P1/P3p2P/1P2Kp2/8 w - - 2 41;b2b3 d8g5 h3h4 g7g6 h4g5 g6h5;1733;troca presa txp
+JtaHX;r5k1/1p3p2/3B4/2Pr2pp/PR6/4P3/4KP1P/8 b - - 1 31;a8a7 e3e4 d5d6 c5d6;1734;presa igual
+Fh5xV;r7/pp3k2/2p2n2/6P1/5R2/8/PPP5/2K5 b - - 0 36;a8f8 f4f6 f7e8 f6f8 e8f8 c1d2;1735;defesa troca desigual
+89u3U;1R6/3k4/5P2/p2PK3/r1b5/8/8/8 b - - 0 47;a4a1 f6f7 a1e1 e5d4;1737;defesa passado desigual
+SD0ki;8/1p1bpp2/5kp1/4b3/p1N3P1/3K1P2/P3R3/8 b - - 0 33;d7b5 g4g5 f6g7 e2e5;1741;igual
+lUAAQ;1r3rk1/6pp/b1pNp3/p4p2/3P1P2/4P3/2P3PP/1R2K2R w K - 1 22;b1b8 f8b8 e1f2 b8d8 d6f5 e6f5;1744;presa desigual
+lVyQo;8/p7/4p3/1P2kp2/PR2b1P1/4R2P/3r3K/8 w - - 1 46;h2g3 f5f4 g3h4 f4e3;1744;garfo igual
+IQ3Dk;1R6/1p4p1/pNp2bkp/2P2b2/1PB3p1/8/P1K5/8 w - - 1 36;c4d3 g4g3 b8e8 g3g2 e8e1 f6d4;1745;passado desigual
+VMY4k;2n5/1p1kpp1p/3p2pP/2PP2P1/1PK1RP2/2R5/8/3r4 w - - 5 39;e4d4 b7b5 c5b6 c8b6 c4b5 d1d4;1747;igual
+O9vt0;6k1/1bpBr1pp/p7/1p2n3/8/1P6/P5PP/4RRK1 w - - 2 26;f1f5 e5f3 g2f3 e7e1 g1f2 e1e7 d7b5 a6b5;1748;presa desigual
+qHQsw;6k1/P3Rp1p/6p1/8/P2P1b1P/8/r5r1/3R3K b - - 2 39;g2g4 a7a8q g8g7 e7f7;1748;passado setima desigual
+kG6SC;8/pp4p1/1bp1k2p/4p3/1PN4P/2PK2P1/1r6/5R2 b - - 3 39;b2b3 d3c2 b3c3 c2c3;1750;presa rei igual
+XRgEv;8/5B2/5R2/4p2p/2P1k3/4b1P1/1r6/3K4 w - - 0 51;f7d5 e4d3 d5e4 d3e4;1751;rei igual
+Nu1Wo;r5k1/2p2pn1/2p3pp/3p4/P2P1P2/2BPr3/R5PP/3R2K1 b - - 1 27;g7e6 g1f2 e3d3 d1d3;1752;presa rei desigual
+sHSiT;8/2p5/p2p4/1p1P4/2P1P3/6kn/PP5p/5R1K w - - 2 43;c4b5 a6b5 f1f8 h3f2 f8f2 g3f2;1756;troca txp
+yljxy;8/3R4/pbP2k2/5P2/8/8/PP2p1K1/8 w - - 1 51;d7d6 f6f5 c6c7 b6c7;1759;rei txp
+E2UFq;2r2k2/5ppp/pBbRpn2/1p6/8/1BP2P2/PP4PP/6K1 w - - 1 27;b6d4 f6e8 d6c6 c8c6;1762;presa desigual
+LwIxj;8/8/4p1pp/5k2/2N2P2/5KP1/r6P/8 b - - 9 53;a2h2 c4e3 f5f6 e3g4;1766;txp
+CMvBW;8/p1p2pkp/6p1/N7/2P5/nP6/3r1PKP/2R5 b - - 1 26;d2c2 c1a1 a3b5 c4b5;1769;presa igual
+JIgdG;2R5/p2rk1p1/1p2p3/5p1p/3NbP1P/P3K1P1/1P6/8 b - - 1 38;d7d8 c8d8 e7d8 d4e6 d8e7 e6g7;1769;igual
+KtRLi;8/8/5kp1/1pR2p2/1Pb3p1/4K1P1/8/8 b - - 3 41;f6g5 c5c4 b5c4 b4b5 c4c3 b5b6 c3c2 e3d2;1770;troca txp
+d1024;8/2k5/2P5/p2R1N2/1b2P3/pBK5/2P5/1r6 w - - 1 56;c3d3 b1b3 c2b3 a3a2;1770;passado desigual
+cDxNh;r5k1/5ppp/p3b3/PpN5/1P1R4/2p1P3/5PPP/6K1 w - - 0 26;d4d3 c3c2 d3c3 a8d8;1770;defesa passado igual
+3oYyc;8/5pkp/5R2/3P4/3KB2r/8/8/8 w - - 7 40;d4e5 h4e4 e5f5 e4f4 f5f4 g7f6;1771;troca desigual
+RfV6P;6k1/3R2p1/1p6/2b3pn/2P1B3/5K2/8/8 w - - 4 41;e4g6 g5g4 f3g2 h5f4 g2g3 f4g6;1771;garfo igual
+ADL8Y;8/1p1k3p/4p2P/p2n4/P2K1P2/2R5/1P6/8 w - - 1 50;d4e5 d5c3 b2c3 b7b5;1772;troca txp
+86wl0;7r/pp3pk1/2b5/6P1/3R1PR1/P1P5/1PK5/r7 b - - 0 32;a1a2 c2b1 a2a3 b2a3;1772;presa rei desigual
+oSGqe;8/8/p7/2p3PR/4kbP1/P2p4/2K5/8 w - - 0 39;c2d1 c5c4 g5g6 c4c3 h5c5 c3c2 c5c2 d3c2;1774;passado txp
+11ItH;4r1k1/2R2pp1/1Pn3np/2B5/8/P7/2P4P/2K5 b - - 2 27;c6a5 c5b4 g6f4 b4a5;1775;presa desigual
+OCZjP;8/1p6/8/5b1p/1k3P1P/3pR3/3K4/8 w - - 0 42;e3d3 f5d3 d2d3 b4c5;1778;defesa troca txp
+NBwAr;2k5/1p3R2/p1n5/P1P4p/2Pp2bP/4p3/2P3P1/R3K3 w - - 1 33;a1a3 c6b4 f7f2 e3f2;1778;passado igual
+s4PRh;6r1/6pp/3RR3/b2p1pk1/2bB4/1p4PP/8/6K1 b - - 1 43;a5b4 d4e3 g5h5 e6h6 g7h6 d6h6;1781;mate desigual
+P5ibS;8/5r1k/7p/4P3/1p2b1P1/5N1P/7K/5R2 w - - 1 39;h2g3 f7f3 f1f3 e4f3 g3f3 b4b3;1782;troca igual
+GEIxN;7r/P7/1Np5/8/1P1k4/1K6/8/8 b - - 2 61;h8h3 b3a4 h3h1 a4a5;1786;defesa rei txp
+TIstQ;8/p7/1pp1rk1p/6p1/8/1PN2KPP/1PP5/8 b - - 1 32;e6d6 c3e4 f6e7 e4d6 e7d6 f3g4;1789;troca garfo txp
+C6Pqg;5r2/kp2R3/p7/2p1Bp2/2Pb1Rp1/1P6/P3KP2/7r b - - 6 37;h1a1 f4d4 a1a2 d4d2 a2d2 e2d2;1789;desigual
+FV000;5b1r/1B1k1ppp/1p2p3/6P1/8/P6P/1r2PP2/R3K2R b KQ - 0 18;f8c5 e1c1 d7c7 c1b2;1790;rei desigual
+lANHy;2r5/1p1n1kp1/p1p1N3/3p2Pp/3P3P/2b2P2/PPPK4/4R3 w - - 0 26;d2c3 c8e8 g5g6 f7f6 e1g1 e8e6;1791;defesa igual
+I5cTt;8/2n1k3/4P1r1/p1pPK3/2P5/P7/8/8 b - - 1 51;g6f6 d5d6 e7d8 d6c7 d8c7 e5f6;1792;troca passado garfo desigual
+LGVO5;8/6k1/1R1p4/7P/p2P4/KPn5/P5r1/8 w - - 0 47;b3a4 g2a2 a3b3 a2b2 b3c3 b2b6;1796;setima espeto desigual
+dGWRc;8/3k2p1/2p3K1/p1Bp1PP1/3P4/8/8/7r b - - 0 44;h1c1 g6g7 c1c5 d4c5;1800;troca rei txp
+IQlqE;b7/7R/1p2p1P1/p6p/1n6/5k2/8/6K1 b - - 0 50;a8d5 h7f7 f3e4 g6g7 e6e5 g7g8q;1800;passado setima desigual
+V312K;8/6P1/4kB1K/4P3/8/8/8/6r1 b - - 12 63;g1h1 h6g6 h1g1 f6g5 g1g5 g6g5;1805;defesa troca rei txp
+QhuS1;8/7R/1pB2k1p/1P4p1/5n2/5P1P/3r2PK/8 w - - 3 43;h7h6 f6g7 h6d6 d2d6;1805;defesa presa rei igual
+XdWMm;3r4/5ppp/p1k5/1p1PP3/5PP1/PKN5/7P/8 b - - 0 31;d8d5 c3d5 c6d5 b3b4 g7g5 f4g5;1806;troca txp
+0jzIx;5R2/2p1r1p1/1p2k1p1/p1p1n3/2P1P3/2PPK1B1/8/8 b - - 7 39;e7f7 f8e8 e6d7 e8e5;1806;espeto igual
+h4A6s;8/6p1/k4p1p/2K1nR2/1P6/8/8/8 b - - 1 44;e5d7 c5c6 d7e5 f5e5 f6e5 b4b5;1807;defesa troca txp
+c3CA4;3k4/1R3p1r/1p6/p7/P4Bp1/3P1K1p/1PP2P1P/7r w - - 0 33;f3g4 f7f5 g4f5 h7b7;1809;igual
+HDE2F;4r2r/pp1R4/4pkP1/8/4P3/1B6/P3K3/8 b - - 2 33;e8e7 e4e5 f6g6 d7e7;1809;setima igual
+2arMA;1rk5/4R3/2P1K1pp/8/3b4/5P1P/6P1/8 b - - 0 61;g6g5 e6d6 d4c5 d6c5;1811;rei desigual
+shC2I;5r2/ppp2rk1/3p3p/3P2pb/2P5/1P3PKN/P3P3/6RR w - - 0 30;h3f2 h5f3 e2f3 f7f3 g3h2 f3f2;1813;setima desigual
+ripPr;8/1k4K1/1p3P2/p1b4p/P1R3P1/6r1/6P1/8 b - - 0 47;h5g4 c4c5 b6c5 f6f7 g3g2 f7f8q;1815;passado desigual
+HbvdB;8/6pp/4k3/3bP3/1BpP1R2/8/rP3KPP/8 w - - 1 35;b4a3 c4c3 f2e3 c3b2 a3b2 a2b2;1817;passado setima igual
+OMdEt;2k5/1nP2p2/rB2p3/P1Rp2Pp/8/2P1KP2/7P/8 w - - 8 49;c5c6 b7a5 g5g6 f7g6;1818;igual
+vLtGJ;8/6p1/5k1p/K4p2/4n2R/7P/2P5/8 w - - 1 49;c2c4 f6g5 h4e4 f5e4;1821;troca presa rei txp
+3ZrAa;1B6/3r4/1P6/6p1/3Pk3/5p1P/5K2/8 b - - 1 49;d7b7 b8c7 g5g4 h3g4 e4d4 f2f3;1822;zugzwang txp
+HbGH7;2k5/1R6/2K5/3P4/4N2p/8/2r5/8 w - - 4 65;e4c5 c2c5 c6b6 c5b5 b6b5 c8b7;1824;troca desigual
+csoy0;8/8/1r1pRnkp/2P3p1/1p6/7P/6PK/8 b - - 0 40;g6f5 e6f6 f5f6 c5b6 b4b3 b6b7;1826;troca passado desigual
+YGJez;2b2rk1/2r3p1/1p2p1Pp/p2pN3/P2P4/8/1P6/1K1R1R2 b - - 2 28;c8d7 f1f8 g8f8 d1f1 f8e8 f1f7 e8d8 f7g7;1826;setima desigual
+CU90I;8/2p1rk2/p4n1p/1PP3p1/P5P1/3R1P1P/5K2/8 b - - 0 38;e7d7 d3d7 f6d7 b5a6 d7c5 a6a7;1827;passado setima desigual
+QbM2J;8/p4p2/1p4k1/7R/6p1/6P1/5PKP/b7 w - - 2 38;h5h4 f7f5 h2h3 a1f6 h3g4 f6h4;1828;presa txp
+3cwLO;8/8/1p2Bp2/p4Pp1/Pk4Pp/1P5K/1r3P2/8 b - - 16 48;b2b3 e6b3 b4b3 f2f4 g5f4 g4g5;1829;troca txp
+lvmtr;8/5kp1/3p3p/2bP2p1/2PpK1P1/5P2/R2B3P/2r5 b - - 12 37;c1c4 e4d3 c4c3 d2c3;1829;presa rei igual
+Myc2u;8/p2r1k2/3PR3/1pp3pp/5p2/6BP/PPP3P1/2K5 w - - 1 33;e6e7 d7e7 d6e7 f4g3 e7e8r f7e8;1830;troca desigual
+aWsyg;8/8/3p1k2/2pP1p2/2P2p1R/1BK2P1P/6r1/8 w - - 0 50;h4f4 f6g5 f4f5 g5f5;1835;presa rei desigual
+FsZMw;8/5k1p/1p1r1p2/3n2p1/8/PP3RPK/7P/4B3 w - - 2 38;e1f2 h7h5 h3g2 g5g4 f3f5 f7g6 f5d5 d6d5;1835;presa igual
+6svyA;8/8/8/4R3/5pK1/2kp1P2/8/4n3 w - - 2 61;g4f4 d3d2 e5c5 c3d4 c5c7 e1d3;1836;defesa passado txp
+1CVvl;2k5/5R1p/3Np3/p4p2/5P2/r3nKP1/7P/8 b - - 3 38;c8b8 f7f8 b8c7 d6b5;1836;igual
+mws70;R7/2k5/8/5P2/6Kp/1p6/8/2b5 w - - 0 50;f5f6 b3b2 f6f7 c1h6;1839;defesa passado txp
+Lf5eu;5r2/1p5p/8/3p4/k1p1b3/P1P1KNP1/1P3R1P/8 w - - 3 35;g3g4 f8f3 f2f3 e4f3 e3f3 a4b3;1840;troca igual
+q8iKr;3rr3/8/p1R4n/1p1p3k/3P1P2/5K2/PP1R4/8 b - - 2 42;h6f5 d2h2 f5h4 h2h4 h5h4 c6h6;1841;mate desigual
+A26iA;8/pp3k2/8/3p4/1P2nK2/P7/5n1P/5R2 b - - 2 48;d5d4 f4f3 f7e6 f1f2 e4f2 f3f2;1844;troca rei desigual
+NCtpY;3r2k1/1P3pp1/R3pn2/7p/5P2/4P2P/4K1P1/8 b - - 0 30;f6d7 a6d6 g8f8 d6d7 d8d7 b7b8q;1844;passado setima desigual
+6lgZO;2r3k1/5p2/4p1p1/3pP1Pp/1K3P1P/pP4N1/P7/R1B1b3 w - - 0 37;b4a3 e1c3 b3b4 c3a1;1844;desigual
+QQBR4;8/5p2/2k5/2P3p1/1P1K1p2/3B1r2/8/8 b - - 1 50;g5g4 d3e4 c6b5 e4f3 g4f3 d4d3 f3f2 d3e2 f2f1r e2f1;1847;troca garfo txp
+IEMQi;1k6/1p1r1p2/1Bn3p1/PP2n3/K6p/8/5P2/4R3 b - - 0 38;e5c4 e1e8 c6d8 b6d8 d7d8 e8d8;1847;desigual
+QoEsp;8/8/6k1/8/1r5R/5N2/4nKP1/8 b - - 3 67;b4h4 f3h4 g6h5 f2e2 h5h4 e2f3 h4h5 f3f4 h5g6 f4g4;1850;defesa troca desigual
+2CIJ4;5r2/p4B2/1p1kP3/8/1P1K1P2/8/P7/8 b - - 0 39;d6e7 d4e5 f8h8 f4f5 h8h2 f5f6;1851;txp
+VyUSh;8/kp6/7p/pP4p1/2N3P1/PRb2PPK/8/2r5 w - - 3 37;c4e3 a5a4 b5b6 a7a6 b3c3 c1c3;1852;defesa presa igual
+mCkwR;8/p3r3/4Pk2/1P1rb3/P6R/5P1P/4R1K1/8 w - - 0 43;h4h6 f6g5 e2e5 d5e5;1852;defesa rei desigual
+tnpCM;8/5p1p/6p1/p4bP1/2k2P1P/P7/2pK4/2R5 w - - 4 56;c1c2 f5c2 d2c2 a5a4 f4f5 g6f5;1853;zugzwang troca txp
+lIuzq;2r5/1RPk4/p2Bp3/4P1pp/8/3b3P/P4PP1/6K1 w - - 0 31;b7a7 d7c6 d6e7 c6b6 e7g5 b6a7;1854;presa rei igual
+C7Bhq;5k2/pR4p1/1p1r1p2/8/r5P1/5P2/7P/4B1K1 b - - 1 34;a4a2 e1b4 a2d2 b7d7 f8e8 d7d6;1855;setima igual
+NZPpR;8/3b2kp/3Bp1p1/1p1pP3/3Pp1PP/4P1K1/P4R2/7r b - - 0 38;h1e1 d6f8 g7g8 f8h6 e1e3 h6e3;1857;igual
+b0iup;6k1/4bpp1/4p2p/8/1PN1n3/P3P2P/1B2r1P1/2R3K1 w - - 3 30;g1f1 e4g3 f1g1 e2b2 c4b2 g3e2 g1f2 e2c1;1859;setima garfo desigual
+CRzbR;1R6/1P1r2p1/2Np2k1/4p2p/r3Pp1P/5P2/6PK/8 b - - 0 44;a4a6 b8a8 a6b6 b7b8q b6b8 a8b8;1860;passado igual
+cdhR4;8/p4Rp1/1pb3kp/4b3/4P3/4B1PP/5PBK/r7 w - - 3 28;f7e7 g6f6 e7a7 a1a7;1861;presa rei desigual
+RYSmT;8/p4kpp/bpp5/5P2/6P1/2P5/PP2RKBP/3r4 w - - 1 33;e2c2 a6d3 g2f3 d3c2 f3d1 c2d1;1863;presa igual
+oRyr5;6k1/Bp4R1/b7/5p2/8/P4r1P/4r1RK/8 b - - 0 32;g8f8 a7c5 f8e8 g2e2 a6e2 g7e7;1863;setima desigual
+uJZds;8/8/8/2p5/1pBr4/1P3p2/2K3k1/5R2 w - - 4 56;f1d1 d4c4 b3c4 f3f2;1865;passado desigual
+DI1rS;8/6pp/4Rpk1/1Nb1n3/3p4/1P4P1/r1P2P1P/3R2K1 w - - 1 34;f2f4 d4d3 g1f1 d3c2 d1c1 e5d3 c1c2 a2c2;1868;passado setima presa desigual
+DHJ2s;r7/1p2p2R/1p1p1kP1/4n3/5N2/1B3PK1/PbP5/8 w - - 1 27;h7f7 e5f7 g6f7 b2e5 g3g4 e5f4;1868;desigual
+hI5FH;7k/R5R1/4P2p/p2Kr3/8/PB2r2P/2P5/2b5 w - - 1 39;d5d6 c1a3 d6c6 e3c3 c6b6 a3c5 b6a6 c5a7;1868;espeto desigual
+S5Ohu;8/3n4/1p4RP/4k3/p5P1/P2bp3/5P2/6K1 w - - 0 43;g6g5 e5f4 g5g7 e3e2;1869;defesa passado rei desigual
+vIaLL;8/1pp2R2/2pk4/p7/6B1/2PPK3/8/2r5 b - - 2 39;c1c3 e3d4 c3d3 d4d3;1870;rei desigual
+D4bp4;8/ppp5/7k/3Prpp1/3R3p/2N2b2/PPB2P1K/8 w - - 0 33;d5d6 e5e1 d4d1 f3d1 c2d1 c7d6;1870;desigual
+LrAQd;8/6p1/1R3pk1/2p1P1n1/5K2/1P5p/P7/8 w - - 0 47;e5f6 h3h2 f6g7 g6g7 f4g5 h2h1q;1873;passado txp
+ZskKt;8/5P2/3kB3/2pP2K1/2P5/p7/P7/7r b - - 0 54;h1g1 g5f6 g1f1 e6f5 f1f5 f6f5;1875;defesa troca rei txp
+cCSrW;8/5R2/7p/7k/7r/8/p5P1/B4K2 w - - 0 54;f7f2 h4h1 f1e2 h1a1 e2f3 h5g5 f3g3 h6h5 f2d2 h5h4;1876;zugzwang espeto desigual
+Ui3UN;2R2rk1/p2r2pp/1p1P3n/4P3/1P3p2/P4P2/6PP/2R3K1 b - - 0 31;g8f7 e5e6 f7e6 c8f8;1876;desigual
+NM9NP;5B1k/5p1p/5b2/3p4/1P1np3/1Kp5/2P4P/5R2 w - - 6 37;b3c3 d4f3 c3b3 f3d2 b3a4 d2f1;1876;garfo igual
+53Bhv;8/4r3/R3bk2/5p2/2Bpp3/1P6/P1P5/2K5 w - - 2 49;c4e6 e7e6 a6e6 f6e6 c1d2 f5f4;1877;defesa troca desigual
+HJgSn;8/8/1p4k1/p7/2P1Kp1P/1P2p1n1/P3R3/8 w - - 1 47;e4f3 g3e2 f3e2 g6h5 e2f3 h5h4;1877;troca txp
+Fd6M7;8/5p2/6p1/5bRp/5P1P/6Pk/5K2/8 w - - 14 37;f2f3 f7f6 g5f5 g6f5 f3f2 h3h2;1878;zugzwang troca presa txp
+aDiKl;8/1p6/2b5/6K1/7P/2P2Pk1/1P1R2P1/6r1 b - - 0 43;g1g2 d2g2 g3g2 f3f4;1882;defesa desigual
+dsdwa;2BR3r/p1k1b1p1/1pp3np/6B1/4p3/8/PPP2PPP/6K1 w - - 0 22;g5e7 h8d8 e7d8 c7c8 d8b6 a7b6;1883;presa desigual
+S4UaW;8/8/2k5/1R6/2p2P2/2b5/2Kp4/8 w - - 4 50;b5e5 c3e5 f4e5 c4c3;1884;troca txp
+dTi5l;8/6R1/8/1r2p3/2p2p2/2PnP2k/1PKR4/8 w - - 0 43;e3f4 b5b2 c2d1 b2b1 d1e2 b1e1 e2f3 e5e4;1887;mate setima igual
+cdfm6;8/2p2pk1/p4bpp/1p1rNp2/2P2P2/P5P1/1P5P/2K1R3 b - - 0 30;d5c5 b2b4 c5e5 f4e5;1888;presa igual
+3Goas;6k1/p7/1p5p/3p2N1/2p2P2/P1P3rP/8/R6K w - - 0 35;a1g1 g3g1 h1g1 h6g5 f4g5 d5d4 c3d4 c4c3;1889;troca desigual
+IRs7q;6k1/5pp1/3P3p/2R5/1pP5/1Pn2PKP/P1r3P1/8 w - - 0 35;c5d5 c3d5 d6d7 c2g2 g3g2 d5f4 g2f1 f4e6;1889;defesa setima desigual
+qOEHT;1K6/1Br5/2Pr4/3k4/P1R5/8/8/8 b - - 2 53;c7c6 c4c6 d6c6 a4a5 d5d6 b7c6 d6c6 a5a6;1890;troca igual
+z3BSC;3r4/p2P4/5p2/K3k2p/1P5P/6P1/3R1P2/5b2 b - - 0 49;a7a6 a5b6 f1b5 b6c7 d8d7 d2d7 b5d7 c7d7;1890;troca setima rei desigual
+vRmNa;2k1r3/1p4bp/p2B4/4Nbp1/2PR1P2/1P6/P6P/2K5 w - - 0 28;c4c5 g5f4 d4f4 g7h6 e5f7 h6f4;1890;desigual
+tntPE;8/R1n5/2k5/p2pPp2/2nP1P2/2P5/8/2B4K w - - 6 48;e5e6 c6b6 a7c7 b6c7;1891;presa rei igual
+kTJkl;8/1p4p1/2b1Rpn1/pN2p2p/Pk2P3/5P2/2P3PP/5K2 w - - 6 30;b5d6 c6d7 e6e8 d7e8;1895;presa igual
+YhQQJ;8/ppp5/3p4/P2Pp3/1PP5/8/r3KBpk/6R1 w - - 1 40;e2f3 e5e4 f3e3 a2f2 e3f2 e4e3 f2e3 h2g1;1898;troca setima desigual
+gGFbh;8/6R1/8/P4k2/3Bp1b1/1P5r/2P3p1/1K6 w - - 0 43;a5a6 e4e3 a6a7 g2g1q;1898;passado igual
+KiRad;8/8/p5p1/2pP2P1/3bk3/P4r2/1P2Kp2/3N1R2 w - - 0 57;d1f2 f3f2 f1f2 d4f2 e2f2 e4d5;1899;troca setima igual
+PvkWo;r7/4k3/p1Rp2p1/1p1p1nP1/5P2/3P4/PP1KN3/8 w - - 5 32;d2c3 e7d7 c6b6 d7c7;1899;rei igual
+Ze1Wt;1R6/6k1/1p1p4/p2Pb1p1/4N1rp/P1PK2P1/1P5P/8 w - - 0 37;h2h3 h4g3 h3g4 g3g2 e4g5 g2g1q;1900;passado igual
+xpo4F;7k/4N1bp/1K4p1/1p6/8/B2P2P1/rPn4P/1R6 w - - 2 38;b6b5 a2a3 b2a3 c2a3 b5c6 a3b1;1902;garfo desigual
+k7N6C;7r/pk1R4/1p2p1p1/1N3pP1/6n1/P3p3/BPP4p/1K6 b - - 3 35;b7c6 d7c7 c6b5 a2c4 b5a4 c7a7;1903;mate setima desigual
+lRvtq;1R6/8/4P3/3K4/3B4/kp6/p2r4/8 w - - 6 49;e6e7 d2d4 d5c5 d4e4 b8a8 a3b2;1903;desigual
+C9y0h;8/2p5/1p1p4/pP1Pp3/P1P1P2b/5pk1/7R/5K2 w - - 2 55;h2h1 f3f2 f1e2 g3g2 h1f1 h4g3;1907;defesa zugzwang passado txp
+GWot0;8/6k1/1p1p3p/p2P4/2P4r/1P2KB1P/P5P1/8 b - - 0 33;g7f6 f3g4 h6h5 g2g3 h5g4 g3h4;1907;troca presa txp
+oZR2B;2R5/5ppp/6b1/N1k5/1p4P1/8/3r1P1K/8 b - - 6 39;c5d4 a5b3 d4d3 c8d8 d3c3 b3d2;1907;garfo igual
+f4M1X;3r2k1/pp2np1p/6p1/3rp3/3P4/1P1KB3/P2R1PPP/3R4 w - - 0 23;d3e4 f7f5 e4f3 f5f4 d4e5 f4e3;1909;presa desigual
+oTEnm;3R4/5ppk/1p5p/1P6/8/2n2N2/r4PPP/5K2 w - - 6 33;f1e1 a2a1 e1d2 a1d1 d2c3 d1d8;1909;espeto igual
+pGBxw;8/8/2b3pp/2p1kp2/2P5/1p1p4/P3KPPP/2R5 w - - 0 34;e2d3 b3b2 c1e1 c6e4 e1e4 f5e4 d3c2 e5d4;1911;troca passado txp
+Uo3x0;8/4kp2/4p1p1/3pP1Pp/r2P1P1P/3RB3/1bK5/8 b - - 12 43;a4a3 d3a3 b2a3 c2b3 a3d6 e5d6;1912;presa igual
+FZAqE;8/1r3k1p/pp1R1bp1/3p4/P2P2P1/4B2P/5PK1/8 w - - 0 34;d6d5 f7e6 d5e5 f6e5;1913;presa rei igual
+8Jvev;8/1R5p/1p4pk/2p5/P1P5/1r4KB/8/8 w - - 0 37;g3h4 g6g5 h4g4 h6g6 b7h7 g6h7;1914;desigual
+aj4bH;8/2R2p1p/k3bb2/2p5/8/1P4P1/2P2rBP/1K5R w - - 0 33;h1f1 f2f1 g2f1 a6b6 c7f7 e6f7;1917;presa desigual
+EjCsi;8/kpp5/p4p2/8/1PP1Pp2/P2P4/r1N2P2/3K4 b - - 5 44;b7b5 d1c1 a6a5 c1b1;1919;rei txp
+zcDtj;8/4b3/p2pk3/8/1p3BP1/3PK2P/PP2N1r1/8 b - - 4 38;d6d5 e3f3 g2e2 f3e2;1920;presa rei igual
+fkzxW;3Br3/3nP2R/p6p/1p1p2k1/6P1/P7/1PP3KP/8 w - - 7 43;h2h4 g5g6 h7h6 g6h6;1921;defesa presa rei igual
+2YIGu;2b5/p6p/1pp1k1p1/3pp1R1/6PP/3PK3/PPP5/8 w - - 0 30;h4h5 e6f6 h5g6 h7g6 g5e5 f6e5;1921;presa rei txp
+lyI9S;5r2/1p3nk1/3p4/3p1P1p/p2Pn2K/2P1B1P1/PP5P/R4R2 w - - 1 39;h4h5 e4f6 h5h4 f8h8 e3h6 h8h6;1921;mate desigual
+xAOBp;R7/1r3k2/pBp1p3/P3b2p/1P3pp1/2P1P2P/2K2PP1/8 w - - 0 34;a8a6 f4f3 g2f3 g4h3;1921;igual
+bSUWb;8/2k5/7B/PK4p1/8/1P6/6rP/8 w - - 1 51;b3b4 g2h2 h6g5 h2h5 b5c4 h5g5;1922;setima txp
+HdJTL;2r5/5k2/8/P1p1bppN/4p3/R1P1P3/6P1/6K1 w - - 1 38;a5a6 f7g6 a6a7 c8a8;1924;rei igual
+hxOQA;6k1/p3bpp1/4p2p/2N5/1P3P2/r1P1RK2/6PP/8 w - - 0 39;c3c4 a3e3 f3e3 e7c5 b4c5 g8f8;1925;defesa troca igual
+ZxqOx;5rk1/1p4pp/4p3/pP1p3n/P2P2Pn/3BP2P/6K1/R3R3 w - - 2 29;g2h2 f8f2 h2g1 f2g2 g1f1 h5g3;1925;mate setima desigual
+OUFgf;8/r1Rr1kpp/3P1p2/p4N2/1n6/8/5PPP/2R3K1 b - - 9 34;g7g6 c7a7 d7a7 c1c7;1926;setima desigual
+4fEfj;7R/B1k1bp2/3pbp2/1p2p3/2n1P3/1P3P2/P1P5/2K5 b - - 0 24;c4b6 a7b6 c7b6 h8e8 f6f5 e8e7;1928;setima presa desigual
+mSgJv;1R6/1P1k4/B3p3/K5pp/3P1p2/1b3P2/p5PP/8 w - - 0 40;b8h8 a2a1q a5b4 a1d4;1928;passado desigual
+CGINk;8/3k4/2P5/1P3K1p/5B2/6p1/8/6r1 b - - 0 50;d7d8 b5b6 g1f1 b6b7 f1f4 f5f4 d8c7 f4g3;1932;troca passado txp
+O23lM;8/2p5/p1n3kp/1p4p1/3p4/N5P1/PPP1r1PP/2R2K2 b - - 1 26;e2d2 a3b1 d2g2 f1g2;1934;presa igual
+ZQZXc;8/3B1pkp/6b1/8/R3P3/p2PK3/7P/r7 w - - 2 39;d7b5 a3a2 e3d4 a1b1 a4a2 b1b5;1935;passado igual
+MwXff;6k1/2p1b3/1p2p1p1/p3P3/4r1P1/1PBR2K1/8/8 b - - 1 36;g8f7 g3f3 e4b4 c3b4;1936;presa rei igual
+1XR4k;r7/p4R1p/1pk5/4p3/2P5/B1P1P1rb/PR5K/8 b - - 1 29;g3e3 b2d2 e3e2 d2e2;1940;desigual
+86Nzf;1r6/1p1k4/1R2pb2/1Pp5/2P1pPpp/4P1P1/5B1P/6K1 w - - 1 32;g3h4 f6d8 b6b7 b8b7;1941;presa igual
+xMYCl;1Rb2r2/1p6/3p3k/NPpPb2p/2P2p2/3B1P2/7P/6K1 w - - 1 34;a5b7 e5d4 g1f1 c8h3 f1e2 f8b8;1941;desigual
+VG3NW;8/6k1/P1b1p2p/1p1n4/8/7P/7K/2R5 b - - 2 40;c6a8 c1c8 d5b6 c8b8;1942;desigual
+kc7gY;5k2/p1r2ppp/1p6/2b5/3p1R2/1B1P4/PP3PPP/6K1 w - - 4 22;h2h4 c5d6 f4f7 c7f7 b3f7 f8f7;1943;igual
+tOwR5;r7/3Pkppp/8/NB2p3/Pp6/1P3P2/6PP/1b4K1 b - - 2 34;b1f5 a5c6 e7d7 c6d4 d7d8 d4f5;1944;igual
+X3M3n;6k1/1p3pp1/1np4p/p7/P5P1/1PNNrn1P/1KP5/3R4 b - - 3 28;f3d4 d3c5 d4e6 c5b7;1944;desigual
+KyiHH;8/8/5k2/5p2/6b1/6Rp/7K/8 w - - 12 65;g3h3 g4h3 h2h3 f6e5 h3g2 e5e4 g2g3 e4e3;1946;defesa troca txp
+u05R2;7k/7p/5r2/2P5/p7/P1B3KP/4p1P1/8 b - - 1 58;h8g7 c3f6 g7f6 g3f2 e2e1q f2e1;1948;troca txp
+zNLQV;2r5/2p1k3/1pR1Pnp1/pP1PKP1p/P6P/6P1/8/8 b - - 2 44;g6f5 c6c7 c8c7 d5d6 e7d8 d6c7 d8c7 e5f6;1949;troca setima desigual
+tzJlA;3k4/1P6/2K3p1/4Bp1p/4pP2/8/8/1r6 b - - 0 43;h5h4 e5c7 d8e7 c7b6 b1b6 c6b6;1951;troca txp
+thG4J;5r2/p2R3k/7p/2p2p1N/4B3/7P/r4PP1/4b1K1 b - - 1 28;h7g6 d7g7 g6h5 e4f3 h5h4 g2g3 h4h3 f3g2;1951;mate setima desigual
+dddVI;5k2/3R1pp1/3Nn1p1/p3p3/4P1P1/5P1P/Pr3K2/8 w - - 0 34;f2e3 e6f4 d7f7 f8g8 f7f4 e5f4;1951;igual
+RvpW7;8/8/3b3p/2pk2p1/R4p2/1P1P3P/r1PK1PP1/8 b - - 5 37;a2b2 d2c1 d6e5 d3d4 e5d4 a4d4 d5d4 c1b2;1952;troca rei desigual
+l9G3N;2r2rk1/5pp1/pb6/4B1R1/P1pp4/3p3P/1P3PP1/3R2K1 b - - 1 36;c4c3 g5g7 g8h8 g7f7 h8g8 f7g7;1952;setima desigual
+rrGnb;8/pp3k2/6RB/8/2r1n1P1/8/PP5P/6K1 w - - 1 31;b2b3 f7g6 b3c4 g6h6;1952;rei igual
+28y0O;8/3nk3/2R1p1p1/4rpp1/1P6/2N2P1P/3K2P1/8 b - - 0 41;g5g4 f3f4 g4h3 g2h3 g6g5 f4e5;1954;presa igual
+ztc4M;B1r3k1/p4ppp/8/5P2/2n5/7P/P3nP2/2R2RK1 w - - 1 25;g1g2 e2c1 f1c1 c4e3 f2e3 c8c1;1954;desigual
+Gy4rH;3rr1k1/6p1/6p1/1R6/2pP3P/4nPP1/2p2K2/B1R5 w - - 4 41;b5e5 e8e5 d4e5 d8d1 a1b2 c4c3;1955;desigual
+AkTqI;5k2/p4p1p/1ppr2b1/6R1/6PP/1BP5/PP3K2/8 w - - 0 33;h4h5 f7f6 h5g6 f6g5;1956;presa igual
+mEnwm;8/8/3k1p2/1p1P1P2/pP2Pb1p/2K4P/8/7R w - - 0 45;c3d4 f4e5 d4e3 a4a3;1956;txp
+K63v7;8/r3k3/1pB1bp2/p1p3p1/2P1P1P1/1P2KPBp/P6P/8 b - - 3 36;e6d7 g3b8 a7a6 c6b7 d7c8 b7a6;1959;presa igual
+5r8bB;1b6/p7/8/8/P6p/4K3/3p3k/3R4 b - - 2 73;h4h3 e3f3 b8e5 d1d2;1959;rei txp
+a2tjV;2k5/7r/4p2p/N5p1/Pp4R1/1PprpP2/6PP/4R1K1 w - - 0 33;a5c4 c3c2 c4e3 d3e3 g4c4 h7c7 c4c7 c8c7 e1e3 c2c1q;1959;passado desigual
+wthTu;5r2/8/2R5/1K1Pk2p/4P3/3B1p1P/6n1/8 w - - 0 44;c6e6 e5d4 d3f1 g2e3 d5d6 e3f1 d6d7 f8d8;1960;igual
+LhKIf;R7/2p2k2/1p1pn2p/1P2p1pP/2P3P1/8/2K5/8 w - - 2 69;a8h8 e6f8 h8h6 f7g7 h6g6 f8g6;1962;presa txp
+9Gi6i;6r1/8/3R4/1R1pr2p/n1pN4/P1P3k1/1P4P1/6K1 w - - 1 40;d4f3 e5e2 b5d5 e2g2;1962;setima desigual
+Rx9PS;2r4r/p1PR1pkp/1p2p1p1/2n1P3/6P1/5N2/PP5P/2KR4 w - - 4 26;d7e7 g7f8 e7d7 c5d7;1963;presa rei desigual
+FNn6V;8/2p3p1/P1k5/R1b5/7P/6r1/6PK/8 b - - 3 32;c5b6 a6a7 b6a7 h2g3;1963;passado desigual
+x4ZC7;8/8/8/p3bPp1/1p1pk1Pp/1P5P/PB2rRK1/8 b - - 7 42;d4d3 b2e5 e4e5 f2e2 d3e2 g2f2 e2e1n f2e1;1970;troca igual
+6YDZz;8/B7/7R/4pk1p/P5rK/8/1P6/8 w - - 2 36;h4h5 g4g2 h5h4 g2h2 h4g3 h2h6;1970;setima espeto desigual
+TuAUZ;8/1p6/2p3k1/p2pN3/3Ppr2/2P5/PP4PP/6K1 b - - 5 35;g6f5 g2g3 f4g4 e5g4;1971;presa txp
+cxBW3;3r2k1/pp1P2bp/5r2/3RppN1/8/1P6/1P4PP/2R4K b - - 1 27;h7h6 c1c8 f6f8 c8d8 f8d8 g5e6 d8d7 d5d7;1973;setima desigual
+4Yy2c;8/6kp/6p1/p4p2/3p4/PK1P1B2/1P1r1PPP/8 b - - 3 36;d2d3 b3c2 d3f3 g2f3;1974;defesa troca presa rei txp
+s2frt;4r3/ppR2k2/5p1p/4P3/5P2/6P1/P5bP/6K1 b - - 0 27;e8e7 c7e7 f7e7 e5f6 e7f6 g1g2;1975;troca setima desigual
+J2kgd;8/6R1/1p2kp2/pr5p/8/4N1P1/1P3PK1/8 w - - 0 44;g7g6 e6f7 g6h6 f7g7 h6h5 b5h5;1976;presa rei desigual
+P0vBr;8/1pR5/8/8/PP1n1kP1/7K/4p3/8 w - - 0 40;c7f7 f4e5 f7e7 d4e6 e7e6 e5e6;1977;defesa troca rei txp
+yjYLu;4r3/4P3/p6k/3N1p2/8/6Rp/2b4P/6K1 b - - 2 38;c2e4 d5f6 e8e7 f6g8;1978;igual
+Q71BX;6k1/6pp/1p6/8/1P1P4/r4N2/2p2PPP/4R1K1 w - - 0 32;e1c1 a3d3 g1f1 d3d1 f1e2 d1c1;1978;desigual
+vyz4j;2R5/6p1/P5p1/3k2P1/1Ppb1p1P/5Pp1/6K1/8 w - - 1 47;c8c5 d4c5 b4c5 d5c6;1979;troca txp
+rXhMr;8/1p1r1kp1/pR1n1pp1/3p4/1P1P4/1P1N3P/5PP1/6K1 w - - 7 32;f2f3 d6c8 d3c5 c8b6 c5d7 b6d7;1981;presa igual
+o1rAJ;8/1p3kp1/3b4/1p1pR2p/2pP3P/P1P2PK1/1P6/8 w - - 1 39;g3f4 f7f6 f4e3 d6e5 d4e5 f6e5;1982;troca rei txp
+RRATZ;8/7p/R2bk1p1/8/5nKP/8/8/8 w - - 0 70;a6d6 e6d6 g4f4 h7h6 f4e4 d6e6;1983;defesa zugzwang troca rei txp
+4M9b5;8/8/R3b3/Pp2kp2/1P6/7p/6pK/8 b - - 0 53;f5f4 a6e6 e5e6 a5a6 f4f3 h2g1 f3f2 g1f2 e6d5 a6a7;1988;troca passado txp
+pN23l;2k5/p1p5/1pp4p/2N3p1/2P2p2/1P1P1P1P/P1K1r1P1/7R w - - 1 32;c2d1 e2a2 h1e1 a2a1 d1d2 a1e1 d2e1 b6c5;1989;troca setima desigual
+YiDLA;r4k2/7p/2N1b1p1/p4p2/3R2P1/1P5P/P4P2/6K1 w - - 0 26;d4d8 a8d8 c6d8 e6d5 g4f5 g6f5;1991;igual
+noMBA;2k3r1/pp6/2p1P3/3p4/2P3n1/1P1P2p1/P3R3/4RKNr b - - 3 29;g4h2 f1g2 h1g1 e1g1;1994;presa rei desigual
+ggERa;8/7p/6bR/8/5kP1/7P/2p5/2K5 w - - 3 55;h6h4 f4g5 h4h5 g6h5 g4h5 g5h5 c1c2 h5h4 c2d2 h4h3 d2e3 h3g3 e3e2 g3g2;1994;defesa troca presa rei txp
+T9syR;5r2/pp6/8/2P5/1P1Bp1kP/P2p4/R7/5K2 w - - 3 37;d4f2 e4e3 f1e1 d3d2 a2d2 e3d2 e1d2 f8f2;1998;passado setima desigual
+p9uwK;2k5/2Pr4/8/8/KP3B2/8/8/8 b - - 2 71;d7c7 f4c7 c8c7 a4a5 c7b7 a5b5;2000;defesa zugzwang troca txp
+QAyZU;2kr4/Bb4p1/1ppb1p1p/1B6/1P6/2P2P2/P5PP/4RK2 w - - 1 27;b5c4 c8c7 a2a4 d8a8 a7b6 c7b6;2000;presa rei desigual
+qyC2I;8/7p/2p3p1/1bP5/1P2R1P1/8/3kpK1P/8 w - - 4 40;e4d4 b5d3 d4d3 d2d3 f2e1 d3c4;2000;defesa troca txp
+PDQRO;1k1r2r1/p7/Pp3p1B/1b2p3/8/6P1/RP3P1P/2R3K1 w - - 3 27;f2f4 g8g6 f4e5 g6h6;2002;presa desigual
+m5z04;4r3/4P3/4k3/8/1B6/5PK1/8/8 b - - 4 66;e8e7 b4e7 e6e7 g3g4 e7f6 g4f4;2004;defesa zugzwang troca txp
+X4Gqv;5r2/pp5p/2nk1np1/1B6/3pp1P1/P4R1P/1P3P2/3R2K1 w - - 0 29;f3f4 d6e5 f4f6 f8f6;2004;presa rei desigual
+EGr5d;7k/8/1P2p3/3p3p/pn1PnPP1/2p1P2P/8/RK6 w - - 0 37;a1a4 e4d2 b1c1 d2b3 c1d1 c3c2;2005;passado desigual
+Ggpqr;8/4r3/1R6/6P1/2b1B3/2k2P2/1p6/6K1 w - - 0 51;g5g6 e7e4 f3e4 c4b3 g1h2 b2b1q;2006;passado igual
+UPrhq;1k6/p3N2p/1p2PK2/2R1p1r1/4Pb2/8/1R4P1/5r2 b - - 5 37;f4c1 e7f5 g5g6 f6f7 c1b2 e6e7;2009;passado desigual
+H1Ewe;2r5/5k2/2pRpnpp/p3p3/P1P5/1P3PP1/6KP/2N5 w - - 1 35;c1d3 f7e7 c4c5 f6e8 d3b2 e8d6;2011;presa igual
+Mz8e3;8/p7/5k2/1P5p/7P/rBK2PP1/8/8 b - - 4 58;a7a5 c3b2 a3b3 b2b3;2011;troca presa rei txp
+4aY4v;8/1R3pk1/4p1p1/4P2p/1b2BPbP/1r2B1P1/8/6K1 w - - 3 45;g1f2 b4e1 f2e1 b3e3;2012;desigual
+9J0vP;8/2R5/p1b1p3/P4kp1/1ppPp3/4K3/5P2/8 b - - 1 40;c6b5 c7c5 f5g4 c5b5 a6b5 a5a6 b4b3 e3d2;2015;defesa troca txp
+M7NnV;3r4/p7/5k2/1P2N1pp/P2PRp2/4n3/2r3PP/4R2K w - - 1 34;g2g3 f6f5 e4e3 f4e3;2019;presa rei desigual
+XJqhW;6k1/7p/3N2p1/1p6/8/P1P3K1/2P2r2/8 b - - 3 48;f2f5 d6f5 g6f5 c3c4 g8f7 c4b5;2020;troca txp
+Gg6RN;8/8/8/8/8/2K1k3/4bp2/R7 w - - 5 51;a1a8 f2f1q a8e8 e3f2 e8f8 e2f3;2020;defesa passado txp
+Vzwa2;8/6n1/p3p1kp/1pp2p2/2P4R/3P3P/PP3P2/6K1 w - - 1 39;g1h2 g6g5 c4b5 a6b5 a2a4 g5h4;2021;presa rei txp
+LXF8g;6k1/5R1R/3r4/P3p3/2P3Pp/1PK3bP/4r3/8 w - - 5 49;c4c5 g3e1 c3c4 e2e4 c4b5 e4b4;2021;mate desigual
+knGx4;8/p4r2/2p2pk1/3pb1p1/Pr6/1P3PP1/2P1RNK1/3R4 b - - 4 29;e5d4 d1d4 b4d4 c2c3 d4h4 g3h4;2022;presa desigual
+poH2w;2k1r3/p1pp3p/1pb2p2/8/8/P2B4/1PP2PPP/R5K1 b - - 2 19;c6e4 a1e1 d7d5 f2f3 e4g6 e1e8;2024;igual
+qYJKH;8/8/3R4/4kp2/8/6rp/6B1/6K1 w - - 4 47;d6d2 g3g2 d2g2 h3g2 g1g2 e5e4 g2f2 e4f4;2026;defesa zugzwang troca passado setima desigual
+NS627;8/2k4p/1p1p1Pb1/p3n3/P7/2P3P1/5PK1/4R3 b - - 3 29;e5g4 f6f7 g6f7 e1e7 c7c6 e7f7;2026;passado setima garfo desigual
+SQaRc;6k1/5pp1/4p3/4P1BP/1n1P4/p2r4/5PP1/RK6 w - - 1 42;g5e3 d3d1 e3c1 a3a2 b1b2 b4d3;2027;passado igual
+ZOARq;6k1/5p2/1p2p1p1/3pP1N1/P5p1/1P3Pr1/5K2/8 b - - 3 33;g3f3 g5f3 g4f3 b3b4;2030;defesa troca txp
+eiUyC;5k2/3N4/p3K3/1r3P1p/6p1/6P1/8/8 b - - 1 51;f8e8 f5f6 b5f5 e6f5 e8d7 f5g6 h5h4 f6f7 d7e7 g6g7;2031;defesa troca passado txp
+bCnmd;r4k2/5ppp/5b2/p7/P1N1P3/4BP2/1P4PP/3K4 b - - 0 28;f8e7 e4e5 f6h4 g2g3 h4g3 h2g3;2033;presa igual
+t5FyS;2r2r1k/1n5p/p4p2/1p3pN1/4pP2/PP4R1/2P3PP/3R2K1 w - - 0 26;g5h7 f8f7 h7f6 f7f6;2036;presa desigual
+099ef;8/4r1k1/BR6/5R1p/P5p1/4P1P1/1Pr3bP/4K3 w - - 2 34;f5f2 e7e3 f2e2 c2e2 a6e2 g2f3 e1d2 e3e2;2039;setima desigual
+HxUAh;4r2k/pp1n2pp/2p2n2/8/2BP4/8/P1P2NPP/5RK1 b - - 0 26;f6e4 f2e4 e8e4 f1f7 e4d4 c4e6;2040;setima desigual
+ZiK04;1b2r3/r2kNp2/pR1p1Pp1/3R2P1/8/P4PK1/2P5/8 w - - 3 38;e7c6 b8c7 c6a7 c7b6 a7b5 a6b5;2042;presa desigual
+ZLhrD;4r1k1/2K2p1p/r5p1/P1pPp3/3bN3/5P2/P5PP/3RR3 w - - 0 29;e4d6 e8e7 c7d8 g8f8 d6c8 a6a8 d5d6 e7e8;2042;desigual
+1jDEt;6r1/p5P1/2p3KP/5P2/1p2n3/2k5/8/8 b - - 4 57;g8d8 h6h7 d8d6 g6f7 e4g5 f7e7;2044;defesa passado desigual
+hUGDQ;8/5pk1/6pp/1p6/2p1n3/6RP/1P1K1P1P/8 w - - 1 41;d2c2 e4g3 h2g3 b5b4 c2d2 g7f6;2046;defesa troca txp
+znMlI;6k1/1p4p1/5bPp/3PB2P/p1P5/5N2/r7/2K5 b - - 1 39;a4a3 e5f6 g7f6 d5d6 a2a1 c1c2;2046;igual
+pNhRK;1k6/p7/Pp6/1P5p/7b/4rBp1/6K1/2R5 b - - 0 38;e3b3 f3b7 b3b2 g2g1 b2b1 c1b1;2046;defesa igual
+8rxc3;8/6p1/4p3/4k2B/2r5/8/1p3PPP/1R4K1 w - - 2 40;b1e1 e5f6 g1f1 c4c1;2047;defesa rei desigual
+osNAv;6k1/1b4p1/1p3P2/4K1p1/3RB1P1/4r2P/8/8 w - - 1 45;f6g7 e3e4 d4e4 b7e4 e5e4 g8g7;2048;troca igual
+RwRTc;8/p1b1r1kp/5Rp1/2p3P1/2Pp2P1/P4K1P/3B4/8 w - - 0 36;d2f4 c7f4 f3f4 e7f7 f6f7 g7f7;2050;troca igual
+2wiFg;8/p4pkp/1p4p1/2p1n3/6P1/PP1BP2P/2Pr1P2/2R2K2 w - - 1 32;f1e1 d2d3 c2d3 e5d3 e1d2 d3c1;2052;garfo igual
+BvL7j;8/p5pk/1p4pp/2pP4/2P5/7b/PP4Qr/5RK1 b - - 0 37;h3g2 g1h2 g2f1 d5d6 f1c4 d6d7;2053;passado desigual
+2PZHr;8/8/3R4/1p6/kn6/p7/8/2K5 w - - 2 60;c1b1 a4b3 d6d2 a3a2 b1a1 b4c2 d2c2 b3c2;2054;troca passado rei txp
+H5C0V;3r2r1/kpp4p/p1b5/5p2/7R/8/PPP1NRPP/6K1 w - - 6 29;e2d4 c6e4 c2c3 c7c5 d4f3 d8d1;2055;desigual
+DY8xG;2r3k1/p5p1/6PR/3N4/1pn5/8/PP2r3/1K4R1 w - - 1 31;h6h4 c4d2 b1a1 d2f3;2058;desigual
+U9QDx;8/3p1k2/2r5/4Pp2/8/2R5/2K5/3B4 b - - 0 51;c6c3 c2c3 f7e7 d1b3;2059;defesa rei txp
+YRa3R;8/4k3/p2RP1p1/1b2K1Pp/7P/8/8/8 w - - 3 45;d6d7 b5d7 e6d7 a6a5 d7d8r e7d8 e5f6 a5a4 f6g6 a4a3;2060;troca txp
+2HuNo;8/R7/4K3/1p6/1P6/Pk1bp3/8/8 w - - 0 51;e6d5 d3e4 d5e4 e3e2 e4d4 e2e1q;2060;passado txp
+1wa22;8/8/5k2/8/3P1P2/1p1b1NK1/4p2R/8 w - - 0 59;f3e1 b3b2 h2h6 d3g6;2062;defesa passado desigual
+2gbfW;r6k/ppp3pp/6n1/3P2N1/2P2rP1/8/PP3PK1/R3R3 w - - 2 31;e1e4 h7h6 e4f4 g6f4 g2g3 h6g5;2064;desigual
+wKXt4;6k1/R4p2/pr3n2/1prPK1p1/6P1/8/P3BP2/3R4 w - - 4 34;f2f4 b6e6 e5f5 f6d5;2065;desigual
+wH5ev;2k1r3/ppp1B1pp/1n4p1/8/2nP4/2P2B1P/P4PP1/4R1K1 w - - 3 23;g1f1 c4d2 f1e2 d2f3;2066;desigual
+e0DdB;8/1b3r1k/p2B4/1pRP4/1P2p3/4b1Pp/P6P/3R3K w - - 8 43;c5c7 f7c7 d6c7 e3f2;2067;desigual
+dn8p7;8/R3pk1p/2P3p1/p3p3/8/4nP2/r2r2PP/1R3BK1 b - - 0 30;e3g2 f1c4 f7f6 c4a2;2067;garfo desigual
+SO0QB;8/1N1k4/4p3/1P1pP3/5r2/1PK5/8/8 b - - 0 64;f4e4 b7c5 d7c7 c5e4 d5e4 c3d4 c7b6 d4e4 b6b5 e4f4;2069;defesa troca garfo txp
+iiUAX;8/7p/6pP/1pp1P1P1/1k6/1bRK4/2p5/8 w - - 0 42;c3c2 c5c4 d3d2 b3c2 d2c2 b4c5;2070;defesa troca txp
+rxipX;3r4/8/p7/1p2nk2/4R2p/PP2KP2/3B3P/8 w - - 5 42;e4d4 d8d4 e3d4 e5f3 d4e3 f3d2 e3d2 f5g4 d2e2 g4h3;2074;troca garfo igual
+6oEtl;8/4k1p1/5p2/4pr1P/4N1K1/5P2/8/8 b - - 2 50;e7e6 e4c5 e6d5 g4f5 d5c5 f5g6 f6f5 g6f5 c5d4 f5g6 e5e4 f3e4;2074;troca txp
+D88zt;1R6/8/8/3p4/2bk1p2/4pP2/8/4K3 w - - 8 66;b8e8 d4c3 e8f8 d5d4 f8f4 d4d3 f4c4 c3c4;2075;troca rei txp
+1BmFs;7r/ppp5/3p4/3P2k1/3PBpn1/5Kp1/PPPB2P1/8 b - - 4 30;h8h2 d2f4 g5h5 f3g3 h2h1 e4f3;2076;igual
+Wrl6Z;6k1/3R4/2Pn2p1/2R2p1p/P4P2/7P/2p3P1/1r4K1 w - - 2 38;g1f2 d6e4 f2e2 e4c5 c6c7 b1e1;2078;garfo igual
+aIjxv;7k/p2R4/1p4PP/2p4K/2P5/6r1/4n3/8 b - - 1 43;g3h3 h5g5 h3g3 g5f6;2079;defesa rei desigual
+snYQR;6k1/1r4N1/7p/5N1P/5KP1/8/8/8 b - - 0 57;b7g7 f5g7 g8g7 f4e5 g7f7 e5f5;2080;defesa zugzwang troca txp
+ycjk7;r4n2/P2k4/5Ppp/4K3/6PP/R7/8/8 b - - 0 52;f8e6 a3d3 d7e8 e5e6 a8a7 f6f7 a7f7 d3d8 e8d8 e6f7;2080;troca passado desigual
+jIaZE;3r4/p1k5/1p5p/4n3/2P1p1P1/2P2p2/P4P1B/2KR4 b - - 0 31;d8d1 c1d1 c7d6 d1d2 d6e6 h2e5 e6e5 d2e3;2080;troca rei desigual
+gMZ3B;1r2r3/6kp/pp6/2p1ppN1/2P5/6PP/PP1N2K1/4R3 w - - 0 29;d2f3 h7h6 f3h4 h6g5;2083;presa desigual
+65ZqL;8/5pk1/p3p1p1/1p4Bp/4P1PR/3r1K2/Pr6/7R w - - 1 28;f3f4 f7f6 g5f6 g7f6;2084;presa desigual
+l3Go2;8/4bkp1/1n6/4PP2/1p1K4/2p4P/P4R2/8 w - - 1 45;a2a3 e7c5 d4c5 b4b3;2084;desigual
+O0PVx;8/8/p2rbRB1/1pp3kP/7N/P1P5/3n1PP1/6K1 w - - 3 40;h4f5 d2f3 g2f3 d6d1 g1g2 g5f6;2084;desigual
+NSTBs;8/6k1/4pN2/4P2P/6K1/2pr2B1/8/8 w - - 0 44;g3f4 d3d4 h5h6 g7h8 f6h5 c3c2 g4f3 d4f4 h5f4 c2c1q;2085;defesa passado desigual
+1lxvG;5rk1/R3RNp1/7p/5K2/3n3P/5P2/8/4r3 w - - 3 38;f5g6 e1g1 f7g5 f8f6 g6h5 g7g6 h5h6 d4f5;2086;mate desigual
+jmhcY;8/p4Kp1/8/3PP3/r7/1kP5/p7/R1B1b3 w - - 5 49;e5e6 e1c3 a1a2 a4a2 d5d6 a2f2;2088;setima presa igual
+1KFpu;r5k1/1pP3pp/p3r1p1/4b3/8/P5P1/1P1R1P1P/4R1K1 b - - 0 26;a8c8 d2d8 e6e8 d8e8 c8e8 e1e5;2090;desigual
+bZlVl;2r3k1/5p1p/p2P2R1/1p6/8/P1P3B1/1P4PP/7K b - - 0 33;f7g6 g3h4 c8f8 h1g1 f8f7 h4e7 f7e7 d6e7;2093;troca passado txp
+6YSE4;8/p3rp1p/1p3kp1/2p5/1PPpb3/P2B3P/2P2PP1/R5K1 w - - 1 26;a1e1 e4d3 e1e7 f6e7 c2d3 c5b4 a3b4 a7a5 b4a5 b6a5 g1f1 a5a4 f1e2 a4a3;2094;troca igual
+rwIVi;1R6/r4kp1/3n4/2p1pPP1/p2bP2P/P4K2/8/2B5 b - - 0 42;a7b7 g5g6 f7e7 c1g5 e7d7 b8b7;2094;setima desigual
+Ld4Qg;8/p1N5/8/1K3p2/4n3/3k4/P3p3/R7 w - - 0 57;c7d5 e4c3 b5c5 c3d5 c5d5 f5f4;2094;defesa desigual
+HtgN4;8/pp5p/2p5/3kb3/4RprP/3N1P2/PP3K2/8 b - - 1 42;e5d4 e4d4 d5d4 f3g4 d4d3 f2f3;2096;troca igual
+wkwTL;8/1p2r3/8/8/PP6/1K3pk1/2R2N2/8 w - - 3 48;b3c3 e7c7 c3d3 c7c2 f2e4 g3f4 d3c2 f4e4;2096;troca setima desigual
+p1eHx;8/5p2/5K2/4P2k/2b5/8/p7/6R1 w - - 8 59;f6f5 c4d3 f5f4 d3b1 g1g5 h5h6 e5e6 a2a1q;2097;passado txp
+jYvUl;kbr5/5ppp/P1p5/2Bbp3/6B1/1R1P4/6PP/6K1 b - - 4 35;c8c7 b3b8 a8b8 c5d6;2097;desigual
+6LsO6;4rb2/pp5p/2b3k1/2P5/2PBp1B1/6PP/P2R1K2/8 w - - 3 37;f2e2 h7h5 g4h5 g6h5;2099;presa desigual
+9ZTLa;8/8/8/5K2/rBkp2P1/P6P/8/8 w - - 0 51;f5e4 a4b4 a3b4 d4d3 e4e3 c4c3;2101;troca txp
+6eqHE;3R4/7k/4Bp1p/4b3/6K1/6P1/5r1P/8 b - - 11 57;f2h2 d8d7 h7h8 g4f5;2101;setima igual
+gdTMT;r1bk4/1p3R2/4p3/1p1p2P1/4rP2/8/PP6/5RK1 b - - 0 27;c8d7 f7f8 d8e7 f8a8;2104;espeto desigual
+B6GZ7;7r/8/6R1/k4p2/5N1p/P3PK2/5P1r/8 b - - 0 37;h4h3 g6g1 a5a4 f3g3 h2f2 g3f2;2105;presa igual
+AXPo7;8/p2Pk3/7p/6p1/B3P3/P4PK1/3r4/8 b - - 4 56;d2d7 a4d7 e7d7 g3g4 d7e6 g4h5 e6e5 h5h6 e5f4 e4e5;2106;defesa troca txp
+kccQQ;7r/5kpp/p4r2/1p6/2p5/2Pb1N2/5PPP/R3R1K1 b - - 5 24;h8e8 f3e5 e8e5 e1e5 b5b4 c3b4;2111;desigual
+vaiST;r4k2/3n1ppp/2N5/3p4/PK6/8/2P2PPP/4R3 w - - 3 26;e1e7 d7b8 b4a3 b8c6;2111;igual
+DNqxC;8/6pp/Pp2n3/1P1kp3/1K1p4/8/5r1P/2RR4 b - - 0 34;e6c5 a6a7 f2a2 c1a1 c5d3 b4b3 a2a7 a1a7;2112;passado setima igual
+qtmJn;8/1R3p2/6k1/4KNp1/4P2p/4nP2/6r1/8 b - - 7 55;h4h3 b7b6 g6h7 b6h6 h7g8 f5e3;2112;igual
+ZLgte;2r3k1/6pp/3p4/1b1Pp3/4B3/1Pp4P/2P2RP1/3K4 w - - 2 32;e4f5 c8a8 f5d3 b5d3 c2d3 a8a1 d1c2 a1a2 c2c3 a2f2;2113;setima espeto igual
+zC58k;R7/3b2p1/4p1p1/3pP1k1/3N2P1/2P2K2/pr4P1/8 b - - 0 46;b2d2 f3g3 d2d4 c3d4;2114;rei igual
+QWlJF;8/6k1/3pR2N/2pP3p/5P2/r3n1P1/7P/2K5 w - - 6 38;e6d6 a3a1 c1b2 e3c4 b2a1 c4d6 g3g4 g7h6;2115;garfo presa igual
+IgN1n;3r4/1R1n2pp/p2kp3/2N2p2/1P6/8/P4PPP/6K1 w - - 2 23;c5d7 d8d7 b7d7 d6d7 g1f1 d7c6 a2a4 c6d5 b4b5 a6b5;2116;troca desigual
+5yTuE;3R4/8/8/2k5/3b1P2/4NKPP/3p4/7r w - - 4 59;g3g4 h1h3 f3e2 d4e3;2116;igual
+U0KM9;2R5/2P2pkp/3B2p1/p7/8/P1b2bP1/3p1P1P/6K1 w - - 1 29;c8g8 g7f6 d6e7 f6e7;2117;defesa rei igual
+e5hNf;2r2rk1/4R1p1/5pbp/8/1P1pp3/1K4P1/1P2BPP1/R7 w - - 2 30;a1a7 g6f7 e7f7 f8f7 e2c4 c8c4 a7a8 f7f8 a8f8 g8f8 b3c4 d4d3;2118;troca desigual
+oEylu;1r6/8/2R1p3/1P1pP1k1/7p/r2B1ppP/1R1K4/8 w - - 2 74;c6e6 a3d3 d2d3 g3g2;2118;passado desigual
+7YWIQ;8/6p1/p6p/3pR3/5PkP/5nP1/Pr2R3/6K1 w - - 5 41;g1f2 f3e5 f4e5 b2e2 f2e2 g4f5;2119;troca setima igual
+jxDGk;8/b4kp1/3Bp1p1/1p1p4/3P4/2n1PP1B/2r5/R4K2 b - - 5 38;a7b6 a1a8 g6g5 a8f8 f7g6 h3e6;2120;desigual
+NETRz;5r1k/1p4p1/p2pb1R1/P1p4p/4P2r/2P1RP2/1P3KP1/8 b - - 1 30;f8f6 g6f6 g7f6 e3e1;2121;defesa presa desigual
+gO8B3;1R6/5p1p/2r3p1/2k1p1P1/2b1P2P/2N1K3/1P6/8 b - - 2 37;c6d6 b2b4 c5c6 b8c8 c6d7 c8c4;2121;espeto igual
+iBTy4;1r6/1P6/R6p/3B4/bk6/2p1K3/5P2/8 b - - 1 49;c3c2 e3d2 a4b3 a6a8 b8b7 d5b7;2121;igual
+HynNC;2k5/ppp2K1p/4P3/8/6P1/2N5/P5r1/8 b - - 0 29;g2g4 e6e7 g4f4 f7e6 f4d4 e7e8q;2122;defesa passado txp
+BcaV1;2r3k1/pp4pp/nb1P1p2/8/8/P5P1/1B3P1P/4R1KB b - - 0 27;c8c2 h1d5 g8f8 d6d7;2124;passado desigual
+G9GuR;8/6k1/2P2bpp/8/1p2R2P/1P1r3K/6P1/2B5 w - - 1 50;e4e3 d3d1 c1d2 d1d2;2125;setima presa igual
+HDZjI;2r5/3r1p2/p1N3p1/R2P4/2P1RP1p/P5k1/8/2K5 w - - 0 32;e4e7 d7e7 c6e7 c8c4 c1b2 h4h3;2125;espeto desigual
+dg786;3r1k1r/pp3p1p/2pb1B2/8/5P2/2P4P/PP6/3BR1K1 b - - 0 27;d6c5 g1h1 c5f2 e1f1 d8d2 f6h8;2126;defesa desigual
+HiqFF;6R1/8/8/1r4pp/1p2k1p1/4B1P1/8/5K2 w - - 18 54;g8g5 b5g5 e3g5 e4f3;2127;desigual
+sHr2g;2r5/8/1pP2kpR/p6p/2P2P1P/PPN5/2b4K/8 w - - 2 45;c3d5 f6g7 h6g6 c2g6;2131;defesa presa rei igual
+edQiE;R5R1/4r1k1/p2r1b1p/1p1p2pP/3P1p2/2P2P2/PP4P1/6K1 b - - 17 39;g7f7 a8f8 f7e6 f8f6 e6f6 g8g6 f6f5 g6d6;2131;espeto desigual
+RdY8f;1R6/r4kp1/8/2b2P2/1nR3P1/8/p2B2KP/8 w - - 0 37;d2c3 b4d5 c3a1 d5e3 g2f3 e3c4;2133;garfo desigual
+89noN;8/pkp3pp/2Bb1p2/1Pp5/P4n2/8/1B2r2P/3R3K b - - 4 28;b7b6 a4a5 b6a5 b2c3 a5b6 d1a1 e2h2 h1h2;2133;desigual
+2XcHS;2k4r/p5pp/P2Bp3/1b2Pp2/2p1pb2/8/4B1PP/3R1K2 b - - 1 26;f4h2 d1b1 b5a6 b1b8 c8d7 b8h8;2134;espeto desigual
+kVQEv;8/3r1k2/4np2/3P4/6p1/5NP1/3R1P1K/8 b - - 0 42;g4f3 d5e6 f7e6 d2d7 e6d7 g3g4 d7e6 h2g3 e6e5 g3f3;2136;troca setima desigual
+Nz2q8;6k1/1p4p1/1R3pp1/4r3/1P3n1P/P7/1p3PP1/3R1K2 w - - 1 31;b6b7 f4d3 b7d7 d3c1 d7c7 b2b1q;2136;passado igual
+4XYtY;8/8/3p1p2/p2PpPr1/1p2P1Pk/2P5/PP2B1K1/8 b - - 0 41;g5g4 e2g4 h4g4 c3c4 g4f4 c4c5;2137;troca txp
+LRAaQ;5R2/4r1k1/p1r1p1p1/1pNb3p/1P1P4/P5P1/5R1K/8 b - - 6 38;e6e5 f8d8 e5d4 d8d5;2137;desigual
+BnArx;1r2k3/1P1n4/7p/B2p4/3P1Pp1/2p5/6P1/1R4K1 w - - 0 39;a5c7 b8b7 b1b7 c3c2;2137;passado igual
+kbEZK;3r1nk1/5Rpp/3N4/ppP2P2/3p4/7P/PP4P1/6K1 b - - 0 34;d8d6 f7f8 g8f8 c5d6 f8e8 g1f2 e8d7 f2f3 d7d6 f3e4;2139;troca desigual
+RMDaj;8/1r2k1p1/2p2p1p/p4P2/1pP3P1/1PK1B2P/P7/3R4 w - - 0 34;c3d4 b7d7 d4c5 d7d1 c5c6 d1a1;2139;espeto desigual
+OdMvA;8/8/p4pk1/1p2n1p1/3N2P1/P1PrpP2/1PR3PK/8 w - - 0 32;h2g1 d3d1 g1h2 d1d2;2139;setima igual
+dffom;1B4k1/1R6/p4ppp/P3p3/4PnPP/1Pr2PK1/8/8 w - - 1 45;b7b6 c3c2 b8e5 f6e5;2140;setima igual
+papne;1k6/2p3P1/2P4p/5B2/8/5K2/1p6/7r b - - 0 45;h1f1 f3g2 f1f5 g7g8q;2143;defesa passado rei txp
+JSIVx;3rk3/ppR4p/4PKp1/5b2/8/8/1P3P2/8 b - - 3 36;h7h5 c7h7 f5e6 f6e6 e8f8 h7h8 f8g7 h8d8;2146;setima espeto desigual
+yqw0n;8/5pk1/6p1/3Pp2p/4r3/3R2P1/3KBP1n/8 b - - 1 45;e4d4 d3d4 e5d4 d2d3;2146;igual
+KO3oi;8/8/1P5k/8/7n/3P1pK1/2P1r3/R7 b - - 2 42;h6g5 b6b7 h4f5 g3f3;2147;passado desigual
+ah4o2;8/8/5Pkp/1p1BP3/7P/8/6K1/1r6 b - - 0 43;b1e1 h4h5 g6f5 f6f7;2147;passado txp
+ucoXg;2NR4/ppp2R2/n1b3kp/2b5/8/3P3p/PPP1K1PP/8 w - - 2 26;c8e7 g6f7 e7c6 h3g2 c6e5 f7e7;2149;passado rei desigual
+IxY8E;2r2k2/pppR2p1/7p/3p3P/1PnP4/P1P1p1K1/4R3/8 w - - 8 36;g3f3 c4b6 d7g7 f8g7;2150;presa igual
+KzpQ9;7k/p1rBR2p/2pb2p1/6Pn/8/3P1N1K/PPP2P2/8 w - - 10 31;e7f7 h8g8 d7e6 c7f7 e6f7 g8f7;2151;presa rei desigual
+wEsIv;r4k2/p4p1R/4p3/8/8/P1B3P1/5P1P/3rn1K1 b - - 0 27;a8d8 c3f6 e1d3 g1g2 f8e8 h7h8;2153;desigual
+nGpQA;1r2N1k1/4R3/4prp1/3p1p1p/1p5R/6P1/n4PP1/5K2 b - - 3 33;f6f8 e7g7 g8h8 g7g6 b8b7 e8f6;2153;setima desigual
+LwnO9;r7/ppp1kpp1/2p1b3/8/4P3/2NPr3/PPP2RK1/7R b - - 9 20;f7f5 c3d1 f5f4 d1e3;2156;presa desigual
+qaV6X;7R/8/8/8/1kp5/1r1p4/1N6/1K6 w - - 2 55;h8b8 b4c3 b8b3 c3b3 b1c1 d3d2 c1d1 b3b2;2156;defesa troca passado rei desigual
+7wP5c;4N3/1pp2k2/4R2p/1P1p4/8/2r4P/5KP1/8 w - - 1 36;e6e3 c3e3 e8d6 f7e6 f2e3 e6d6;2157;troca desigual
+W7aWS;1r5r/5pk1/6p1/p1R5/8/P1P1Pb2/2B2P2/2K3R1 w - - 1 32;g1g3 h8h1 c1d2 b8d8 c2d3 f3e4;2160;desigual
+H62Iu;8/8/1p6/p2kp3/P4p2/2K1bP2/4R3/8 w - - 16 47;c3b3 e5e4 f3e4 d5e4 b3c2 f4f3;2161;txp
+9Vvw8;3r1rk1/p5pp/bp6/8/2PN4/PPR1p3/6PP/5RK1 w - - 0 26;d4e6 e3e2 f1e1 d8d1 e6f8 d1e1;2166;passado desigual
+Gj1Wv;6k1/2p2p1p/3p2p1/3P4/p3P1P1/PrP2P2/2K1N2P/8 b - - 2 33;b3a3 e2c1 a3a1 c2b2 a1c1 b2c1;2168;troca presa txp
+G0glc;2r5/3k1p2/5p2/3bp2p/2Np4/pr1P2P1/B4P2/K1R5 b - - 1 34;b3d3 c4b6 d7e7 b6c8 e7e6 c1c6;2169;garfo desigual
+RKcZB;8/1p4k1/3p2p1/p3p3/P1r1Pn1P/2N2R2/1PP5/2K5 w - - 0 28;b2b3 c4c3 f3c3 f4e2 c1b2 e2c3 b2c3 g7h6 b3b4 h6h5;2171;troca garfo igual
+JtdUf;2r3k1/5ppp/p2Np3/2B1b3/1P6/5bP1/P2R1P1P/5K2 b - - 0 26;c8c6 d6c4 e5c7 c4e5 c6c5 b4c5;2173;presa desigual
+KLgeo;8/r4B2/6p1/2PR1p2/7p/4k3/8/4K3 w - - 1 44;f7g6 a7a1 d5d1 a1d1 e1d1 h4h3 g6e8 f5f4 e8c6 f4f3 c6f3 e3f3 d1c2 h3h2;2174;troca passado desigual
+nJFyU;8/8/3k3p/1Pr5/1K6/2P3N1/8/8 b - - 3 55;c5g5 g3e4 d6c7 e4g5 h6g5 b4c5;2174;defesa troca garfo txp
+KLgFM;3kB3/1p6/R6p/3p2p1/p2P4/P1PK2P1/1P2r3/8 b - - 1 32;b7a6 d3e2 d8e8 g3g4;2175;defesa troca rei txp
+RRESF;5r1k/2R3p1/pp5p/5p2/1P6/P2P3P/B4bP1/7K w - - 1 28;c7d7 f2g3 d7e7 f8c8;2176;defesa igual
+KwXBJ;1r3k2/6Rp/6p1/2P5/3Bn3/4Pp1P/5P2/6K1 w - - 3 39;g7h7 b8b1 g1h2 b1f1 d4e5 f1f2;2177;setima igual
+FNa4u;7r/p1R3pp/kp1r1pn1/3p4/2P5/8/PP3PPP/3R2K1 b - - 0 22;d5d4 d1d3 b6b5 c4c5 b5b4 c5d6;2179;desigual
+mcS2n;8/p1p5/1k3P2/8/1Np5/2P1K3/Pr6/8 b - - 0 45;b2b1 f6f7 b1f1 b4d5 b6b7 d5f4;2181;defesa passado txp
+KhPMt;4r2k/7p/5bp1/1pPP4/1P3p2/3R1P2/r3NK2/4R3 w - - 3 40;d5d6 f6h4 f2f1 h4e1 d6d7 a2e2;2183;setima espeto desigual
+lxtI2;4r3/1R6/p1rPk3/2P1bpp1/4p1p1/4B1P1/P5KP/3R4 w - - 0 34;b7b6 c6b6 c5b6 f5f4;2183;desigual
+aVO3D;8/2R3nk/pp3P2/7p/7P/8/PPK5/4r3 b - - 2 35;e1g1 c7g7 g1g7 f6g7;2184;troca passado setima desigual
+hJ0cU;8/3k4/p2P4/P1B3p1/1P5p/3r3P/6P1/5K2 b - - 11 53;d3d6 c5d6 d7d6 f1e2;2185;defesa troca txp
+tPS5R;3r4/1R2rkb1/P7/1R2P1pp/4K3/7P/8/8 b - - 4 48;d8a8 b7e7 f7e7 b5b7 e7e6 b7g7;2185;setima espeto desigual
+6THzY;1k5r/pp3ppp/3np3/1P1p4/1n6/8/P3BPPP/2R1R1K1 b - - 1 24;b4a2 c1c2 a2b4 c2b2 a7a5 b5a6;2190;desigual
+rpoo9;2R5/8/p5pk/1p3p1p/1P6/P1pK1PPP/8/4b3 w - - 2 37;c8c3 e1c3 d3c3 h5h4;2191;troca txp
+QKocY;8/8/4p2p/1k1p1pp1/1P1BrP2/2P2bPK/5R1P/8 w - - 0 45;f2f3 g5g4 h3g2 g4f3 g2f3 e4d4 c3d4 b5b4 g3g4 f5g4;2192;troca garfo desigual
+vPHTJ;r4k2/p6R/1p2B2p/4Npp1/4b3/4b3/PPP4P/1K6 b - - 5 25;f5f4 e5d7 f8e8 d7f6;2194;desigual
+rsfzf;R7/P7/5k2/3p4/2pKb3/2P1P3/r7/8 b - - 0 57;f6e7 a8g8 a2a7 g8g7 e7d6 g7a7;2197;setima espeto desigual
+z6QNB;3N3k/3R3p/6p1/3B4/3r2K1/6P1/7r/8 w - - 2 38;g4g5 d4d5 d7d5 h2h5 g5f4 h5d5;2197;espeto desigual
+9pTIH;3k4/3r4/1N3ppp/R1Pbp3/3p4/P2PP2P/6P1/7K b - - 3 38;d4e3 h1g1 d5c6 b6d7;2201;rei igual
+R2vIn;1r6/2kn2R1/p4p2/3PpP2/2N1P3/2K1B3/P7/7r b - - 1 39;h1h8 e3b6 b8b6 c4b6 c7b6 g7d7;2201;setima desigual
+64Z66;8/8/8/2p1k2R/5pp1/4Npr1/5K2/8 b - - 7 59;e5f6 e3d5 f6g7 d5f4 g3g2 f4g2;2202;presa desigual
+7eLbP;8/5Rp1/6P1/1k6/3b4/3Kp3/5p2/8 b - - 3 53;d4f6 f7f6 g7f6 d3e2 f2f1q e2f1;2202;troca txp
+oypLX;2k5/2P5/4K3/3N4/2P5/8/8/6r1 b - - 10 82;g1e1 e6d6 e1d1 d6c6 d1d5 c6d5 c8c7 d5c5;2204;defesa zugzwang troca rei txp
+vMK70;8/8/1B6/4p3/R2pk3/2P5/PP1K1r2/8 w - - 1 42;d2c1 e4d3 b2b3 f2f1 c1b2 d4c3 b2a3 c3c2;2207;passado desigual
+hSEKr;8/1k1n1p2/1P2p2p/6pP/6R1/6P1/5PK1/8 w - - 0 48;f2f4 d7f6 f4g5 f6g4;2209;presa txp
+tzPMP;8/1p2K3/2k1b3/2n4R/8/2P4p/7P/8 w - - 6 51;h5c5 c6c5 e7e6 c5c4 e6d6 c4c3;2209;troca rei txp
+ejz5q;7r/8/8/8/8/5N2/pk4P1/5RK1 w - - 2 46;f3d2 h8c8 g1f2 c8c1 f1c1 b2c1;2209;desigual
+VHM89;8/2bk4/R3n1P1/8/3p2K1/8/P7/8 w - - 0 53;g4h5 d4d3 a6a3 e6f4 h5g5 d3d2;2210;passado desigual
+Hk0jb;r4rk1/ppp5/3ppRpp/8/4P3/2N4P/PPP3P1/5RK1 w - - 0 17;f6e6 f8f1 g1f1 a8f8 f1e2 g8f7 e6g6 f7g6;2211;presa desigual
+O3I4N;6k1/2R2p1p/B3b1p1/1P6/6n1/6P1/3r1PKP/3N4 w - - 5 35;h2h3 e6d5 g2f1 g4h2 f1e1 h2f3;2212;desigual
+xt0bU;8/8/6k1/3R4/1B3ppp/P7/6KP/r7 w - - 2 50;d5d4 h4h3 g2f2 g4g3 h2g3 h3h2;2212;passado desigual
+zbv2m;8/1p3p2/3p3k/1PpNbP1P/2P4r/3P1K2/8/6R1 w - - 2 41;d5e3 h4h3 f3e2 h3e3;2216;igual
+FUBMq;R7/1p3Bpk/8/1p3P2/4P3/2P3rb/3r4/1R5K b - - 0 33;g3c3 f7g6 h7h6 b1g1 h3g4 g1g4;2216;desigual
+1O8IR;8/1p3kp1/p7/3pp3/PP1r4/4K1PP/2B5/4B3 b - - 4 34;f7e6 c2d3 a6a5 e1c3 d4b4 c3b4;2218;presa desigual
+rG3mt;2k5/ppp3p1/8/2N2p2/6rr/2P5/PP3PB1/5RK1 w - - 5 32;c5b7 f5f4 b7d6 c7d6;2218;desigual
+GyMkm;8/2k5/2b1p3/R3P1p1/P6p/6P1/5K2/8 w - - 0 44;g3h4 c7b6 h4g5 b6a5;2220;presa rei txp
+qbFNn;8/8/6p1/p1Pp1kB1/P2Ppb1P/6r1/8/5R1K b - - 3 38;g3f3 f1f3 e4f3 g5f4 f5f4 h1g1;2220;defesa troca igual
+8caCb;8/8/p7/4k3/PP4pp/4KR2/4N1r1/8 w - - 0 53;f3f4 g2e2 e3e2 e5f4 b4b5 a6b5 a4b5 f4e5 b5b6 e5d6;2221;defesa troca setima desigual
+z0PtZ;2R1b3/7p/6pk/p4p2/2P5/r4N1P/5PP1/6K1 b - - 1 32;e8f7 f3e5 a3a1 g1h2 f7e6 c8e8 e6c4 e5c4;2224;presa igual
+Iy6mn;8/8/p3P1R1/1p6/P3r3/2p4p/1B1k3P/6K1 w - - 0 38;b2a3 b5b4 a3b4 e4b4 e6e7 b4e4;2225;presa desigual
+Kc07I;5r2/8/3kp3/p2pN3/P2P4/1PK1P3/4r1PR/7R w - - 7 48;e5g4 f8c8 c3d3 e2c2 g2g3 c8c3;2226;mate setima desigual
+wfqA1;4r3/1pp3bk/7p/1P1n1p2/4N3/8/4BPPP/5RK1 w - - 0 26;e2c4 d5b6 e4d2 e8d8 c4e6 d8d2;2227;setima desigual
+Eeegq;8/5k2/5p2/8/4K2p/8/6nR/8 b - - 1 53;g2e1 h2e2 f6f5 e4e3 f5f4 e3e4 f4f3 e2e1;2229;defesa presa txp
+HoKma;r7/4k3/7p/1pp1P1p1/3b4/rP3P2/P2B2PP/1K1RR3 w - - 1 24;d2e3 a3a2 e3d4 c5d4;2229;setima desigual
+zHXoI;8/p4kp1/1p2b3/2pBRpP1/P1Pr3P/1P1P2K1/8/8 b - - 0 44;e6d5 e5f5 f7e6 f5d5 d4d5 c4d5;2231;troca desigual
+dihQ3;3r4/5p2/p3b1k1/1p2P1pp/3NK1P1/1P1R3P/P7/8 b - - 1 37;g6h6 d4e6 d8d3 e4d3 h5g4 h3g4;2231;igual
+92lMb;6k1/p5p1/1p3nbp/2p5/2P2N2/1B2KP2/Pr4PP/2R5 b - - 1 25;g6f7 c1g1 b6b5 f4d3 b5c4 d3b2;2232;presa desigual
+EM01o;8/8/4R3/6pP/4B1P1/5P2/5k1K/6r1 w - - 9 53;f3f4 g1g4 e4f5 g4h4 f5h3 g5g4 e6e2 f2e2 h2g3 g4h3 g3h4 h3h2;2233;troca passado desigual
+K80Zx;3r4/R1R2pk1/3np1p1/1p6/3P3p/8/PP1K1P2/8 w - - 0 29;c7d7 d8d7 a7d7 h4h3 d7c7 d6c4 c7c4 b5c4;2233;troca igual
+cKvrj;3r1r1k/p3Nppp/2p5/2p1n3/4P3/2P3PP/PPK5/R6R w - - 2 21;a1d1 g7g6 d1d8 f8d8 h1d1 d8e8 e7c6 e5c6;2234;presa desigual
+r5JS6;3r4/p4R2/1k1p1N1p/5p2/2pp1P2/7P/PPP2P1K/8 w - - 0 27;f7d7 d8d7 f6d7 b6c6 d7e5 d6e5;2236;troca desigual
+3wMBd;5k2/2p1Rppp/p2p1P2/1pbP2P1/3r4/1P6/1PPB4/3K4 b - - 2 28;c5b6 e7e8 f8e8 f6g7;2237;passado igual
+TYlkv;8/1R4B1/2N2p1p/3p4/1P1P1P2/5kP1/r6P/2n3K1 w - - 3 41;b7e7 c1e2 e7e2 a2a1 e2e1 a1e1;2238;mate desigual
+COESX;8/5R2/p4n2/Pk1p1r1p/5P2/2P3PP/6K1/8 b - - 0 30;b5a5 g2f3 d5d4 c3d4 f5b5 f7f6;2242;desigual
+1ofD6;8/8/1r6/1P2pk1P/2Pp4/3K3P/4N3/8 w - - 0 43;e2d4 e5d4 d3d4 f5e6;2243;defesa txp
+4EU48;8/6p1/p2P2kp/4B3/4p3/5bP1/P2r3P/4RK2 w - - 3 37;e1c1 e4e3 c1e1 d2f2 f1g1 f2g2;2243;setima igual
+Bv9wI;3r2k1/5ppp/p7/1p3N2/8/1P3N1P/1P4P1/4K3 b - - 0 37;d8d3 f3d4 g7g6 e1e2 d3d4 f5d4;2244;presa desigual
+bSmIX;5R2/1p2kp2/p1p1b1p1/P1PpK2p/3P4/2P3P1/8/8 w - - 4 41;f8b8 g6g5 b8b7 e6d7 b7d7 e7d7;2245;defesa troca txp
+KSFVy;6r1/5kPK/8/4BP2/8/8/8/8 b - - 0 81;g8e8 e5d6 e8g8 d6f8;2248;defesa zugzwang txp
+RadYY;8/2p4p/3k2p1/2p3R1/P5P1/3b2K1/7P/8 w - - 0 35;g3f4 h7h6 g5e5 g6g5 f4e3 d6e5 e3d3 e5d5 a4a5 c5c4;2249;troca txp
+8hpJ7;8/1p6/4k3/K1PbP3/8/1p5R/8/8 w - - 2 52;h3e3 b3b2 e3e1 d5e4 a5b6 e6e5;2250;passado txp
+Ek09f;2r5/8/4nkp1/1pP3p1/1p4BP/P3R3/8/1K6 b - - 1 38;c8c6 e3e6 c6e6 h4g5 f6e7 g4e6 e7e6 a3b4;2251;troca igual
+QOjms;8/7p/3R4/1Pp1bk2/4p3/5p1P/5K2/8 w - - 2 44;d6d5 f5f4 b5b6 e4e3 f2g1 e3e2 d5e5 f4e5;2251;troca passado rei txp
+bdszl;5k2/R6p/3p1np1/2p1p3/2B1PnP1/3P1P1P/1r3K2/5R2 w - - 3 30;f2g3 b2g2 g3h4 h7h6 a7f7 f8e8;2252;setima desigual
+4fbNP;8/8/3b4/p7/Pk1p4/2p5/R1K5/8 w - - 2 54;a2a1 b4c4 a1d1 d6f4 d1d3 f4e3;2253;defesa zugzwang txp
+PtDMS;8/8/5b2/2P2k2/5R2/4P3/pr6/2K5 b - - 1 46;f5e6 f4f6 e6f6 c1b2 a2a1r b2a1 f6e5 e3e4;2253;defesa troca desigual
+Vh9b7;8/4n2p/8/3pkp2/R6P/3B1P2/1r3KP1/8 w - - 0 43;f2e3 d5d4 a4d4 f5f4 d4f4 e7d5;2253;mate igual
+RLLcI;1k2r3/1ppNPpp1/p5b1/8/5r1p/8/PP3P2/2R1R1K1 b - - 2 27;b8c8 d7b6 c8b8 c1d1;2254;defesa desigual
+uCRJE;8/2P4k/5b2/pp6/5r1p/2P2NpB/PP2r3/1K3R2 b - - 0 41;g3g2 c7c8q g2f1q h3f1;2255;passado desigual
+lch0c;8/p7/2p4P/1p1k2p1/5rP1/P3N1K1/1PP3P1/8 b - - 0 41;d5e6 e3f5 f4f1 h6h7 f1h1 f5g7 e6f7 g7h5 h1h5 g4h5;2257;troca passado txp
+xDPb7;r5k1/2R3p1/p1b3r1/1pp5/2P5/4P1P1/PB3P2/3R2K1 w - - 0 30;b2a3 c6f3 d1d7 g6h6 d7g7 g8h8 g7h7 h6h7 c7h7 h8h7;2257;desigual
+6oJs9;8/ppp2r2/3k1N1p/3P1R2/P3P3/1P3K2/3b4/8 b - - 4 41;d2g5 f6e8 d6e7 f5f7 e7f7 e8c7;2258;setima igual
+fgmFu;8/6pk/R1b1p2p/2P2p2/2p5/4PPB1/5KPP/1r6 w - - 0 37;a6c6 c4c3 e3e4 g7g5;2261;defesa desigual
+r6onf;8/2nP4/8/P3P1p1/6Pp/3N1k1P/2r5/6K1 b - - 2 57;c2g2 g1f1 g2h2 d3e1 f3e4 d7d8q;2262;passado desigual
+G44x1;5k2/pp3bpp/3R4/3P4/1P1r4/P6P/6PN/6K1 w - - 1 34;h2f3 d4d1 g1f2 f8e7 d6e6 f7e6;2263;presa igual
+oC8iX;8/8/8/8/2bk4/3p1P2/1R2p3/4K3 w - - 11 76;b2b4 d4c3 b4c4 c3c4;2267;troca rei txp
+26A0L;8/7p/2P1n3/6p1/4k1P1/3p4/4pK2/R7 b - - 1 55;e6f4 a1a4 e4e5 a4f4 e5f4 c6c7 e2e1r f2e1;2270;troca passado txp
+LlOkj;2r5/1RPk1p2/2n1p2p/B2pP3/3P3P/6K1/5P2/8 w - - 9 42;a5b6 c8g8 g3h3 d7c8 b7b8 c6b8 c7b8r c8b8;2272;presa igual
+cAwXF;8/3r4/2pnkp2/pp2pNp1/P3P1Pp/1PK2P1P/1P1R4/8 b - - 1 30;d6f5 g4f5 e6e7 d2d7 e7d7 b3b4 a5b4 c3b4;2273;troca setima desigual
+TC8PN;8/p4K1P/6nR/3pPk2/3P1p2/1P6/6r1/8 b - - 0 43;g2c2 h6h5 f5g4 f7g6;2274;desigual
+iEHt3;4r3/p6p/1ppk1pp1/3n4/P3B1PP/1PR2PK1/1r6/3R4 b - - 4 32;d6e5 e4d5 c6d5 c3e3 e5d6 e3e8;2274;espeto desigual
+uJzR2;8/6R1/8/pk1p4/4b3/1PK5/6p1/8 w - - 0 51;g7g5 b5c5 g5g4 d5d4 c3d2 c5b4;2275;zugzwang rei txp
+1hN9p;8/5p2/1pk1p3/pNp1P1pP/Pr1b4/1P6/2K1R3/8 b - - 0 42;c6d5 b5c7 d5c6 c7a6 d4e5 a6b4;2275;presa igual
+1GbcI;5R2/kp6/1p1Np2p/4P3/1P4P1/P7/2r3r1/5K2 b - - 5 34;g2g4 d6b5 a7a6 a3a4 c2c1 f1f2 g4f4 f8f4;2277;igual
+yJanC;3r4/4Rpkp/5Np1/p3P3/1pp2P2/Pn2K2P/1P4P1/8 w - - 0 30;e7c7 c4c3 c7c3 b4c3;2278;igual
+QIkF2;8/6pp/2p1kp2/p3p3/nb1pPP2/3P1KP1/1P2N2P/3R4 w - - 0 29;d1c1 a4b2 c1c6 e6d7 c6a6 b2d3;2281;igual
+fMA9E;6k1/2r4p/4rp2/1p6/3P1N2/p1P2P2/1nPK2PP/4R3 w - - 0 31;e1e6 a3a2 e6e1 b2c4;2281;passado igual
+5LFxN;2R5/5p2/1k2p1p1/6Pp/1bP3rP/5K2/1rNR1P2/8 w - - 11 50;c4c5 b6b7 d2d8 b2c2 c5c6 c2c6;2282;defesa setima desigual
+t3Wai;4n3/p2r3p/1p1Pkpp1/3R4/8/B2K3P/PP3PP1/8 w - - 4 31;d3d4 e8c7 d6c7 d7d5 d4c4 b6b5 c4b3 e6d7;2283;presa igual
+vwZ9U;5k2/1p3pR1/prr4p/3pP3/3Pb3/P1B5/2P4P/2K3R1 w - - 5 31;c1d2 e4g6 g7g6 c6g6;2284;presa desigual
+oqT8S;3k4/3r4/2K1P1pp/1p1N4/1Pp4P/2P5/8/8 b - - 0 42;d7g7 c6d6 d8e8 e6e7;2284;passado rei txp
+sQ853;8/7p/r2B2p1/6R1/2k3P1/1p5P/5PK1/8 w - - 2 41;d6e5 h7h6 g5g6 a6g6;2286;presa desigual
+E0MNN;8/R3bk2/1r5p/5p1P/5N2/p5P1/5PK1/8 b - - 8 46;f7e8 f4d5 b6d6 d5e7 d6d7 a7a3;2288;igual
+pKnTY;8/2r5/p1P2p2/P1k3p1/4B1P1/3PKP2/8/8 b - - 5 44;c5b5 e3d4 c7e7 d4d5;2291;zugzwang rei txp
+BPA5M;8/r4p2/p4K2/Bp2PP2/2p3k1/2P5/8/8 b - - 0 43;g4h5 e5e6 b5b4 a5b4 f7e6 f5e6 a6a5 e6e7 a7e7 b4e7;2294;passado txp
+ePtxR;3r1rk1/pp5p/8/8/PP2pp2/B1P3KP/6P1/R4R2 w - - 0 28;f1f4 d8d3 g3g4 h7h5 g4g5 d3d5;2295;desigual
+KVCjO;8/5k2/R2N2r1/p7/2KP3r/8/8/8 b - - 12 41;f7g7 d6f5 g7f7 a6a7 f7f6 f5h4;2296;setima garfo igual
+fpMd5;8/2p5/5k2/2p5/6KP/5P2/5N2/7r b - - 1 49;h1h2 g4g3 h2f2 g3f2 f6g6 f3f4;2298;defesa troca presa rei txp
+rx5wq;8/8/2pb1k2/pn2R1p1/2PP1p1p/3K1P1P/6P1/8 w - - 1 47;c4b5 d6e5 d4e5 f6e5 b5b6 e5d6 d3c4 d6d7;2302;defesa troca txp
+5FgOw;8/p4p2/1n2pk2/4R1p1/2PPp2r/4P2P/1P1K4/5B2 w - - 5 32;c4c5 b6d7 c5c6 d7e5 d4e5 f6e7;2303;defesa presa igual
+limGu;r7/P2R3p/4N1pk/n7/4P3/5P1P/5KP1/2r5 b - - 2 36;c1c8 g2g4 g6g5 h3h4;2305;desigual
+uoiz1;2r3k1/5pp1/3Pb2p/R1p1p3/2P5/6P1/5KBP/8 b - - 2 42;e6c4 d6d7 c8d8 a5a8 g8f8 a8d8;2305;passado igual
+3tUF8;2RN4/5bk1/p4pp1/4p2p/3r3P/1P2N1P1/P3nPK1/8 b - - 1 40;f7d5 g2f1 e2g3 f2g3;2306;defesa presa rei desigual
+DmTge;2krr3/2p5/p1p4R/Np2P3/5pP1/2P1b3/PP4K1/4R3 w - - 2 26;a5c6 f4f3 g2f3 e3h6;2306;desigual
+vPAK5;5k2/5P2/5K2/4PNpp/5r2/8/8/8 b - - 4 58;g5g4 e5e6 f4f5 f6f5 f8g7 f5f4;2308;zugzwang troca txp
+YPGDJ;6r1/ppp2p2/8/8/1P1PkPr1/4B3/PP4RR/6K1 w - - 9 32;g1f2 g4g2 h2g2 g8g2 f2g2 e4e3 g2g3 f7f5;2310;defesa troca setima desigual
+2OuEX;1r6/7p/4p1p1/2Bn4/2RPp3/8/k4PPP/6K1 w - - 0 34;g2g3 b8b1 g1g2 a2b3 c4b4 d5b4;2311;presa igual
+3N57H;8/7R/4k1p1/1PB1p3/p3K3/P6P/6r1/2b5 b - - 0 40;g2c2 h7e7 e6f6 e7c7;2311;defesa setima igual
+LN5t7;7k/p5p1/1r3b1p/3B4/P1P5/2B2K2/1P6/8 w - - 1 40;c3f6 g7f6 b2b4 b6b4;2312;desigual
+dMNe0;8/5p1k/3p1K1p/1p1PpB2/3bP3/p4r1P/6R1/8 b - - 5 46;h7h8 f6f7 f3f5 e4f5 e5e4 f5f6 a3a2 g2a2;2313;igual
+2KLjJ;7k/3R2p1/7p/ppN5/3Ppr2/PP6/4bPPP/6K1 w - - 1 31;d7a7 e4e3 f2f3 f4d4 a7d7 d4d2;2314;setima igual
+ll8L4;5k2/5p1p/6pP/ppp1P3/4KR2/r4B2/5PP1/8 w - - 0 33;e5e6 a3a4 e4e5 a4f4 e5f4 a5a4;2314;defesa desigual
+RyzJj;8/5pK1/3N3P/6k1/8/5r2/8/8 b - - 1 60;f7f6 h6h7 f3h3 d6f7 g5f4 f7h6;2315;defesa passado txp
+eus7E;1kr2n2/1p4pp/pR6/r2Pp3/4P2P/P1NB2P1/KP6/8 b - - 12 34;c8d8 b2b4 d8c8 b4a5 c8c3 d3a6;2320;presa desigual
+0R7X0;8/2R1N1pk/4pp1p/3p3P/r2P4/6PK/6P1/b7 b - - 0 36;a1d4 c7c8 a4a1 e7g6 a1h1 h3g4 f6f5 g4f3 h1h5 g6f8;2320;igual
+oAhBA;8/4p3/1K1p1p2/3Pk3/PpBr4/1P6/2P5/8 b - - 2 41;f6f5 a4a5 f5f4 a5a6 f4f3 a6a7 d4c4 b3c4;2321;troca passado txp
+jAAOC;1r6/pp2n3/2pR2p1/4k3/4Pn2/7P/P4PP1/3R2K1 w - - 5 25;f2f3 f4d5 d6d7 e5e6 d7e7 d5e7;2323;presa desigual
+MCe7x;5r1k/p5pp/8/2p1pN2/2P1P3/1P2KpP1/P7/R1B2r2 b - - 4 34;g7g6 c1b2 f1e1 a1e1;2323;desigual
+nOZbA;8/p4R2/2p2B1k/2b3p1/1p3PP1/1P1P2K1/P3p3/8 w - - 0 38;f7e7 g5f4 g3f3 c5e7 g4g5 h6g6 f3e2 e7f6 g5f6 g6f6;2325;troca desigual
+gFubK;2k5/1p2R3/p1p1p3/P1PpP3/3P1B1r/2PKP3/5r2/8 w - - 0 38;e7e6 h4h1 c3c4 h1d1 d3c3 d1c1;2325;igual
+axDsy;8/7r/8/8/2P2kP1/7P/B4K2/8 w - - 3 48;f2g2 h7b7 g2f1 b7b2 a2b1 b2b1;2328;setima presa txp
+l3Ib1;7k/3B4/7p/5Kp1/5bP1/2r5/P7/4R3 b - - 1 38;h8g7 e1e7 g7f8 f5f6 c3e3 e7f7;2328;setima igual
+wK4CE;6r1/p7/3Np3/2P3p1/1P2k3/P2r2P1/5RK1/8 b - - 2 36;e4e3 f2f3 e3e2 f3d3 e2d3 c5c6 g8g7 d6b5 a7a6 c6c7;2328;passado igual
+HMj6M;8/5R2/4KP1p/7k/5r2/2b5/5P1P/8 b - - 10 55;f4f6 f7f6 c3f6 e6f6 h5g4 f6g6 h6h5 h2h3;2329;troca desigual
+njP28;5k2/1b3pbp/2p5/n4N2/p7/8/P4PPP/2R3K1 b - - 4 26;g7b2 c1c5 a5b3 a2b3;2329;presa desigual
+3AYxs;8/8/8/3p2R1/1nk5/8/2p5/2K5 w - - 4 89;g5g4 c4c3 g4b4 c3b4 c1c2 b4c4 c2d2 c4d4;2331;defesa zugzwang troca rei txp
+D0SIk;8/5p2/6k1/3PK3/4N2p/5P1P/7r/8 b - - 0 51;h2h3 d5d6 f7f6 e5e6 h3f3 d6d7 f3e3 d7d8q e3e4 e6d5;2331;defesa passado txp
+GgnRj;8/8/pr2b1p1/2ppk2p/2PRp2P/1P2P1P1/P2NKP2/8 w - - 0 32;f2f4 e5f5 d4d5 e6d5;2333;defesa presa rei igual
+HEJyX;8/8/8/p7/Pp5P/2pR4/2Bnr1PK/4k2N w - - 1 51;h1g3 d2f1 g3f1 e2c2;2333;setima desigual
+q69lF;5R2/3P1p2/5b1p/2p4P/1pP2k2/p2B4/2P1KP2/r7 b - - 1 50;f6g5 f8f7 f4g4 f7g7 a3a2 g7g5 h6g5 d7d8q;2333;passado setima igual
+O9BoC;1r3k2/6p1/3P3p/p1P2P1P/8/1r2RBK1/5P2/8 w - - 0 51;e3b3 b8b3 g3f4 b3f3 f4f3 a5a4 f3e4 a4a3 c5c6 f8e8 f5f6 g7f6 c6c7 e8d7 e4f5 a3a2;2334;troca passado desigual
+89jk3;6k1/1pp1rp2/1p1p1n2/6p1/4P1P1/1PN4P/1PP2K2/4R3 w - - 0 23;c3d5 f6d5 e4d5 e7e1 f2e1 g8g7 e1d2 g7f6 d2c3 f6e5;2335;troca igual
+6gbek;8/1p3p2/3pPk1p/1p2b1p1/8/1rP2P1P/1PR1K1P1/4B3 b - - 0 34;f6e6 e2d3 e6d5 c2e2 b5b4 d3c2 b3b2 c2b2;2337;presa rei igual
+DbQDb;4r1k1/p1p2ppp/1bB1b3/3p4/8/6P1/PB3PP1/4R1K1 b - - 0 22;e8e7 b2a3 e6d7 e1e7 d7c6 a3c5;2338;setima presa desigual
+ByxoC;4k3/4P3/p5p1/1p4P1/2pP2pp/1P1p4/P5r1/1B1KR3 w - - 0 37;b3c4 b5c4 d4d5 g2b2 b1d3 c4d3;2338;setima presa desigual
+Gwejl;4r3/2p1P3/2p2p2/1kB2P1p/1P1K3P/8/8/8 b - - 2 40;b5a6 d4c4 a6b7 b4b5 c6b5 c4d5;2339;defesa zugzwang rei txp
+FBtaC;8/1p3K2/r3p3/3pP3/P2Bk3/1PP5/8/8 b - - 3 44;a6c6 b3b4 e4d3 b4b5 c6c3 d4c3 d3c3 a4a5;2339;defesa troca txp
+nUMO8;8/8/4R3/6p1/7n/6pk/8/6K1 w - - 10 53;e6f6 g3g2 f6h6 h3g3 h6h4 g3h4 g1g2 h4g4;2340;defesa zugzwang troca passado txp
+xNjlh;8/ppk3pp/2p3r1/3pPp2/P4P2/1PP1P1bP/3BK1R1/8 b - - 2 32;c7b6 d2e1 g3e1 g2g6 h7g6 e2e1;2340;troca igual
+9qP2L;8/4bkp1/8/1p1p2p1/1P6/2P1R2P/5PPK/8 w - - 0 48;e3e5 e7d6 f2f4 d6e5 f4e5 f7e6 h2g3 e6e5 g3g4 e5e4 g4g5 e4d3 g5g6 d3c3;2340;troca txp
+pYoYu;3k4/6p1/2RPP2p/5p2/prBK3P/6P1/4b3/8 w - - 1 47;d4c3 b4c4 c6c4 e2c4 c3c4 a4a3;2341;troca igual
+Nsch8;8/8/1p5p/6p1/Pkp1PbP1/5P1P/2Rp4/3K4 w - - 4 48;c2d2 f4d2 d1d2 b4a4 d2c3 a4b5;2341;defesa troca txp
+7nxT8;7k/1p5p/pPp5/P1PpK3/3P1p2/4p3/1B5R/5r2 w - - 0 51;h2e2 f4f3 e2e3 f3f2;2341;passado desigual
+nPpZX;8/3R4/3p2kp/6p1/3pr3/8/1P1p2K1/r1B4R w - - 0 37;d7d6 g6f5 c1d2 e4g4 g2f3 a1h1 d6d5 f5e6;2342;defesa rei desigual
+Ro9Q0;8/8/R3p1k1/1p2Kp2/2b2Pp1/6P1/8/8 b - - 7 54;c4d5 a6b6 d5c4 b6b7;2346;zugzwang setima txp
+VdrK8;7k/7p/p5p1/2PPr1P1/BP2r3/4p3/4Rp1P/5R1K w - - 3 38;f1b1 e4b4 b1f1 b4a4 d5d6 a4d4;2346;desigual
+24XKR;r7/pp2kp2/2np3p/1B6/4P3/3P1p1P/PPP5/1K4R1 w - - 2 26;b5c6 f3f2 g1f1 a8g8 c6b5 a7a6;2348;passado desigual
+Eln27;8/pp1R2bk/6pp/1BP2p2/P4B2/1P3nPK/5P1P/1r6 w - - 4 39;g3g4 b1g1 d7g7 h7g7;2349;desigual
+CILPk;8/p4pbk/1p4pp/3RN3/1P3n2/7P/P4PP1/6K1 w - - 1 29;d5b5 f4e2 g1f1 e2c3 b5b6 a7b6;2352;presa igual
+gu70A;rnr5/p6p/2p2kp1/1p6/3P4/4NN2/PPP2RPP/2K5 b - - 0 24;c8f8 f3g5 f6e7 f2f8 e7f8 g5e6 f8e7 e6c7 e7d6 c7a8;2352;presa desigual
+43ntr;r4rk1/p3R3/1p2R1p1/2p3Bp/6n1/2P5/P5PP/6K1 b - - 9 34;f8f7 h2h3 f7e7 e6e7 a8d8 h3g4;2353;setima presa desigual
+niBLg;R7/5pk1/P5pp/4p3/4P3/7P/R5PK/2r3b1 w - - 3 47;h2g3 c1c3 g3g4 h6h5 g4h4 g1h2 a2f2 h2g3;2354;igual
+Yu9In;6R1/r7/8/3r1pk1/4p3/P2pK1Pp/3B1P1P/8 b - - 8 55;g5f6 d2c3 d5e5 g8e8 a7a3 c3e5;2355;igual
+pzljG;8/5p2/4p1p1/3b2Rp/3P1P1P/2R3Pk/r2K4/8 w - - 2 42;c3c2 a2c2 d2c2 f7f6 g5d5 e6d5;2358;troca setima igual
+xVOum;5k2/R4p1p/4P1p1/8/p4PB1/1b5P/6PK/r7 b - - 0 32;h7h5 e6e7 f8e8 g4e2;2358;passado igual
+oMsEH;7k/6p1/p1rB1p2/RPP4p/P7/8/5r2/2K5 b - - 0 42;a6b5 a5a8 h8h7 a4b5 c6c5 d6c5;2360;presa igual
+bG1RU;8/p7/5pp1/4p1k1/7p/4PPB1/P3K1PP/4N1r1 w - - 0 35;e2f2 g1h1 f3f4 g5h5 g3h4 h5h4 f4e5 f6e5;2362;defesa presa desigual
+dSePq;7k/2R5/p6p/P3pr2/4b2P/1BP3K1/8/8 b - - 0 42;h6h5 c7f7 f5f7 b3f7;2362;setima igual
+Tfmvq;8/3kn3/8/R3K3/Pr1N3P/8/8/8 b - - 2 38;b4d4 a5a7 d7d8 a7a8 d8c7 e5d4;2362;setima desigual
+cOmy9;8/7R/4kPn1/3p2K1/2b5/p6P/8/8 w - - 0 50;g5g6 c4d3 g6g7 a3a2;2365;passado txp
+OeH0S;5B2/2Rr2pp/p2Pkp2/1b2p3/4P3/3p1PP1/P2K3P/8 b - - 2 38;d7c7 d6c7 b5d7 f8g7;2369;passado desigual
+WoQvJ;8/8/pp1r1k2/2p2p1p/2NP2p1/PPPK2P1/7P/8 b - - 1 37;f6e6 c4d6 e6d6 d4c5 d6c5 d3e3 c5d5 e3f4;2370;troca txp
+YLlxY;8/7p/2kp1B2/2p5/3P4/1r3P2/p6P/3R3K w - - 0 40;d4c5 b3b1 d1g1 c6c5 f6a1 d6d5;2371;defesa desigual
+eUyZW;4k3/pp6/2p5/3b1p1p/7P/P5B1/1P3Pr1/3R1K2 b - - 1 27;f5f4 d1d5 c6d5 f1g2 f4g3 f2g3;2372;troca presa igual
+znBHe;8/2n1N1p1/p2R1p2/4p1k1/1p4P1/2r2PK1/7P/8 b - - 1 38;b4b3 h2h4 g5h6 g4g5 h6h5 d6d8 c3f3 g3f3;2372;igual
+5wssZ;6k1/1p2Rpp1/1p3nbp/1N6/2B5/1P3PK1/r5PP/8 w - - 0 26;e7b7 f6h5 g3h3 g6f5 g2g4 h5f4 h3g3 g7g5 c4f1 f5d3;2375;desigual
+rWgeb;6k1/5pp1/1P2n3/1r1N3p/1R6/7P/6PK/8 b - - 7 49;b5d5 b6b7 d5d8 b4c4;2376;defesa passado desigual
+E7sHW;8/7r/R7/P4p2/4p3/2P3P1/1P1KRPn1/5k2 w - - 3 44;e2e3 h7d7 d2c2 f1f2 e3e4 f5e4;2381;presa igual
+vZRld;3r4/p7/1p3kpp/3P1p2/4p3/PB3K1P/5P2/3R4 w - - 0 35;f3f4 d8c8 f4g3 c8c3 g3g2 c3b3;2381;garfo desigual
+X9S2h;8/p3n3/1p4k1/2p2p1p/2P4R/3P2KP/P6P/8 w - - 0 39;g3f4 g6h6 f4g3 e7g6 h4f4 g6f4 g3f4 h6g6;2382;defesa troca presa rei txp
+B7gI0;8/5pk1/2K5/PPP5/7p/3N4/8/2r5 b - - 3 55;c1c2 d3f4 c2f2 f4h3;2383;txp
+paRb4;8/8/6k1/P4p2/4b3/2R3K1/1r6/R7 w - - 11 61;c3a3 g6g5 a3f3 f5f4 f3f4 b2g2 g3h3 g5f4 a1f1 e4f3;2384;defesa setima igual
+PzVQP;R7/5pk1/P5pp/1N1n4/7P/2p5/5PPK/r7 w - - 0 37;a6a7 d5b6 b5c3 b6a8;2384;igual
+KLT1J;8/1b3k2/2Np1rp1/2pP4/P7/1P2R3/6K1/8 b - - 7 49;b7c6 d5c6 d6d5 e3f3 f6f3 c6c7;2390;passado desigual
+SrEDX;8/5pN1/8/8/4R3/3K1k1p/7r/8 w - - 2 69;g7f5 h2d2 d3d2 f3e4 f5e3 e4f3;2390;setima desigual
+bTXD6;5r1k/1pr1pp1P/3p2n1/6P1/1P2PP2/p1P4R/P3N3/1K3B2 b - - 0 35;f7f5 h3h6 e7e5 h6g6;2391;presa desigual
+hs2L3;8/8/7p/2p2B2/2Pk2P1/3Prp1P/5K2/8 b - - 1 48;e3d3 f5d3 d4d3 h3h4 d3e4 g4g5 h6g5 h4g5 e4f5 f2f3 f5g5 f3e4;2394;defesa troca txp
+FV8a1;1r6/R7/bP3kp1/P4p1p/3K4/3P2P1/8/8 b - - 4 52;a6b7 a7b7 b8b7 d4c5 b7d7 a5a6;2394;setima desigual
+9Iqnt;8/2k5/P4K2/3P3p/4BP2/8/8/r7 w - - 1 43;f6e7 a1e1 d5d6 c7b6 d6d7 e1e4 e7d6 e4d4;2401;defesa txp
+3iHTv;r7/P1k1b1pp/RR6/4p3/3p4/2p3P1/5P1P/6K1 w - - 0 37;g1f1 a8a7 b6c6 c7d7 c6c3 a7a6;2403;igual
+dDk5l;6k1/1pp2p2/4n3/7R/1rP4p/1P3P2/P1K2P2/8 b - - 1 26;b7b5 c2c3 c7c5 a2a3 b4a4 b3a4;2404;presa desigual
+ya1Wz;8/8/5p2/6bK/6Pp/5k2/7R/8 w - - 5 86;h2h4 f3g2 h4h1 g2h1;2405;zugzwang presa rei txp
+NWEqh;8/6p1/p6p/1P2kP1P/P1r3P1/R4K2/1n6/8 b - - 0 51;c4a4 a3a4 b2a4 b5a6 a4b6 a6a7 b6a8 f3e3;2405;defesa zugzwang passado desigual
+ZA3JV;1N6/p4ppp/b3pk2/8/PPP1p3/3rP1K1/3r2PP/2R4R w - - 7 25;b8a6 d3e3 g3h4 d2g2;2406;setima desigual
+TiPEe;r4bk1/5p2/2p3p1/2PpP2p/1R3P2/3r2P1/1BR2K1P/8 b - - 17 38;a8a5 f2e2 a5c5 c2c5 d3e3 e2e3 f8c5 b4d4;2407;presa rei desigual
+kztns;8/2N5/3r2pp/R4p2/2n1pk2/8/P4PPP/5K2 w - - 1 48;c7d5 f4e5 a5c5 e5d4;2408;defesa rei igual
+Wuwxy;8/r5k1/p1KNPppp/1p6/2p5/2P4P/PP4P1/8 b - - 2 34;f6f5 d6c8 a7a8 c6b7 g7f6 b7a8;2409;presa txp
+AjEOm;1k6/2r4p/p1p2p2/2P3p1/8/5KB1/P1P3PP/8 b - - 1 30;b8c8 g3c7 c8c7 f3g4 c7d7 g4h5 d7e6 h5h6;2410;troca txp
+uk8h5;6k1/pN5p/1bP3p1/5r2/6n1/1P3BP1/P3P3/3R1K2 w - - 0 41;b7d6 g4e3 f1e1 b6a5 d1d2 f5c5;2414;garfo desigual
+lPlsW;8/2rk4/1K5p/p1PB1p2/5Pp1/1P4P1/6P1/8 b - - 5 43;c7c8 d5b7 c8c7 c5c6 d7d6 b6a5;2416;txp
+cP1CL;r1b1R3/3R3k/2p3p1/1p6/6P1/pn2P3/5P1P/6K1 b - - 0 40;h7h6 e8h8 h6g5 d7f7 c8e6 h2h4 g5g4 f7f4;2417;setima desigual
+eJqHy;8/3k4/2p5/p6p/1pKP3P/6b1/PP6/4R3 w - - 0 36;e1e5 g3e5 d4e5 d7e6 c4d4 e6f5 e5e6 f5e6;2419;zugzwang troca txp
+yoCYC;8/8/p6p/3k4/1P1np1PP/1P1K4/2p5/2R5 w - - 0 43;d3c3 d4e2 c3c2 e2c1 c2c1 d5e5 c1d1 e5f4 b4b5 a6b5 g4g5 h6g5;2419;troca garfo txp
+jrqNV;8/8/1p2p3/5nk1/3P1R2/8/4K3/8 w - - 3 48;f4e4 f5g3 e2d3 g3e4 d3e4 g5f6 d4d5 e6e5 d5d6 f6e6 d6d7 e6d7;2420;zugzwang troca garfo txp
+S3tnl;3R4/5p2/2p1bp1p/2P5/1P6/P1kp2P1/5P1P/6K1 w - - 2 32;g1f1 e6d5 b4b5 d3d2 f1e2 c3c2;2420;defesa passado txp
+mqokT;1r6/2k5/2nRpr1p/2pp1p1B/3P1Pp1/2P1K1P1/1R4P1/8 w - - 0 45;b2b8 c5d4 e3d3 c6b8 d6e6 f6e6;2422;presa desigual
+VxOnO;2r3k1/5p1p/5Bp1/PR1P4/8/1p1r4/5KPP/8 b - - 0 34;h7h5 f2e2 d3c3 f6c3;2423;presa rei igual
+UlQWt;8/5k2/5B1K/pp6/2p3P1/Pr1nR3/1P6/8 w - - 2 49;g4g5 d3e5 f6e5 b3e3;2424;igual
+HutiR;8/8/3k2B1/8/1pp3KP/6P1/1B6/7r w - - 0 47;g6e4 h1e1 e4g6 c4c3 b2c3 b4c3;2426;presa desigual
+mR0WT;1kbR4/8/1K6/3N1pp1/6r1/P3P3/8/8 b - - 1 49;g4e4 d5b4 e4e6 b4c6 e6c6 b6c6;2426;igual
+CP3I3;1rB5/2k5/2P1pp1p/KR2p1p1/4P2P/4P1P1/8/8 b - - 0 42;b8b5 a5b5 c7c8 h4g5 h6g5 g3g4 c8c7 b5c5;2427;defesa troca rei txp
+Q0H74;8/2PK3r/5k2/p4P2/1pP5/8/P6N/8 w - - 3 55;d7d8 h7h2 c7c8r h2h8 d8c7 h8c8 c7c8 a5a4 c4c5 b4b3;2429;troca setima txp
+kYFLK;8/8/3P4/p7/2P1b1P1/6kP/5r2/3RK3 b - - 8 41;e4f3 d1d2 f2d2 e1d2 f3c6 g4g5;2429;defesa desigual
+APUIg;8/8/5kpp/8/4KPP1/7P/5N2/7r b - - 4 42;h1h2 e4f3 f6e6 f3g3 h2g2 g3g2;2430;presa rei txp
+jKJfH;8/5pp1/3p4/5P2/2k1pbP1/7R/7P/5K2 w - - 0 46;h3h7 c4d3 h7h3 e4e3;2433;defesa rei txp
+Da9iF;3k4/1p5p/1p1N4/2PP4/PP4P1/7r/4K3/8 b - - 0 72;h3h4 d6b7 d8c7 c5c6 h4g4 b4b5;2433;defesa txp
+ZJ2ZR;8/2rRb3/2P3PK/4pk1P/8/8/8/8 b - - 4 60;e7f8 h6h7 c7c6 d7f7 f5g5 f7f8;2434;defesa setima garfo desigual
+fXfuV;1r2b1r1/8/R5p1/4kp2/p1P5/4P3/PPK2P2/6R1 b - - 0 34;g8g7 f2f4 e5e4 g1g3 g7e7 a6d6 b8d8 d6d8;2434;desigual
+F3PKy;6k1/R1n5/6K1/1p6/p7/8/8/8 b - - 3 45;c7e6 a7a8 e6f8 g6f6 b5b4 f6e7 b4b3 a8f8;2440;txp
+uIwZ1;6k1/8/1pr1p2B/p2pP3/3P2K1/2n1P3/5R2/8 b - - 0 48;a5a4 g4h5 c6c8 h5g6;2440;defesa rei igual
+HwEjz;8/5p2/3N4/2pb4/3p4/k2P4/p4P2/R1K5 w - - 6 49;d6c4 d5c4 d3c4 a3b3 f2f3 f7f6 c1d2 b3b2;2441;zugzwang desigual
+efDpn;2r2r2/p1R1R3/8/5kp1/1P2p1Pp/P4n2/5PK1/B7 b - - 0 40;f5g4 e7e4 g4h5 c7c8 h4h3 g2g3 f8c8 g3f3 c8c1 a1e5;2441;defesa desigual
+3Vr0l;5n2/6p1/3K2kp/4R1p1/8/5P1P/8/8 w - - 0 51;e5e6 f8e6 d6e6 h6h5 e6e5 g5g4 f3g4 h5g4 e5f4 g4h3;2442;zugzwang troca txp
+uxSpy;8/8/2B2k2/3K4/2PP4/8/r7/8 b - - 1 55;a2a3 d5d6 f6f5 c4c5 a3d3 d4d5;2443;defesa txp
+YExJZ;4r3/p4k2/2p2pp1/1p4P1/4NP1P/5K2/PP6/8 b - - 0 30;f6f5 e4d6 f7e7 d6e8 e7e8 b2b4;2444;defesa troca garfo txp
+lVLJa;8/1pk2pN1/p6p/3nr3/8/5P2/PPPR1P1P/6K1 w - - 1 29;c2c4 e5g5 g1f1 d5f6 d2d4 g5g7;2445;garfo presa igual
+dZGYs;8/1p3k2/2b3p1/4P3/p2p1K2/P7/1P2p1PP/3R4 w - - 0 37;d1e1 g6g5 f4g3 d4d3 g3f2 d3d2;2447;passado txp
+OQDUp;8/p2k1nRP/1p6/3p1K2/8/r7/8/8 b - - 8 53;a3f3 f5g4 d7e6 g4f3;2448;rei desigual
+N9qtd;8/8/1pk1P1Rn/p3rP2/2K3PP/P7/8/8 b - - 2 47;b6b5 c4d4 h6g4 g6g4 e5f5 g4e4;2449;defesa presa desigual
+58dW0;8/Pk6/4Kp2/1N3P2/7P/8/8/r7 b - - 2 69;a1a6 b5d6 b7a7 h4h5;2449;defesa txp
+4thn0;8/6R1/4kp2/1PP5/3pPb2/3B2p1/2PrK3/8 w - - 7 51;e2e1 f4g5 d3c4 e6e5 g7g5 f6g5 e1d2 g3g2 b5b6 g2g1q;2450;passado igual
+R5vJR;8/1B5p/2P1pk2/2n2p2/1p3P2/r2RP1K1/6PP/8 w - - 1 34;d3a3 c5e4 g3f3 b4a3 c6c7 e4d6;2450;desigual
+wlEP5;8/1p2kr2/p1p4R/P2pPb2/5P2/4KB2/8/8 b - - 0 38;f7h7 h6h7 f5h7 f3g4 c6c5 f4f5;2452;defesa setima igual
+wyl9Z;8/8/2kp4/p1p5/P1Kp4/1P4r1/2PBR3/8 w - - 11 40;d2e3 g3e3 e2e3 d4e3 c4d3 c5c4 b3c4 c6c5 d3e3 c5c4;2453;troca desigual
+tCS0S;r3r3/1p4B1/p3B1p1/3p2kp/1P3b2/P4P1K/5P2/4R3 b - - 0 31;e8e7 e1g1 f4g3 g1g3 g5f4 g3g6;2454;espeto desigual
+p1XXh;8/6R1/2k1pN2/3p2P1/3P1PP1/b1p1P3/1r6/3K4 w - - 5 63;g7a7 b2d2 d1e1 c3c2 e1d2 c2c1q;2454;passado setima igual
+nrYz3;8/4k3/2P5/p1K3p1/Pp4P1/1P1B4/8/4r3 b - - 2 44;e1c1 c5b6 e7d6 d3c4 c1c4 b3c4;2455;defesa troca txp
+lh0sA;1r6/8/1p3kp1/5b2/4p1P1/1B3R2/PP3P2/6K1 w - - 0 36;f3f4 f6g5 g4f5 g6f5 f4e4 f5e4;2456;presa igual
+cYhte;6k1/p4pp1/1p5p/6bP/2PP2P1/5b1K/P7/4R3 b - - 0 30;g5f6 d4d5 g8f8 h3g3 f3g4 g3g4;2457;presa desigual
+mQXnO;4N3/7k/4K1p1/1p2B1P1/p4P2/P2b4/1Pr5/8 b - - 19 54;c2e2 e6f7 d3c4 f7f8 e2e1 e8f6;2457;defesa rei igual
+IVF16;8/4r3/1p6/4rpk1/3R1N1P/P7/1P5P/5K2 b - - 0 40;g5g4 f4d5 g4h5 d5e7;2460;igual
+FleX6;8/8/3k4/p1p1r3/2B2p2/1P2p2P/2P1K1P1/8 b - - 1 55;e5d5 c4d5 d6d5 g2g3 a5a4 b3a4 f4g3 e2e3 g3g2 e3f2;2463;troca txp
+1u11f;1r2k3/3nP3/3PR2p/1Ppr4/B4p1P/8/5PP1/6K1 b - - 2 44;b8b6 a4c2 d7e5 d6d7 d5d7 e6b6;2463;passado desigual
+RqM7U;5r2/1Pk4R/1nP1p3/4p3/p7/P7/5rPP/2R3K1 b - - 1 32;f2f7 c1f1 f7h7 f1f8;2465;desigual
+Jsofs;5r2/p7/1p2kb2/4p2p/PPp1N3/2BbPK1P/3P4/6R1 w - - 10 36;g1g6 e6e7 g6f6 d3e4;2465;rei desigual
+j4WCF;1R6/P5pk/7p/4N1p1/3Pn3/4P3/2r2rPP/R5K1 w - - 3 41;e5g4 f2g2 g1f1 g2g4 b8h8 h7g6 h8f8 c2h2;2467;setima garfo desigual
+U9wOK;8/3R4/1p6/2p3P1/2p1k2P/3n3K/PP6/8 w - - 3 44;b2b3 c4c3 d7f7 c3c2 f7f1 d3f2 f1f2 c2c1q;2467;passado txp
+Y0H6z;6k1/5pp1/7p/1R6/p2PNP2/P5PK/2r5/5n2 w - - 4 33;b5a5 f7f5 a5f5 c2h2 h3g4 f1e3 g4f3 e3f5;2467;setima garfo igual
+Uk49L;5r2/1R3p2/1p3k1p/3pR3/1P2b2P/7P/5P2/6K1 w - - 3 38;e5h5 f8g8 g1f1 e4g2 f1e2 g8e8 e2d2 f6g6 h5h6 g6h6;2470;presa igual
+waQTp;1k1r1r2/p1R4p/Bp4p1/b2Pp3/P7/4P1p1/1P2K3/2R5 b - - 0 30;f8f2 e2d3 e5e4 d3d4 f2d2 d4e4;2471;rei desigual
+duJd3;8/8/2p5/p7/2P5/1k1K4/1bR5/8 w - - 2 58;c4c5 a5a4 c2h2 a4a3 h2h7 b2c3;2473;defesa txp
+TA1Yj;8/5p2/8/6P1/1kb5/p3R3/1p6/1K6 b - - 5 55;c4e6 e3e6 f7e6 b1c2;2474;troca txp
+AeKFa;8/1p6/1B4p1/Pk5p/r6P/4K1P1/5P2/8 b - - 13 54;a4a5 b6a5 b5a5 f2f4 a5b5 g3g4 b5c5 f4f5;2477;troca txp
+mJyxa;8/8/6R1/5p1p/2k1nP2/5K2/8/8 w - - 2 55;g6g5 e4g5 f4g5 c4d5 f3f4 d5e6 g5g6 h5h4 g6g7 e6f7 g7g8r f7g8;2477;troca txp
+YLody;8/8/1p2p1p1/p1pk2Pp/3bRP1P/1P1K4/P7/8 w - - 2 41;a2a3 a5a4 f4f5 e6f5 e4e8 a4b3;2481;txp
+FHq8u;1r6/6k1/4p3/4p1PB/4P2P/5P1K/8/8 w - - 1 57;h3g4 b8h8 g5g6 g7h6 f3f4 e5f4;2482;zugzwang txp
+LX6IK;8/6p1/2bB2kp/2P5/6P1/R5KP/5R2/3r2r1 w - - 13 43;g3f4 d1d4 f4e3 d4d6 c5d6 g1g3 e3f4 g3a3;2482;espeto desigual
+eL19n;8/1p1n4/4kp2/2Ppp3/KP3Pp1/5nP1/4R2B/8 b - - 5 41;f3h2 e2h2 e5f4 g3f4 e6f5 h2h7 d7f8 h7b7;2483;setima espeto desigual
+jN5jk;8/7p/6pb/8/4k3/7P/3pK1P1/3R4 w - - 2 41;d1d2 h6d2 e2d2 e4f4 d2e1 f4g3 e1f1 g3h2 f1f2 g6g5 h3h4 g5g4;2486;defesa zugzwang troca txp
+0el5f;8/rB6/P1Pk4/1P2p3/7p/5P2/K7/8 b - - 0 49;h4h3 b5b6 h3h2 c6c7;2486;passado txp
+OA8Vy;8/3rb3/3Nk1pp/2P2p2/1P3KPP/8/8/3R4 b - - 0 43;e7d6 d1d6 d7d6 g4f5 g6f5 c5d6;2489;troca desigual
+x2OXd;5R2/ppb1k3/2p2N2/4p1Pp/2P3b1/1P2r3/PB5K/8 w - - 3 33;f6g4 e5e4 h2g2 e3g3;2489;desigual
+t8oFo;4k3/6p1/3P1p2/4n2p/1R1pP3/6P1/3K4/8 w - - 1 42;b4d4 e5f3 d2d3 f3d4 d3d4 g7g5 e4e5 h5h4 g3h4 g5h4;2492;troca txp
+vtz6w;2r5/3k1p1p/p2p2p1/1p1P4/N1R2P2/P5PP/1P4K1/8 b - - 0 33;b5c4 a4b6 d7d8 b6c8 d8c8 a3a4;2494;defesa troca garfo txp
+1eCYZ;8/1R6/1p6/8/1kn5/8/1pK5/8 w - - 2 62;c2b1 b4c3 b7c7 c3b3 c7c4 b3c4 b1b2 c4b4;2496;defesa troca rei txp
+uJmXT;r3k2r/1p3ppp/1pp5/4P3/8/1Pn3P1/P4PKP/R1B1R3 b kq - 2 19;a8a2 c1b2 a2b2 a1a8 e8e7 a8h8;2497;espeto desigual
+qE6T4;8/4B3/r1p4R/3p1k2/3P4/4PK2/5P2/5r2 b - - 2 44;a6a2 e7h4 a2f2 h4f2;2497;igual
+KtzlG;8/3k4/3P2p1/p1K1N1p1/r5P1/P7/8/8 b - - 6 51;d7d8 e5c4 a4c4 c5c4;2499;troca txp
+Vzvkv;6R1/5p2/p1r4p/1p3bpk/2p5/P1B2P2/1PP3P1/6K1 b - - 0 32;f5c2 g2g4 h5h4 g1g2 c6e6 c3d4 e6e2 d4f2 e2f2 g2f2;2500;igual
+QrNAB;8/8/8/3P4/pK3krP/P7/8/7B w - - 0 51;b4a4 g4g1 d5d6 g1h1 d6d7 h1d1 d7d8q d1d8;2501;presa txp
+LmArk;8/3R1p2/r3pBk1/ppp1P3/5K2/8/P5P1/8 w - - 0 31;d7d6 a6d6 e5d6 g6f6 f4e4 c5c4;2501;defesa troca desigual
+SsK3Q;8/8/4p1p1/4Bp2/5P2/r2k3P/5KP1/8 b - - 5 45;a3c3 e5c3 d3c3 f2g3 c3d4 g3h4 d4d3 h4g5 d3e3 h3h4;2501;defesa troca txp
+vBu7I;8/8/8/4k1p1/r2N1pP1/2pK3P/8/5R2 w - - 1 47;d3c3 a4d4 f1a1 f4f3 a1f1 d4a4 c3b3 a4f4;2501;desigual
+N8nRC;8/pp6/4kp2/bP6/P4pP1/1KpR1P1p/5R1P/4r3 w - - 3 46;b3c2 a5b6 c2b3 b6f2;2504;presa igual
+mmVhV;6K1/pp1r3P/2p5/4Bk2/8/6P1/PP6/8 b - - 2 43;d7h7 g8h7 f5e5 h7h6 e5f5 h6h5;2504;defesa troca rei txp
+99LIp;8/3k4/3P2p1/p1P2p2/P1KNr3/7P/8/8 b - - 0 43;f5f4 c4d5 e4e3 c5c6 d7e8 d4e6;2504;txp
+PYxgf;1r4k1/p2R1ppp/b3p3/1p6/8/6P1/P3PPBP/6K1 b - - 2 19;b8c8 d7d6 b5b4 d6a6;2506;presa igual
+Ndmy1;8/7B/p4r2/1p2K1k1/4P3/8/6PP/8 b - - 0 43;a6a5 h2h4 g5h6 e5f6 h6h7 f6e5 b5b4 e5d4;2506;defesa troca txp
+h7BhO;8/6p1/5k1p/3r4/1p1NRP2/1PbK4/P1P2P2/8 w - - 9 50;d3c4 d5d4 e4d4 c3d4 c4d4 h6h5;2510;defesa troca igual
+NAEHm;8/8/8/5p2/4kN1K/2r4N/8/8 w - - 2 65;h4g5 c3f3 g5f6 f3f4;2511;zugzwang desigual
+0QZR9;3r1k2/p5p1/1p1PB2p/2p1p3/2P5/1Pr5/P2R2PP/4K3 b - - 1 35;g7g5 d2f2 f8g7 e1d2 d8d6 e6d5 c3c4 b3c4;2512;presa igual
+CIVlv;8/1RR5/p2k1r2/8/1PP5/3rn3/1P4P1/6K1 w - - 5 46;b7b6 d6c7 b6f6 d3d1 g1f2 d1f1 f2g3 f1f6;2512;espeto desigual
+pploX;8/5k2/1p3P2/p3P1Kp/P2N4/1P6/8/5r2 b - - 4 50;f1e1 e5e6 f7f8 f6f7 e1e6 d4e6;2513;passado txp
+Q7Ftr;8/8/8/4B2p/p3p2P/Pb4R1/1Prk4/5K2 w - - 4 60;e5c3 c2c3 b2c3 e4e3 g3g2 d2d1 g2b2 e3e2 b2e2 b3c4 f1f2 c4e2;2514;passado igual
+BfLwQ;5n2/p3p3/3kP2K/5P2/3b4/8/P7/3R4 b - - 5 44;d6e5 h6g7 f8e6 f5e6;2516;presa rei desigual
+kTue4;3n4/4R3/1p3k1p/pP6/3P1p1P/2P2K2/8/8 w - - 1 45;e7h7 d8f7 c3c4 f6g6 c4c5 g6h7;2518;presa txp
+1pdz9;r7/6pp/2p2k2/p4P2/Pp1Pn2P/1B6/1P6/4R1K1 b - - 0 34;f6f5 e1f1 f5g4 b3d1 g4h4 f1f4 h4g5 f4e4;2518;garfo igual
+uUm1J;5k2/p5p1/2rb4/7p/1Pp1bP2/4B2P/P2P1P1K/2R1R3 w - - 0 29;e3a7 d6f4 h2g1 c6g6 g1f1 e4d3 e1e2 f4d2;2518;desigual
+14A8U;8/6p1/2R5/r3KBkp/4P1p1/8/8/8 w - - 4 54;e5e6 g7g6 f5g4 h5g4;2519;presa desigual
+Bg4J0;6r1/pP2k3/4Pp2/3p3p/P1p2P1p/2B3r1/4K1B1/6R1 b - - 0 36;g8b8 g2d5 g3g1 c3b4 e7d8 b4d6 b8b7 d5b7;2519;presa desigual
+ITTqa;8/1p3pp1/p1b5/P3P2p/1P1Pkp1P/3R4/5P2/4K3 w - - 4 34;e1e2 c6b5 f2f3 e4d5 e2d2 b5d3 d2d3 g7g6;2521;defesa zugzwang troca txp
+amHIj;8/7p/1R4b1/2p3k1/2P5/P1Pn4/3K4/8 w - - 0 49;b6g6 g5g6 d2d3 g6f5 d3e3 f5e5;2521;defesa troca rei txp
+7w6nA;8/1K4R1/7p/5n2/4k3/8/6PP/8 w - - 1 53;g7g3 f5g3 h2g3 e4e3 b7c6 e3f2 g3g4 f2g2;2522;troca txp
+qFt1M;8/8/1pPk4/p1r5/P2K1p2/2P2B2/6P1/8 b - - 2 46;c5c6 f3c6 d6c6 c3c4 c6d6 d4e4;2522;troca txp
+34mWr;2k1r3/3n3R/p2p4/1p1Pp3/2p5/2P1BP2/PP2K3/8 b - - 2 45;d7c5 e3c5 d6c5 e2e3;2527;defesa igual
+N4WUO;3r2k1/1p3ppp/p7/3p4/3N4/5P2/PP2R1PP/3n2K1 b - - 1 23;d8c8 g1f1 g8f8 f1e1 c8c4 d4b3 d1b2 e2b2;2530;presa rei igual
+MIksm;2r5/8/5k2/2p5/1pP3bN/1P6/4p1Pp/4K2R w - - 0 46;h1h2 c8a8 h4f3 g4f3 g2f3 a8a1 e1e2 a1a2 e2e3 a2h2;2532;setima espeto igual
+3fwuV;1k6/1p1r2p1/P4bp1/1R6/1B1pp2r/2p4P/2P2PP1/R5K1 b - - 2 31;d4d3 b4d6 d7d6 a6b7 h4h8 a1a8 b8c7 a8h8 d6d8 h8d8;2532;passado espeto desigual
+Aq7mc;8/8/6p1/p7/P3b3/1P1pk3/8/3K2R1 w - - 4 49;g1g3 e4f3 g3f3 e3f3 d1d2 f3e4 b3b4 a5b4 a4a5 e4d5 a5a6 d5c6 a6a7 c6b7 a7a8r b7a8;2533;troca txp
+TA6Iz;4k3/8/3p3n/3PpK2/1R2P3/8/5pr1/5R2 w - - 4 38;f5f6 h6g8 f6e6 g2g6 e6f5 g8e7;2534;mate igual
+NpwFW;r7/2p3p1/P1Pk1b1p/5RpP/1pBp3r/1P6/2K2R2/8 b - - 7 43;h4h5 f2e2 d6c6 c4d5 c6b6 d5a8;2540;espeto desigual
+KEhF7;2k5/2p2ppp/p1N5/2RR4/4r3/KP6/P1b3rP/8 b - - 2 32;c8b7 d5d8 b7b6 c5c3;2540;desigual
+4XtNI;6k1/2R3p1/1p3p1p/1r1p4/pBbK1PP1/P6P/8/8 b - - 0 36;g8h7 c7c4 d5c4 d4c4 b5b4 c4b4 h7g6 b4a4;2541;troca presa igual
+pQQSW;8/5k2/1pp2B1P/1p2P1K1/pP6/P1Pr4/8/8 b - - 0 42;d3g3 g5f5 g3f3 f5g4 f3f6 e5f6;2541;defesa troca rei txp
+TSLXn;8/8/3kp2p/1P4b1/2p1r3/2P2R2/2Kp4/3R4 w - - 1 43;d1d2 g5d2 c2d2 h6h5 f3f7 d6c5;2542;igual
+jtjbN;8/8/PkpK4/1pN5/1P1P4/1P6/r7/8 b - - 0 52;a2a1 c5d7 b6a6 d6c6 a6a7 d4d5 a1a6 c6c7;2542;defesa txp
+kqkhB;8/5pr1/1p5p/4k1p1/1P3pB1/K3p3/P5PP/3R4 w - - 0 35;d1d7 f7f5 d7g7 f5g4 a3b3 f4f3 g2f3 g4f3 g7e7 e5d4;2546;defesa desigual
+o6MTm;5k2/8/4PK2/8/1pp5/rPp5/2Rb4/1R6 b - - 1 46;c4b3 c2d2 c3d2 b1h1 f8g8 h1g1;2550;igual
+xqDGd;6k1/p4p1p/4p3/4P3/6PN/P1nK4/P1r5/R7 b - - 3 30;c2a2 a1a2 c3a2 d3c2 f7f6 c2b2 f6e5 b2a2;2551;presa igual
+u24Te;3R4/p7/1p6/1P2p2p/4k1bK/P7/8/8 w - - 0 62;d8e8 e4f4 e8f8 g4f5 f8a8 e5e4 a3a4 e4e3;2552;defesa txp
+HtNhx;r7/3P4/6R1/1B3p2/P3pk1p/6p1/6K1/8 w - - 1 62;g6e6 h4h3 g2h3 f4f3 b5e2 f3f2 e6e8 g3g2 h3h4 g2g1q;2553;passado desigual
+QZ9em;8/8/4R1p1/1p3p2/PP5n/4p3/5k2/1K6 b - - 0 37;h4g2 a4b5 f5f4 b5b6 e3e2 e6e2 f2e2 b6b7 f4f3 b7b8q;2554;passado txp
+d322H;8/6p1/3k1n1p/1p3p2/3K1P1R/6P1/7P/8 w - - 4 47;h2h3 h6h5 g3g4 g7g6;2557;defesa zugzwang txp
+3cCUi;8/8/8/4B1k1/1P2P1bp/5p1r/2P5/5BK1 b - - 3 47;h3g3 g1h2 g3g2 f1g2 f3g2 h2g2;2558;defesa presa rei igual
+bngCq;8/8/7b/1p6/8/2k5/3pK3/3R4 w - - 0 71;d1b1 c3c2 b1a1 h6g7 a1a2 g7b2 a2b2 c2b2;2558;defesa troca rei txp
+G4r8y;7r/K7/PPk5/8/8/3B4/8/8 b - - 0 68;h8d8 d3e4 c6d6 a7b7;2558;defesa txp
+SYzXA;8/8/p2k2p1/Pp1r1n1p/1P1pRK2/3R3P/5P2/8 w - - 0 32;f4g5 f5g3 g5f4 g3e4 f4e4 d5e5 e4d4 e5d5 d4e4 d5d3 e4d3 d6e5;2559;defesa troca igual
+AnJo8;8/4k3/1N6/2PPp3/3r4/5K2/8/8 b - - 5 54;e7f6 c5c6 d4d3 f3e2;2559;defesa txp
+oal7u;4k3/2r5/6K1/3p3p/3B1P2/4P1P1/8/8 b - - 2 40;h5h4 g3h4 c7c1 d4f6 c1g1 f6g5;2559;defesa txp
+10LeW;3r4/pp6/5k1p/3B4/1P4bP/2r3P1/P2R1K2/3R4 w - - 0 32;d1f1 g4f3 d2d3 c3d3;2561;desigual
+eNeJF;3b4/3P4/5kp1/2P2p2/2B1pK2/1P4P1/1r6/3R4 w - - 13 46;c5c6 g6g5 f4e3 d8b6 d1d4 f6e5 d7d8q f5f4 g3f4 g5f4;2562;mate igual
+WuAQ3;8/8/1k6/7R/pp1p1P2/2p5/bPK4P/5B2 w - - 2 46;f4f5 b4b3 c2d1 a4a3;2562;desigual
+vJuVQ;8/8/2p5/2Pn4/1P5p/3k1p1P/3BpP2/1R4K1 w - - 0 46;d2e3 d5e3 b1b3 d3c4 b3e3 c4b4;2565;desigual
+HLs5i;7k/p3r3/1pp2r1p/4p1pB/2P1K3/2P2PB1/P4P1P/R7 w - - 4 27;g3e5 h8h7 a1e1 f6f4 e4d3 f4f5;2566;desigual
+ocWgt;7r/pp6/1rn4p/6p1/3p4/3R1RP1/1k4BK/8 b - - 5 40;h8d8 f3f2 b2a1 g2e4 b6b2 d3a3 b2a2 f2a2;2569;mate desigual
+MYXRF;6r1/8/4k3/1p2Bp2/4bK2/P5P1/1P2R3/8 w - - 6 43;e2e4 g8g4 f4f3 f5e4;2570;desigual
+DHEmJ;8/8/5R2/4k3/4p1P1/3p1B2/6PK/4r3 w - - 1 53;f6f5 e5d4 f3e4 e1e4;2571;defesa presa rei desigual
+Eciji;8/8/2p2k2/1p3rp1/p4n2/R3KR2/PP3P2/8 w - - 0 47;b2b3 f4g2 e3e4 f5f3 e4f3 g2e1 f3e4 e1c2 b3a4 c2a3;2572;presa igual
+zZQL8;2r1r3/6p1/p1Np1p1p/1p1P2k1/6P1/3P1K1P/P1R5/8 b - - 2 32;e8e5 h3h4 g5h4 c2h2 h4g5 h2h5 g5g6 h5e5 d6e5 c6e7 g6f7 e7c8;2572;garfo espeto igual
+dhPLM;K7/8/P1kP4/1rP2p1p/5B1P/6P1/8/8 w - - 1 71;a6a7 b5b7 f4g5 b7g7 d6d7 g7d7 a8b8 d7b7 b8c8 b7a7;2572;txp
+NPjb0;4r3/8/1pp4K/4P1p1/1P1k2P1/P6P/8/2B5 b - - 0 41;e8e5 c1b2 d4e4 b2e5 e4e5 a3a4;2574;defesa troca espeto txp
+OJO5z;8/b4pkp/2R5/4p3/1rN5/6P1/2r2P1P/5RK1 w - - 3 35;c6c7 a7b8 c7c8 c2c4 c8c4 b4c4;2574;desigual
+ghEZ6;8/4k2p/8/r3NKP1/7P/P7/8/8 w - - 1 52;h4h5 e7d6 g5g6 a5e5 f5f6 e5h5 g6g7 h5h6 f6f7 h6g6;2575;espeto txp
+pcFiI;8/7k/pR6/1p3p2/1P3P2/P1PK2Pp/6r1/1N6 w - - 1 39;b1d2 g2g3 d3c2 h3h2;2577;passado desigual
+FTl5e;4r3/p4ppp/3B1k2/8/1p6/3r1K2/PP3PPP/R6R w - - 3 24;f3f4 g7g5 f4g4 h7h5 g4h5 e8h8 h5g4 h8h4;2578;mate desigual
+oFA7o;6r1/Np1k4/3P4/p1P5/P3pp2/1P6/3R3P/7K w - - 0 49;d2d4 f4f3 a7b5 e4e3 b5c3 e3e2 c3e2 f3e2 d4e4 g8e8 e4e2 e8e2;2580;passado setima desigual
+gylQz;r7/1Rpr1kpp/2n5/3P4/8/5PBP/3R2K1/8 b - - 6 41;a8a7 d2c2 c6d4 b7a7 d4c2 d5d6 f7e6 d6c7;2581;passado setima desigual
+rPRXX;8/8/R3pk2/1P6/P2r1P1p/4n1PK/7P/8 w - - 0 45;h3h4 d4d8 g3g4 e3f1 g4g5 f6f5 a6e6 f5e6;2582;defesa desigual
+dC9hq;3k4/2R5/2p2N2/3bK3/3P4/4p3/5rP1/8 w - - 8 46;f6d5 e3e2 e5d6 e2e1q c7d7 d8e8 d7e7 e1e7;2582;passado desigual
+Fg4Zf;8/8/p3p3/PP3p1k/3Br2P/2P2KP1/8/8 b - - 0 46;a6b5 a5a6 e4g4 a6a7 g4g8 f3f4;2582;passado txp
+qn8Tf;7r/pp3pk1/2b4r/3pP1p1/7P/3B2P1/PPP5/R3R1K1 w - - 0 25;h4g5 h6h2 e1e2 h2h1 g1f2 h1a1;2588;setima espeto desigual
+0NCs6;5nk1/5R2/pp2r1P1/2pK3P/8/8/8/8 b - - 3 44;a6a5 f7f8 g8f8 d5e6 f8g7 e6f5 a5a4 f5g5;2589;defesa troca desigual
+dQPF0;4b3/1p2k3/4pp1p/N2p4/1R5P/8/4BK2/7r b - - 2 37;e8c6 e2f1 c6d7 f2g2 h1f1 g2f1;2590;presa desigual
+91BqO;8/2R2pp1/P7/1K6/7p/6k1/b7/8 b - - 1 43;h4h3 c7c3 g3h4 b5c5 h3h2 c3c1;2590;defesa txp
+mwtei;8/8/3B1p2/2Pp4/4r3/4R3/3k2K1/8 b - - 0 51;e4e3 d6f4 d5d4 g2f2 d2d3 f4e3 d4e3 f2e1 f6f5 c5c6 f5f4 c6c7;2593;troca passado txp
+8ggIq;7k/1R4p1/p7/3p4/PP2n1p1/8/8/2K5 w - - 0 34;b7d7 g4g3 d7d5 g3g2 d5d1 e4g3 c1b1 g3f1;2593;defesa passado txp
+Gh7R2;5k2/p1p4p/3b2P1/2pp2B1/4r3/2P3R1/r5PP/5RK1 b - - 0 35;f8g7 g5h6 g7g8 g6g7 a2a1 f1a1;2596;passado desigual
+2QBTN;r7/6p1/Nk6/p1p4P/1pB2K2/6P1/P4P2/8 b - - 0 47;a8a6 c4a6 b6a6 f4e3;2599;defesa troca txp
+bB1sv;8/p5pp/bp3k2/3p4/3R4/P5PB/1Pr2r1P/4R1K1 b - - 3 28;f2h2 e1e6 f6f7 d4f4 f7g8 e6e8;2600;mate desigual
+DfkXw;1r6/1N6/1NP1p1k1/4P3/4np2/P2p4/R4PP1/4K3 w - - 4 43;b6d7 b8h8 d7f8 g6g7 f8e6 g7g8 f2f3 h8h1;2602;defesa mate desigual
+rAb77;5r2/pp3p2/3P4/2P3p1/1Pk5/P5B1/5KP1/8 b - - 0 36;c4b3 b4b5 b3a4 d6d7 a4b5 g3c7;2602;defesa passado txp
+punJc;8/8/1pRp4/pP4k1/P3p1b1/5p2/5K1P/8 w - - 2 61;c6d6 g5f4 d6d4 g4e6 h2h4 e6f7;2603;defesa zugzwang txp
+o6WVz;8/1R5p/p1p2pk1/3p4/p1bB1P1P/2P2KP1/4r3/8 b - - 3 36;a4a3 g3g4 h7h5 f4f5 g6h6 g4g5 f6g5 d4g7;2604;igual
+rqPJv;2r3k1/p3Bp1p/6p1/3P4/r7/6PP/P4P2/3R2K1 b - - 1 27;a4c4 d5d6 c4c1 d1f1 c1f1 g1f1 c8c1 f1e2;2605;igual
+4KJ7i;4r3/p7/2kPrn2/2p4p/2R1Npp1/5P2/P5PP/4RK2 b - - 0 31;g4f3 c4c5 c6d7 c5c7 d7d8 e1b1;2605;defesa setima desigual
+pxGyx;6k1/2p3p1/2P2np1/R2P1p2/2P5/1P2r1PP/6K1/8 b - - 0 37;e3b3 a5a8 g8f7 d5d6 c7d6 c6c7;2605;passado desigual
+QIWWB;8/8/4ppk1/3pn2R/6PP/6K1/8/8 w - - 2 52;g3f4 e5f7 h5d5 e6d5;2607;zugzwang txp
+fNBQt;8/1pp5/1p5k/6pp/1P1nB3/2r5/5P1P/3R3K b - - 1 46;d4c2 d1d7 g5g4 f2f4 g4f3 h2h4 f3f2 d7h7;2609;mate setima igual
+2oyf1;6k1/7p/1P3p2/p2bp3/3p3P/PN6/2r2P2/KR6 b - - 2 32;d5b3 b1g1 g8f7 b6b7;2609;passado desigual
+1T7dC;8/8/1kP5/1P4P1/5r2/3p4/3N1P2/4K3 b - - 3 50;b6b5 c6c7 f4f8 d2e4 b5b6 g5g6;2609;passado txp
+8aIN1;6k1/5p2/1p1R2p1/1p1PN1K1/2b1p1P1/7P/8/5r2 b - - 5 42;e4e3 g5h6 g8f8 d6d8 f8e7 e5c6 e7f6 d8d6;2613;mate igual
+hXO1m;8/5p1k/B7/P1pP3p/4P2P/1N3prK/5b2/1R6 w - - 1 34;h3h2 g3g2 h2h1 g2g4 a6f1 g4h4 f1h3 h4h3;2613;mate setima desigual
+6bSFg;8/p7/1pb1Pkpp/5n2/2r2PK1/B7/1P1R3P/4R3 w - - 1 41;e6e7 c4f4 g4f4 g6g5 f4g4 h6h5 g4h5 c6f3;2614;mate desigual
+VYoM0;8/2r5/P1B5/1Pk1p3/K1p1Pp2/2P2Pp1/6P1/8 b - - 12 56;c7a7 c6b7 c5b6 a4b4 a7b7 a6b7;2616;troca passado txp
+lQz3i;8/pp4kp/4p3/2Pr2P1/1P1p2K1/P2N4/8/8 b - - 0 37;g7g6 d3f4 g6f7 f4d5 e6d5 g4f3;2618;defesa troca garfo txp
+WLbBw;8/1RP5/5b2/1B3k2/8/2r2p2/6K1/8 w - - 0 59;g2f1 c3c1 f1f2 f5f4 c7c8q f6h4;2620;mate igual
+PNSr3;2k5/1R6/2P1pK2/4Np2/5P2/6P1/rp1r4/8 b - - 3 40;d2d1 e5g6 d1c1 g6e7 c8d8 f6f7 c1c6 e7c6;2621;igual
+TtbLB;8/1p2R3/p1b5/2P2kpp/1P1Kp3/6P1/8/8 w - - 0 53;e7e5 f5f6 g3g4 h5g4 e5e4 c6e4;2623;defesa zugzwang txp
+NxRZr;1R3N2/1PR5/5r1p/3p2pk/3P1p2/1r2PK2/6PP/8 w - - 0 44;b8e8 f4e3 f3e2 f6f2 e2d1 b3b1 c7c1 f2d2 d1e1 b1c1;2623;mate setima desigual
+hm41f;8/pp4k1/5R2/2p2KB1/1nPpp3/1P1r2P1/8/8 b - - 5 43;e4e3 g5h6 g7h7 f6f7 h7h6 g3g4 e3e2 g4g5 h6h5 f7h7;2623;mate setima igual
+t5dqe;8/pBP3kp/6p1/8/2P5/3b3P/P1p3P1/2R2rK1 w - - 1 27;g1h2 f1c1 c7c8q c1f1 c8d7 g7h6 d7d4 c2c1q;2624;passado igual
+DIKOX;8/3R4/pp3p2/1k3P2/3nnP1P/8/6K1/8 b - - 2 50;d4f5 d7d5 b5c4 d5f5 a6a5 g2f3;2626;garfo desigual
+bbcze;6k1/1p3r1p/p2p2p1/2PPp3/1P6/3nP1N1/P1R3KP/8 b - - 0 30;d3b4 c2d2 d6c5 a2a3 b4d5 d2d5;2627;presa igual
+NyboR;3R4/6pp/p7/Pb6/4kP2/3p3P/4p3/4K3 w - - 0 58;f4f5 e4e3 d8d5 b5c6 d5e5 c6e4 e5e4 e3e4;2627;defesa troca rei txp
+nHA6f;8/1kp4R/2r5/8/PK6/5PP1/2p1n2P/2R5 w - - 3 40;c1e1 c6b6 b4c4 b6b1 c4d3 e2d4;2629;igual
+FaOyE;3r4/8/p4pkp/1N5P/r2p2P1/2p3K1/P1R5/8 b - - 0 46;g6g5 c2f2 d8d5 b5d6 f6f5 f2f5 d5f5 d6e4;2631;mate igual
+AIJgU;8/6pR/5k2/5B1P/2pbP3/6r1/8/4K3 w - - 1 62;h5h6 c4c3 h7g7 c3c2 e1d2 g3c3;2632;defesa passado igual
+xpssO;8/5p2/8/1R6/P2Pk3/5r2/KP6/4n3 b - - 0 46;f3d3 b5e5 e4d4 e5e1 f7f5 e1f1;2633;espeto desigual
+69d7c;8/1pB4p/p1pp2p1/5p1k/P1P2P2/1B3P2/2P1K3/3r4 b - - 4 36;d1d4 c2c3 d4f4 c4c5 d6c5 c7f4;2635;desigual
+axpOm;3r4/3P1p2/2B1k1p1/6Kp/7P/5PP1/8/8 b - - 3 68;d8d7 c6d7 e6d7 g5f6 d7e8 f3f4 e8f8 f4f5 g6f5 f6f5;2636;troca txp
+7o588;8/pp3p2/2k5/P1r1PbPp/7P/8/1PRR4/1K6 w - - 7 37;b2b4 c5c2 b4b5 c6c5 d2c2 c5d5 b1b2 f5c2 b2c2 d5e5;2636;troca setima igual
+cW3Eb;3r1r2/p2kR3/1p5p/1PpN2p1/P1P5/3p2P1/1b4PP/3R3K b - - 5 37;d7d6 d1e1 b2e5 e7e5 f8f1 e1f1 d6e5 d5e7;2636;defesa desigual
+ERznH;8/1r5b/3Np2k/2p1P3/6R1/Pp4R1/1P5r/2K5 b - - 12 41;b7b8 g4h4 h2h4 d6f7 h6h5 g3g5;2638;mate desigual
+97yZi;8/r7/2n5/3pBR2/3P4/2K5/4k3/8 b - - 0 80;c6e5 f5e5 e2f3 e5d5 a7a3 c3c4;2639;defesa desigual
+Jz0Sg;8/8/4k2p/3p2p1/3P2P1/3N1K2/8/4B2r b - - 2 55;h6h5 f3g2 h1e1 d3e1 h5g4 g2f2 e6f5 f2e3;2640;defesa presa rei desigual
+4G81d;8/1p2r2b/pP1p3k/2pP1pR1/2P2P1P/4pK2/1P2N3/8 b - - 1 47;e7e4 b2b3 h7g6 e2g3 e3e2 g3e2;2641;igual
+8jGNA;8/pp4p1/2p1kp2/2R3p1/PB1r4/5K1P/5PP1/8 w - - 0 42;b4c3 d4f4 f3e3 b7b6 c5c6 e6d7 c6b6 a7b6;2642;presa desigual
+5lxg0;3rR3/p2P1k2/1p3b2/1P3BpK/P4p1p/5P2/8/8 b - - 13 46;h4h3 f5e6 f7g7 e6h3;2642;igual
+hbyAV;r2r4/pp5R/2n1p1kR/6p1/3Ppp2/8/PP2NPP1/2K5 b - - 1 22;g6f5 e2g3 f4g3 h7f7 f5g4 f2f3 e4f3 g2f3;2644;mate setima desigual
+ZQhCF;3r2k1/5ppp/2b5/8/2B1P3/Ppp2P2/2P3PP/R5K1 w - - 0 25;c2b3 c3c2 c4e2 d8d2 g1f1 c6b5;2644;passado setima igual
+ZiMYL;8/7p/p5p1/1kp5/N2p4/1Pp1p2P/P1P1RrP1/3K4 w - - 0 38;e2f2 e3f2 d1e2 d4d3 e2f2 b5b4 a4c3 b4c3;2645;troca passado desigual
+oTZhX;1b4k1/p5pp/1PP1p3/3b4/5p2/3rB3/P2N1PPP/2R3K1 b - - 0 26;f4e3 c6c7 b8c7 b6c7 d5b7 d2f3 e3f2 g1f2;2646;passado presa desigual
+lr54i;8/8/3Rbk2/6p1/5p2/3K1P1p/8/8 w - - 0 61;d3e2 h3h2 d6d1 g5g4 e2f2 e6d5 d1h1 d5f3 h1h2 g4g3 f2f3 g3h2;2649;troca passado garfo txp
+q8KMu;4r3/p6p/1pp2r2/2b3Pk/8/3P2Pb/PPP4P/R1BR3K w - - 0 26;g5f6 e8e2 g3g4 h5g6 d3d4 c5d4 d1g1 h3g2 g1g2 e2e1 g2g1 e1g1;2649;defesa mate setima desigual
+mUrAu;6k1/6p1/6p1/2nPp1Pp/npP1P2b/1p1B3P/4K3/2B2R2 w - - 0 36;d5d6 a4c3 e2f3 g8f7;2649;defesa desigual
+IufwU;7R/5ppp/8/p1kp4/1bb2P2/2N3P1/2K4P/8 w - - 12 46;h8h7 c5d4 f4f5 c4d3;2650;rei igual
+YBXJM;2k2r2/1p5p/3PP3/7N/1P4K1/4b3/8/8 b - - 0 41;b7b5 e6e7 f8g8 g4f5 c8d7 h5f6 d7d6 f6g8 d6d7 g8f6 d7e7 f6d5 e7d7 d5e3;2651;defesa passado garfo desigual
+EBIcE;8/6kp/4P3/8/p1nN4/6P1/1p2RK1P/1r6 w - - 0 44;d4f5 g7f6 e6e7 b1f1 f2f1 b2b1q f1g2 c4d2;2652;defesa passado garfo igual
+KLxkl;8/p5R1/2p2p2/8/2PPk3/1P2P1n1/P1N4r/3K4 w - - 1 32;g7e7 e4d3 e7g7 g3f5 c2b4 d3c3;2652;defesa rei igual
+BR5E0;3r1k2/8/2p1KP1p/1p3Np1/1P6/P5P1/7P/8 b - - 6 43;h6h5 f5e7 d8e8 h2h3 g5g4 h3h4 e8d8 e7g6;2654;zugzwang txp
+s0FIS;8/8/4kb1R/2p5/pp2K3/8/1P6/8 w - - 0 48;e4d3 a4a3 b2a3 b4a3 h6h2 e6d5;2654;defesa txp
+HPiPl;8/8/5RP1/1Pk5/8/p2Bp3/6r1/4K3 w - - 2 48;b5b6 a3a2 f6f5 c5b4 f5b5 b4a4 b5b1 g2g1 e1e2 g1b1;2657;defesa passado espeto desigual
+4zU07;8/p4K2/k4BP1/1b1p4/3P4/1p6/7r/4R3 b - - 0 47;b3b2 g6g7 h2e2 g7g8q e2e1 g8c8;2658;passado igual
+sEIOX;8/2P3pk/3P3p/1R4bP/P7/1Pr2p2/8/1K6 b - - 1 47;g7g6 b5b7 h7g8 d6d7;2660;passado setima desigual
+PEeZD;3r4/7k/PP6/2b5/8/5K1p/R2B1r1P/1R6 w - - 5 39;f3g3 d8g8 d2g5 f2a2;2661;setima desigual
+OlyWt;8/8/3r4/p6P/P2k1PR1/1p6/1P3p2/1K3B2 w - - 0 42;g4g2 d6e6 b1c1 e6e1 c1d2 e1f1 d2e2 f1b1 g2f2 b1b2 e2f3 b2f2 f3f2 b3b2;2662;troca passado setima garfo desigual
+zubE7;8/p7/1p1k3p/1R2n1p1/8/1Br1P1P1/P4K1P/8 b - - 5 30;c3d3 f2e2 g5g4 b3g8 d3c3 b5d5 d6c6 d5e5;2662;igual
+eORM6;4r1k1/6p1/2R2n2/2pp4/P2p1P1p/1P1P1K2/2PB4/8 w - - 0 40;c6c5 h4h3 f3g3 e8e3 d2e3 d4e3;2667;igual
+DlEsd;8/1p6/p2k2p1/Rb2p3/3P2K1/P7/8/8 w - - 0 40;d4e5 d6e6 g4h4 b7b6 a5b5 a6b5;2668;defesa troca presa txp
+h5RL5;3r4/1p6/3Pn3/pP1kP2P/P2p1PB1/3K4/8/2R5 w - - 7 40;c1c4 e6f4 d3d2 d5c4 e5e6 f4d5 e6e7 d5e7 d6e7 d8e8 h5h6 e8e7;2668;igual
+Ljk96;8/8/4p3/8/b2P1P2/2K1P3/r1B2k2/2R5 b - - 8 63;a4c2 c1c2 a2c2 c3c2 f2e3 f4f5 e6f5 d4d5 f5f4 c2d1 f4f3 d1e1 e3f4 d5d6 f4g3 e1f1;2669;defesa troca desigual
+FWoYC;4k3/1R6/p7/5P2/1P2K2p/P2n2p1/8/8 w - - 0 49;e4f3 d3e1 f3e2 h4h3 b7h7 h3h2;2669;passado txp
+UhYUK;1R6/5Npk/4p3/p6p/3pP2P/P1n2KP1/2r5/8 b - - 5 39;d4d3 f7g5 h7h6 b8h8 h6g6 h8e8;2670;igual
+JDzUw;8/p6p/PpN3p1/4R3/5k2/1bP5/1P1r2PP/6K1 w - - 1 35;e5b5 b3d5 b5d5 d2d5;2671;igual
+sbQ1w;1r4k1/3R1p1p/4p1p1/4P3/2n1BP2/6P1/1r5P/2K3R1 w - - 0 33;d7c7 b2a2 c7c4 a2a1 c1c2 a1g1;2673;setima espeto desigual
+ZiGIE;8/p1rR1pkp/1pP3p1/2pBb3/7P/3P2P1/P4P2/6K1 b - - 7 28;g7f6 d3d4 c5d4 f2f4 e5f4 g3f4 c7d7 c6d7;2674;passado presa igual
+gfAku;4k3/6R1/pr2ppPp/2r5/7P/PP3Pn1/1K6/3R4 b - - 1 35;b6c6 g7g8 e8e7 g8d8 c5d5 d1d5 e6d5 g6g7;2674;passado desigual
+AO3go;2r5/1R4pp/3Bk3/4P3/2p3P1/1p6/6P1/6K1 w - - 0 30;b7g7 c4c3 g7b7 c3c2 d6a3 c8a8 a3b2 a8a2 b7b3 a2b2;2679;passado setima desigual
+lm0zd;6R1/2pkb3/1p1p4/1P1Pp3/2P1P1Kp/6p1/8/8 b - - 19 56;e7f6 g4f5 d7e7 g8g6 f6h8 g6g4 g3g2 g4g2;2681;zugzwang txp
+SXi45;6k1/3R3p/2P1n3/1K1nP1p1/8/8/8/8 b - - 1 54;d5c7 b5b6 g5g4 d7c7 e6c7 b6c7 g4g3 e5e6;2682;defesa troca setima rei desigual
+0rTy0;7b/8/8/1RP5/p1k5/3p1PP1/5K2/8 w - - 1 47;b5a5 h8d4 f2f1 c4b3 a5b5 b3c2;2685;defesa txp
+kbDK4;8/pRr5/PbP5/1K1B1k2/4p2p/7P/8/8 b - - 1 47;f5e5 d5e4 e5e4 b7b6 e4d5 b6b7 d5d6 b7c7 d6c7 b5c5;2686;defesa troca setima igual
+5CMN4;4R3/3r2pb/3r1k1p/p1p2p1P/2Bp2P1/PP3P2/3R1K2/8 b - - 5 37;d7e7 g4g5 h6g5 e8f8 f6e5 d2e2 e5f4 e2e7;2688;setima espeto desigual
+WxbG4;2r5/5kp1/7p/p3R3/P4P2/2pp3P/5KP1/N7 w - - 0 38;f2e3 c8d8 e5b5 d3d2;2688;passado desigual
+Uz98R;8/3R4/1p1p1k1r/1PpPpP2/P1P1B3/4KP2/r7/8 b - - 2 49;a2a4 d7d6 f6g7 d6h6 g7h6 d5d6 a4c4 f3f4;2688;igual
+6iR6r;5k2/1R4p1/3K2P1/5B2/4Pr2/4n3/8/8 b - - 0 53;e3f5 d6d7 f4e4 b7b8 e4e8 b8e8;2689;defesa mate desigual
+ePMh1;5k2/5p1p/6p1/3RP1K1/2prB3/4bP1P/1P6/8 w - - 7 37;g5f6 h7h6 f3f4 e3f2 e5e6 d4d5;2694;igual
+Xy0SU;8/1p6/p7/4rk2/1P4p1/P7/4NKP1/8 b - - 1 37;e5e6 e2d4 f5f6 d4e6 f6e6 f2g3 e6f5 g3h4 f5f4 a3a4;2699;defesa troca garfo txp
+AZwAX;2r5/8/2p2k2/1p4p1/pP2N3/P3KP2/8/8 b - - 0 38;f6f5 e4d6 f5e5 d6c8 c6c5 c8a7 c5b4 a7c6 e5d5 c6b4;2700;garfo txp
+YfhB5;8/8/1kpR4/p5P1/Pr1p2B1/5P2/K1n5/8 b - - 4 45;b4a4 a2b3 b6c5 d6f6 a4b4 b3c2;2700;defesa rei igual
+nxyvr;1r6/7P/8/Rn2kp2/4p3/p1p1P1P1/5PK1/8 b - - 0 45;c3c2 a5b5 b8b5 h7h8q e5d5 h8g8 d5c5 g8c8 c5b4 c8c2;2701;passado espeto desigual
+0YvYB;8/4kP2/p4r2/2p3pB/2P5/PK5P/8/8 b - - 1 43;f6f7 h5f7 e7f7 b3a4 f7g6 a4a5 g6h5 a5b6 h5h4 b6c5;2702;troca txp
+zlxPL;4r2R/6P1/p4n2/5p2/1P4k1/P7/6P1/6K1 b - - 2 37;e8g8 h8g8 f6g8 a3a4 g4f4 a4a5 f4e5 b4b5;2703;desigual
+0mGPY;2r3k1/1p5p/3R2pP/1P6/5Pb1/1K2P3/2r5/5B1R w - - 0 36;d6d4 g4e6 b3a4 b7b6;2704;defesa desigual
+Gw9SI;8/4R1p1/8/7k/3N1p2/K7/P3pr2/8 w - - 0 38;e7e2 f2e2 d4e2 f4f3 e2g3 h5h4;2704;setima desigual
+w7R3i;7r/4b1p1/p1Rpk3/4p3/4B1p1/6P1/Pr3P2/3R2K1 b - - 2 27;b2a2 e4d5 e6d7 d1b1;2705;defesa garfo desigual
+5wCKU;8/8/8/8/RP3p2/6p1/2Pnk3/6K1 w - - 1 50;g1g2 d2f1 a4a3 f1e3 g2h3 g3g2;2705;passado txp
+W78Cn;8/6k1/3RP1p1/3p4/2pP3p/1pP1b3/1K6/8 w - - 1 48;d6d7 g7f6 e6e7 f6f7 d7d5 e3f4 d5d8 f7e7;2705;defesa rei txp
+KVUOU;7k/8/1p3P1p/3B1K1P/2P5/p4P2/4r3/8 b - - 1 40;e2f2 f5e6 f2e2 d5e4 e2e4 f3e4 a3a2 f6f7 h8g7 e6e7;2706;defesa troca passado txp
+pSrA3;3r4/1B3k2/pP3P1p/2P1P1p1/1P1pK1P1/8/8/3b4 b - - 1 50;d1g4 c5c6 d8b8 e4d4;2706;desigual
+lRByB;2r5/1RP5/8/nPk5/8/6KP/5P2/8 w - - 0 58;b7a7 c5b5 h3h4 b5b6 a7a5 b6a5 h4h5 a5b6 h5h6 b6c7;2707;presa rei desigual
+rm2Jt;7r/4R3/2p2Bp1/3k1p2/2pP3P/P1n2K2/8/8 b - - 1 42;h8f8 e7e5 d5d4 f6g7 f8g8 e5e7 d4c5 g7c3;2708;setima espeto igual
+cKZUw;8/5pkp/8/6p1/4B1P1/p3P2P/1p2KP2/rR6 w - - 2 46;e2d2 a3a2 b1b2 a1f1 b2a2 f1f2 d2e1 f2a2;2711;passado setima espeto desigual
+5oq8S;5B2/5n1p/P2Pk1p1/8/KN6/1r6/8/8 b - - 2 57;b3b1 d6d7 b1a1 b4a2 a1a2 f8a3 e6d7 a6a7;2711;defesa passado igual
+bMoqZ;5n2/8/6p1/4Kp1p/5Pk1/8/8/2R5 b - - 1 49;f8h7 c1g1 g4f3 g1g6 h7f8 g6g8 f8d7 e5f5;2714;espeto txp
+vHL4z;8/6k1/2p5/1p4p1/1RnPP3/6KB/rPP5/8 w - - 1 43;b2b3 c4a3 d4d5 c6c5 e4e5 c5b4;2715;presa igual
+3aNot;8/8/5k2/6p1/6P1/5Br1/4K1P1/8 b - - 9 45;f6e5 e2e3 e5d6 e3d4 d6e6 d4e4;2717;defesa zugzwang rei txp
+8Gx2w;8/8/8/8/pp1kpRp1/6Pp/1P2bP1P/2K5 w - - 8 54;c1c2 b4b3 c2d2 a4a3 b2a3 e2d3 f4f8 b3b2;2717;txp
+3pfAU;8/6K1/pkp1B2p/1p2pP2/4P3/PP6/r7/8 b - - 0 41;h6h5 f5f6 a2d2 f6f7 d2d8 g7f6;2717;passado txp
+baXNI;8/1p1r3p/8/6p1/P4kp1/7P/3NKP2/3R4 w - - 0 42;d2f1 d7d1 e2d1 g4h3 d1e2 g5g4 f1g3 h3h2 a4a5 h7h6;2718;defesa zugzwang passado desigual
+CAe0p;8/6PR/4N3/7p/7b/5k2/6r1/6K1 w - - 3 48;g1f1 g2d2 e6g5 h4g5 f1e1 d2c2 g7g8q c2c1;2719;mate setima igual
+gn0C2;8/8/8/2p1kp2/4pN1R/7P/PPP2r2/2K5 w - - 3 35;a2a4 f2f4 h4f4 e5f4 a4a5 f4g3;2719;troca desigual
+7E9PP;8/1p3p2/p7/2p5/P3k3/1P4PP/4r1N1/6K1 b - - 1 51;e4d3 g2f4 d3e3 f4e2 e3e2 a4a5;2719;defesa troca garfo txp
+qrCqL;7R/1r1k4/3b4/P1PP4/3K2pp/8/8/8 b - - 0 59;d6e7 c5c6 d7c7 h8h7 b7b4 d4e5;2719;defesa setima garfo desigual
+kdrbV;2R5/8/8/p7/3npp2/1k3p2/3K1P2/8 b - - 1 58;d4c2 c8c3 b3b4 d2c2;2719;txp
+R4jmc;8/8/2p1bpk1/2p1p3/1pP1R1pK/1P1P2P1/P7/8 w - - 1 44;e4g4 e6g4 h4g4 f6f5 g4h4 g6f6;2721;defesa troca txp
+2whFu;8/1R6/5kp1/BPb2p1p/7P/6P1/1r4K1/8 w - - 3 43;g2h3 f6e6 a5b6 b2b5 b6c5 b5b7;2722;igual
+ndcJH;8/p3R3/8/P1p2P2/3k2P1/2nP3P/5r2/7K w - - 1 37;e7a7 d4e3 a7e7 e3f3 f5f6 c3e2 e7e2 f2e2;2723;defesa setima rei desigual
+1RsRr;8/1K3B2/1pP2kPp/8/1p5P/8/2r5/8 b - - 1 44;b4b3 h4h5 b3b2 f7a2 f6e7 g6g7 c2g2 c6c7 g2g7 c7c8q;2724;passado txp
+PZsWo;5R2/5p1k/3p1Ppp/2pPp1P1/1rP1Pn1P/7b/3N3N/6K1 b - - 5 36;h6g5 f8f7 h7g8 f7g7 g8f8 h2f3 f4h5 g7g6;2726;setima desigual
+p31Ky;3r4/3r4/4kp2/1B4pp/8/6PP/3R1K2/8 w - - 0 42;d2d7 d8d7 b5d7 e6d7 g3g4 h5g4 h3g4 d7d6 f2e2 d6e6;2727;defesa zugzwang troca desigual
+YbcZs;3r2k1/8/3N3b/4P2R/4K2p/8/8/8 b - - 4 63;g8h7 d6f5 h7g6 h5h6;2727;igual
+Ftwkd;8/p4ppp/8/3bR3/2pr4/4NkPP/5P2/6K1 b - - 2 33;c4c3 e3c2 d4d1 c2e1 d1e1 e5e1 c3c2 e1e3;2728;mate igual
+cO5dS;8/8/1N6/3p3r/3p1R2/2k5/4KP2/8 w - - 9 64;b6d7 d4d3 e2e3 h5h3 f2f3 h3h2 f4a4 h2e2 e3f4 d3d2;2728;passado setima desigual
+waTzU;5k2/2p2p2/1p1r4/pP1P4/Pb2K1R1/4B3/5P2/8 b - - 2 45;d6g6 g4g6 f7g6 e3f4 b4c5 e4f3 f8e7 f4c7;2728;igual
+c4049;5k2/p7/3NP1pp/4K3/PrP5/8/5P2/8 b - - 2 39;f8e7 d6c8 e7d8 e6e7 d8d7 c4c5;2730;defesa passado txp
+5hwLB;6k1/5p1p/6p1/8/4PB2/6NP/rr3bP1/3R3K b - - 1 27;g6g5 d1d8 g8g7 g3h5 g7h6 d8d6 f7f6 d6f6 h6h5 g2g4 h5h4 f6h6;2733;mate desigual
+H5yTc;2R5/7P/8/3k2p1/3b1p2/5P2/2p2PK1/2r5 b - - 0 53;d4h8 c8d8 d5e5 d8h8 c1g1 g2g1 c2c1q g1g2;2733;garfo desigual
+WSxYd;8/1k6/5P2/1p1N4/3p2P1/bP6/Prp5/K3R3 w - - 0 34;f6f7 d4d3 f7f8q b2b1 e1b1 a3f8 a1b2 f8a3;2736;igual
+NQ9yb;8/1r4pp/4p3/2Ppk3/3Rn3/1N6/1PK3PP/8 b - - 0 30;b7b3 d4e4 d5e4 c2b3 e5d5 c5c6 d5c6 b3c4;2738;defesa troca desigual
+dcWKH;8/8/1pR5/pK3k2/P6P/5p2/8/6b1 w - - 0 52;h4h5 g1c5 c6c7 f5e6;2739;defesa txp
+hTqYX;3K4/8/1PkB2p1/2P4p/2r4P/6P1/8/8 b - - 10 62;c4g4 d6f4 g6g5 h4g5 h5h4 b6b7 c6b7 d8d7 h4h3 c5c6;2746;passado txp
+R5Z5F;3N4/1R6/1K1k4/8/pr6/8/8/8 w - - 6 64;b6a7 b4b7 d8b7 d6d5 b7a5 a4a3 a5b3 a3a2 a7b6 d5c4;2747;passado desigual
+wJ4zE;8/p1k5/6R1/P6P/1pb1r3/2K3P1/4p3/4B3 w - - 0 52;c3d2 e4d4 d2e3 b4b3 e3d4 b3b2;2750;passado igual
+W4tON;8/8/8/1pp2p1R/p2nk1P1/7P/1P3P2/1K6 w - - 1 47;h5f5 d4f5 g4f5 e4f5 b1c2 f5f4;2751;defesa troca txp
+G70L9;8/8/p1r1k2p/5pp1/2n1P3/5PB1/P1R1K2P/8 w - - 0 42;e2d3 c4e5 g3e5 f5e4 d3e4 c6c2;2751;setima igual
+fKHeh;1r6/k4p1p/6p1/1p1K4/B1p5/5P2/4R1PP/8 w - - 0 37;a4d1 a7b6 d5d4 b8d8 d4c3 d8d1;2754;espeto desigual
+Aorgv;1rR5/3B1p1p/3kp1pP/6P1/1p3P2/1R6/r5K1/8 w - - 10 42;g2f3 b8c8 d7c8 a2a3 b3e3 d6c7 c8a6 a3a6;2757;presa desigual
+4fSSV;8/2p4p/1pN2p2/4r3/1P2P1k1/P3K3/8/8 b - - 1 39;h7h5 c6e5 f6e5 a3a4 h5h4 a4a5 h4h3 e3f2 h3h2 f2g2;2757;troca txp
+A5VzF;2k5/5R2/1b6/3Kp3/5p2/8/8/8 b - - 13 69;b6c7 d5c6 c7d8 f7f8 e5e4 f8f4 d8e7 f4g4 c8d8 g4g8 e7f8 g8f8;2758;zugzwang txp
+zVrOV;6k1/4R3/4pRp1/p2p4/4bPPK/1P6/P5r1/6n1 b - - 8 38;g1e2 e7f7 g6g5 h4g5 e4g6 g5g6;2758;setima desigual
+NwRUS;8/8/3k4/3P4/pp4p1/7P/1r6/2NR3K w - - 0 45;h3g4 b2b1 h1g2 b4b3 d1h1 b3b2;2758;passado desigual
+upuLt;8/R7/5p1P/1P6/3k2n1/5p2/1r6/4KB2 w - - 0 48;h6h7 g4e3 a7d7 d4e4;2762;defesa igual
+nWQhu;4k3/6B1/5RK1/5p1P/4b1p1/p3P1P1/2r5/8 b - - 1 42;c2c6 f6c6 e4c6 h5h6 c6e4 g6f6;2762;igual
+8Z8Ib;4r3/8/1K1kP3/8/P7/1B6/8/8 w - - 1 63;a4a5 e8b8 b6a7 b8b3 a5a6 d6c5 e6e7 b3e3 e7e8r e3e8;2764;espeto txp
+p6kde;8/1pk1r1p1/2p4n/p5R1/P1P2bBP/1P6/5PK1/3R4 w - - 5 39;d1d7 e7d7 g4d7 f4g5 h4g5 c7d7 g5h6 g7h6 g2f3 d7e6 f3g4 e6e5 c4c5 e5e4;2765;defesa zugzwang troca desigual
+IFBpK;8/2kb2R1/1p1r4/p1p1K3/P1P3B1/1P6/8/8 b - - 0 61;d6d4 g4d7 d4d7 e5f6 c7d6 g7d7 d6d7 f6f7;2765;defesa zugzwang troca setima igual
+muYAC;8/6kp/B7/2pPp1p1/P1P5/3K4/1r5r/3R1R2 w - - 0 34;a6b5 b2e2 d3c3 e5e4;2766;defesa setima desigual
+5ISpm;8/R7/6pk/1P6/1bp4p/3p1K1P/8/8 w - - 1 45;b5b6 c4c3 b6b7 d3d2 b7b8q d2d1q f3e4 d1b1 e4e5 b1f5;2766;passado txp
+xLT6z;4k3/8/4NR2/2P1P1P1/2p5/4n3/6r1/3K4 w - - 3 54;d1c1 c4c3 e6g7 e8d8 f6f8 d8c7;2767;defesa igual
+9nbiB;8/p1p5/4pNP1/4P3/5k1K/1r6/8/8 b - - 2 49;b3g3 f6h5 f4f5 h4g3 f5g6 g3g4;2769;defesa garfo txp
+48hV6;8/1p2k1pp/p3b3/P1r2p2/1RB3P1/2K1P2P/5P2/8 b - - 0 34;c5c4 b4c4 e6c4 c3c4 f5g4 h3g4 e7d6 e3e4;2770;defesa troca desigual
+NVMgj;8/8/8/6p1/2R2bP1/1p2p3/1k2K3/8 w - - 2 50;e2d3 b2a2 c4c6 b3b2 c6a6 a2b1;2770;passado rei txp
+kL6Se;8/8/3p4/2b5/p1P5/6R1/1k2K3/8 w - - 2 54;e2d3 a4a3 g3g8 b2b3 g8b8 c5b4;2771;defesa txp
+hlnkK;8/8/8/7k/6p1/r1p4p/5N2/2R2K2 w - - 0 64;f1g1 g4g3 f2h3 h5g4 h3f2 g3f2 g1f2 g4f4 f2e2 f4e4 c1c2 e4d4;2772;defesa passado presa desigual
+4NhWm;7k/1R4p1/8/6Pp/rp2p2P/2p5/P2n1P2/BK5R w - - 2 41;b1c2 a4a2 c2d1 h8h7 a1c3 b4c3;2773;setima presa desigual
+Rq23V;8/8/6k1/6p1/6K1/1p1p4/1Pb2R2/8 w - - 2 47;f2g2 c2d1 g4g3 g6f5 g3f2 f5f4;2773;defesa txp
+vrMJV;3r2k1/1p3p1p/1p1r2p1/1R6/1R6/2N1n1P1/PP4PP/6K1 w - - 5 30;b5b6 d6d2 b4e4 d8d3 e4e3 d3e3;2776;setima desigual
+T8EQs;8/8/2R5/5k2/1P3ppB/4P2p/r6K/8 w - - 1 49;h2g1 h3h2 g1h1 g4g3 c6f6 f5g4 h4g3 f4g3;2777;passado presa desigual
+iC9dW;5r2/6kp/3R2p1/2p1R1N1/2P2pbP/rP6/6P1/5K2 b - - 0 35;a3b3 e5e7 g7g8 g5h7 b3b1 f1f2 f8a8 d6g6 g8h8 g6g4 a8a2 e7e2;2780;setima garfo desigual
+Flq1g;8/R7/1Bp1p2k/2PpP2p/7b/3BPp1p/r6P/4K3 w - - 0 43;e1d1 a2a7 b6a7 h6g5 d3b5 h4g3;2780;desigual
+qBdCn;8/7p/3Pk3/1p2BpP1/5P2/KPP5/2r5/8 b - - 0 44;c2d2 a3b4 d2d5 b4a5 e6d7 a5b6;2786;rei txp
+v0Fkf;8/8/3b3R/3k1P2/5B2/5K2/5P1p/7r b - - 1 50;d6f4 f3f4 d5c5 f4g3 h1a1 g3h2;2788;zugzwang rei desigual
+aOZ56;3r4/8/2pPk1pp/p1B1p3/Pp2P3/1P5P/4KPP1/8 b - - 6 35;d8d6 c5d6 e6d6 h3h4 d6d7 e2d3 d7e6 d3c4;2788;troca txp
+A6bl2;8/8/5K1P/3r2N1/1kp3P1/8/8/8 b - - 1 65;d5d2 h6h7 d2h2 f6g7 c4c3 g5f3 c3c2 f3e1;2789;passado txp
+8fAqB;8/p7/1b6/3pk1p1/P3p1Pp/1PP4P/5R2/6K1 w - - 0 41;g1f1 b6f2 f1f2 d5d4 c3d4 e5d4 a4a5 d4d3 f2e1 a7a6;2791;defesa zugzwang troca txp
+zzPjR;4k3/4R3/1n1P2pN/1r1p2p1/3P4/7P/1p4PK/8 b - - 2 55;e8d8 h6f7 d8c8 d6d7 b6d7 f7d6 c8b8 e7e8 b8a7 d6b5;2791;passado garfo igual
+4EO5I;8/8/2b5/5pk1/P2R4/4K1p1/8/8 w - - 0 63;a4a5 f5f4 e3e2 f4f3 e2e3 f3f2 d4d1 c6g2 e3e2 g5g4;2792;defesa passado txp
+8zJSM;8/8/2P1k3/pBr1P1pp/P2K4/7P/6P1/8 b - - 1 39;c5d5 d4c4 d5d1 c4c5 d1c1 c5b6 e6e5 b6a5;2802;defesa rei txp
+UjNk2;4k3/8/1r2P1K1/6B1/1p3p2/1B2b3/8/8 b - - 6 51;e3d2 g6g7 b6a6 b3c2 a6a7 g7g8;2803;defesa rei igual
+8g0DY;3r4/4b2p/6p1/1PP1k3/2P1p3/pK2B3/R5PP/8 w - - 1 34;a2d2 d8d2 e3d2 e7c5 d2a5 e5d6;2804;defesa setima igual
+5jaCz;8/P7/r1N1pk2/3p4/1p1P4/8/1PK5/8 b - - 4 56;e6e5 d4e5 f6e6 c2d3 b4b3 d3d4 a6c6 a7a8q;2804;passado txp
+Z6seb;1k2r3/ppp4p/6p1/5p2/8/3p1PPB/1Rn2K1P/7R w - - 0 25;h1d1 e8e2 f2g1 c2d4 d1d3 e2b2;2806;setima desigual
+8Ekqx;8/5pk1/4p1pp/R2pP3/P1p5/2n2PP1/6PK/8 w - - 0 49;a5a7 d5d4 a4a5 c3b5 a7b7 d4d3 b7b5 d3d2 b5b1 c4c3;2807;passado txp
+t2VxA;8/2R3p1/3r1pkp/8/4BK2/8/8/8 b - - 2 40;g6h5 c7c1 f6f5 e4f5 d6d4 f5e4 g7g5 f4f3 g5g4 f3f4 d4e4 f4e4;2807;desigual
+0W0ME;6k1/5pp1/8/p1P2pP1/Pp1RbB1p/8/1P1K3P/4r3 b - - 4 42;e1b1 d4e4 f5e4 c5c6 b4b3 d2c3 e4e3 f4e3;2809;igual
+gVr28;2R5/p4p1k/1bPK1P1p/7P/4P3/8/8/6r1 b - - 6 46;g1g5 e4e5 g5h5 c6c7 b6c7 c8c7;2811;passado setima desigual
+kz5qM;8/8/4r1p1/P2k4/1P1Bp1P1/4P1K1/8/8 b - - 4 42;g6g5 b4b5 e6e8 d4a7 d5c4 b5b6;2812;txp
+5FPFQ;8/8/1p6/p7/P1p3R1/2k2B2/1r6/4K3 w - - 8 59;g4g2 b2g2 f3g2 c3c2 e1e2 c4c3;2813;setima desigual
+J48W5;8/R5p1/5k2/P6p/4p3/2n3PK/5P1P/4n3 w - - 0 38;a5a6 g7g5 a7h7 c3d1;2817;desigual
+mY5gQ;3N4/3k4/7p/6p1/PPK1n1P1/4p3/5p1P/5R2 w - - 0 58;f1d1 d7e8 c4d3 e4c3 d1f1 e3e2 f1f2 e2e1q;2818;defesa passado desigual
+Mh1Lr;7r/rp2n1pp/3R1p2/3Rp3/2k5/1P6/2P2PPP/1K6 b - - 0 23;c4b4 d6b6 b4a3 d5d2 e7d5 d2d5;2818;desigual
+lQ1pF;8/8/p5R1/P1p2p1p/1kNb1P1P/3P2PK/4r3/8 w - - 1 48;g6a6 d4g1 a6b6 b4c3 b6b2 e2b2 c4b2 c3b2 h3g2 c5c4 d3c4 g1c5;2819;defesa setima igual
+PvmUm;8/6R1/1p3p1r/3b3P/P2p2P1/4p1k1/8/5RK1 w - - 2 35;g7d7 d5f3 d7d4 f6f5;2820;igual
+Dm2DK;1r3bk1/8/p3Nppp/1N2p3/4P3/7P/1P2BPP1/2K5 w - - 0 31;b5a3 f8a3 b2a3 g8f7 e6c5 b8c8 c1b2 c8c5;2821;desigual
+nVLrb;8/2B5/1PkP2pp/8/6PK/5r1P/8/8 w - - 1 49;g4g5 h6h5 d6d7 c6d7 b6b7 f3h3 h4h3 d7c7 h3g2 c7b7 g2f3 b7b6;2822;defesa troca txp
+TPMOX;8/p7/1pk2p2/2pp1Pp1/2Pp1bP1/1P1R3P/P4K2/8 w - - 0 33;f2f3 d5c4 b3c4 b6b5 c4b5 c6d5 d3a3 c5c4;2822;defesa txp
+yA2b3;8/7r/3b4/8/3pk1P1/p3pR1P/P1P1K3/1R6 w - - 4 49;b1f1 h7c7 e2d1 c7b7;2825;defesa igual
+0CKBk;8/8/5B2/3N3p/pp6/3k3P/r5PK/8 b - - 3 47;b4b3 d5b4 d3e4 b4a2 a4a3 a2c3 e4f5 c3b5 f5f6 b5a3;2826;garfo desigual
+tTJGN;3R4/1p3k2/p1b2Bp1/2P1KpP1/r7/P1P5/8/8 w - - 4 57;d8h8 a4e4 e5d6 e4e6 d6c7 e6f6 g5f6 f5f4 c7d6 f4f3 d6e5 f3f2;2831;passado igual
+9vcSw;6R1/8/8/5p2/4nk1K/6p1/8/8 w - - 1 59;h4h3 f4f3 g8a8 e4g5 h3h4 g3g2;2832;passado txp
+2OuSi;2r5/1p4pk/6p1/pP4Pp/3PP2P/B3nP2/8/5RK1 w - - 1 31;f1c1 c8c1 a3c1 e3c4 g1f1 a5a4 f1e2 a4a3 c1a3 c4a3 e2d3 b7b6;2836;defesa igual
+4wrUP;2r5/1p1N4/kP2R3/p2p3p/8/P5p1/6Kb/1R4n1 b - - 2 35;h5h4 e6e8 h4h3 g2f1 c8c1 b1c1 g3g2 f1f2;2836;desigual
+G35kH;8/8/8/p3k2r/Pp2P3/1P3KP1/4B3/8 w - - 0 53;f3e3 h5h1 e2c4 h1e1 e3f3 e1e4;2838;txp
+JZXfM;8/2k5/5Np1/1p1rp3/1P1p2Pp/3K1P2/1P3P1P/8 b - - 1 40;d5d6 f6e8 c7d7 e8d6 d7d6 g4g5;2841;defesa troca garfo txp
+Z93Yv;5r2/p2k4/Pp2pp2/3p4/5P2/4KN2/2R5/8 b - - 1 42;f8c8 c2c8 d7c8 f3d4 e6e5 d4b5;2841;desigual
+ZrwvK;6R1/8/2k4p/p1Nn1N2/b3p3/8/1p3PPP/6K1 w - - 2 43;g8c8 d5c7 f5e7 c6c5 c8c7 a4c6 c7c6 c5b5;2843;defesa desigual
+mIVEQ;8/8/2R5/6pk/7p/1N1r4/2p2PKP/8 w - - 2 46;b3c1 h4h3 g2f1 d3d1 f1e2 d1c1 e2f3 g5g4 f3f4 g4g3 h2g3 c1g1 c6c2 h3h2 f2f3 h2h1q;2847;passado garfo desigual
+bZADb;8/8/4p3/5p2/2P2knR/7p/P2P4/5K2 w - - 0 42;f1g1 f4g3 h4h8 f5f4 c4c5 f4f3 h8g8 h3h2 g1h1 f3f2 g8f8 g4e5;2850;defesa passado txp
+hRtcA;8/8/1p2P3/1p1k1p2/2pbb2P/P5K1/1P6/3R4 b - - 0 42;d5c5 d1d4 c5d4 g3f4 e4d5 f4f5;2851;desigual
+a0usp;3b4/8/p3k3/1b2Bp2/1P1KpPp1/6Pp/1R5P/8 w - - 4 49;e5g7 d8b6 d4c3 b6g1 g7d4 e4e3 b2b1 g1h2;2852;igual
+4Id73;8/5p1p/4bp2/R2p4/P3k3/1P1p4/1P3K1P/8 w - - 0 41;a5c5 e6g4 f2e1 e4e3 c5d5 g4e6 d5d8 f6f5 a4a5 f5f4 a5a6 f4f3;2855;txp
+2EN20;6k1/p4pp1/1p2P3/4P3/4K1Bp/8/Pr6/8 b - - 0 42;b2a2 e6e7 f7f5 e5f6 g8f7 f6g7;2857;passado txp
+zgJ7c;3r4/2KP2p1/5k2/2N4p/6P1/7P/8/8 b - - 4 54;f6e7 g4g5 h5h4 g5g6 d8f8 c5b7 e7f6 c7d6;2858;defesa zugzwang txp
+2fzC2;6k1/5n1p/1R2K1p1/4p3/6P1/3p4/7P/8 b - - 0 36;e5e4 e6f6 h7h5 b6b8 g8h7 b8b7 d3d2 b7f7 h7g8 f7g7 g8f8 g7d7 f8e8 d7d2;2861;setima txp
+sgbSi;3N4/5n2/kpN5/2pK4/1rP2P2/8/8/8 b - - 6 47;b6b5 c6b4 c5b4 c4b5 a6a7 b5b6 a7b8 d8c6 b8b7 d5c5;2861;igual
+yTbMN;4r3/4Pk1N/5P2/6K1/8/8/8/8 b - - 4 85;e8g8 g5f5 f7e8 h7g5 e8d7 g5e6;2861;defesa txp
+XVguc;8/5r1k/pp6/3pNpPp/P1pP1K1P/2P5/1P6/8 b - - 7 47;f7c7 f4f5 b6b5 a4a5 h7g7 f5e6;2864;rei txp
+TSzHp;5k2/p7/6KP/3p4/3P4/4B3/5P2/r7 b - - 0 41;a1h1 e3g5 f8g8 f2f4 a7a5 f4f5 a5a4 f5f6 a4a3 f6f7;2866;passado txp
+wiIGL;8/P2k1p2/1K6/2p1Bp1p/5P1P/r5P1/8/8 b - - 0 40;c5c4 e5b2 a3b3 b6c5 b3b2 a7a8q;2881;defesa passado txp
+nd8Ic;r5k1/6p1/1p1pp2p/3N4/P2P4/8/3p2PP/R6K w - - 0 31;d5b6 a8a7 a1g1 a7c7;2882;defesa desigual
+WNLRQ;5r2/2Pk4/1P4p1/6p1/P2N2P1/1K2p3/8/8 b - - 1 56;f8f4 d4b5 e3e2 b6b7 f4f8 b7b8q e2e1q b8f8;2890;passado txp
+aiE1W;8/3R4/2p4p/1p4p1/4k3/2p3PP/Pn2K3/8 w - - 0 43;d7d6 b2c4 d6c6 e4d5 c6c7 c3c2;2899;passado txp
+6vud1;8/1R2nkP1/8/7r/P4K2/8/8/8 b - - 2 61;h5h6 b7e7 f7g8 e7e4 g8g7 f4e5 g7f7 e5d5;2914;defesa setima desigual
+MLZ0C;5k2/4Np1p/1K1P1Pp1/2P3P1/2r1b3/8/8/8 b - - 2 63;c4d4 b6c7 f8e8 e7c8 e4f5 c8b6;2916;defesa desigual
+17PHX;8/5p2/4p3/3p3P/k5P1/np3PK1/1Rr5/2B5 b - - 3 46;c2b2 c1b2 a3c4 b2a1 a4a3 h5h6 a3a2 a1c3 b3b2 c3b2;2945;desigual
+x5FtG;4r3/pp3p2/2p1r1kp/4P3/2bP1RPN/8/1P4P1/6BK b - - 2 38;g6g5 g2g3 f7f6 f4e4 f6e5 d4e5 e6e5 h4f3 g5f6 e4f4;3060;garfo desigual

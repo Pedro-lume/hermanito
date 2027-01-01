@@ -25,29 +25,38 @@ Este repositório só tem o programa. Partidas e progresso de quem usa nunca vê
 
 ## O que há em cada tela
 
-- **Hoje:** a sessão do dia, a lição da vez e os tutoriais.
-- **Partidas:** seus erros, suas derrotas e o tabuleiro de análise com o Stockfish ao vivo.
-- **Jogar:** ganhar a posição ganha, segurar a ruim, escalada com relógio, partidas de mestres e partida livre contra o motor.
-- **Aberturas, Finais, Tática e Cegas:** os treinos avulsos.
+- **Hoje:** a sessão, o plano (tempo previsto e feito em cada área), a lição da vez e os tutoriais.
+- **Finais:** cinco famílias (peões, torre, torre com peça menor, peças menores, dama), cada uma com nota própria, 11,6 mil problemas do nível 400 ao 3000, 66 posições clássicas com teoria e jogo contra o Stockfish.
+- **Tática:** temas, cálculo, mates e ameaças, às cegas, recriar posições, relâmpago e escalada.
+- **Aberturas:** o repertório montado a partir do que você joga, ou o modelo comentado.
+- **Partidas:** seus erros, o relógio nos erros, contra o Stockfish, partidas de mestres nas suas aberturas, posições famosas, partidas de memória e o tabuleiro de análise.
 
-## Como o treino se ajusta a cada um
+## A sessão e o plano
 
-- **Nota por habilidade:** tática, cálculo, mates, ameaças e às cegas têm nota própria, que muda a cada problema. O ponto de partida sai da nota de partidas.
-- **Foco da semana:** o app soma quanto cada tipo de erro custou nas últimas 60 partidas e divide os blocos que variam nessa proporção. Os seus erros, as aberturas e as cegas têm lugar fixo.
-- **Temas de tática:** os três mais fracos ocupam metade do treino misto, sem aviso.
-- **Dificuldade:** em Tática e em Cálculo, escolha mais leve, na medida ou mais puxada.
-- **Finais que você já conhece:** toque em "Já sei: testar sem ajuda". Acertando de primeira, vale dois dos três acertos.
+- **Um tema por dia.** Alguns minutos de revisão e depois um assunto só, até o fim do tempo. Com 60 minutos, dois temas.
+- **O tempo decide.** O app mede os segundos ativos em cada área, dentro e fora da sessão, e o tema do dia é a área mais atrasada em relação ao plano, sem repetir mais de dois dias seguidos.
+- **As partes** saem do nível, do que custou pontos nas últimas 60 partidas, da nota de cada categoria e de cinco perguntas. São escolha de método, em `js/plano.js`, e não resultado de pesquisa.
+- **Nada fica dominado para sempre.** Um final firme volta em 2, 6, 15, 40, 90 e 180 dias.
+- **Tempo por problema.** O esperado cresce com os lances e a dificuldade e se ajusta ao ritmo de cada um (`js/tempo.js`). O relógio visível é opcional, em "Ver motivos e ajustar".
+
+## Repertório pessoal
+
+`js/pessoal.js` lê as suas partidas, segue o seu lance mais comum em cada posição e completa com uma árvore de 41 mil partidas de doze mestres (`dados/arvore.txt`). Lances seus que os mestres não jogam passam pelo Stockfish, na profundidade 20.
+
+## Tabelas exatas
+
+Até quatro peças, e em alguns finais de cinco, a tabela está no próprio app. Daí até sete peças, o app consulta o serviço público do Lichess, se houver internet. Sem ela, vale o Stockfish.
 
 ## Nota e progresso
 
 - **Como é a conta:** cada problema vale como uma partida contra a nota dele no Lichess, pelo sistema Glicko (sem a volatilidade da segunda versão). A margem começa em 120 e cai até 60.
 - **O que é acerto:** de primeira e sem ajuda. Espiar vale metade; ver a solução ou abrir o Stockfish antes do fim conta como erro.
-- **Histórico:** em Hoje, "Ver progresso e histórico". Há um gráfico por habilidade e outro com o seu rating de partidas.
+- **Histórico:** em Hoje, "Notas e histórico". Há um gráfico por habilidade e outro com o seu rating de partidas.
 - **Subiu ou não:** o app compara a metade recente dos seus problemas com a anterior e só afirma quando a diferença passa da margem.
 
 ## Stockfish em qualquer posição
 
-O botão fica junto do tabuleiro em todo exercício e lição. Antes de terminar, a consulta conta como ajuda: o primeiro toque avisa, o segundo abre. Relâmpago e Escalada não têm o botão, porque correm contra o relógio.
+A faixa abre no alto do tabuleiro, com a avaliação e as três melhores linhas, em todo exercício e lição. Depois de terminar, mover uma peça ou tocar numa linha abre a análise naquele lance. Antes de terminar, a consulta conta como ajuda: o primeiro toque avisa, o segundo abre. Relâmpago e Escalada não têm o botão, porque correm contra o relógio.
 
 A análise só aparece a partir da profundidade 20 (o botão "Mínimo" sobe para 22 ou 24). Para não demorar, o motor busca primeiro a melhor linha e depois as outras duas. Depois, segue aprofundando por até 30 segundos. Quando o motor julga o seu lance num exercício, também vai até 20.
 

@@ -1,16 +1,22 @@
 // Aberturas: o seu repertório em linhas curtas. Primeiro com a explicação de cada lance, depois de memória.
 import { $, esc, fig, json, jogo, joga, uci, legais, completaLance, S, salva, marca, conta, hoje, maisDias, espera, aoTopo, sobePassos, PASSOS, basico, INI_FEN, Chess } from './nucleo.js';
-import { analisar } from './analise.js';
 import { texto } from './teoria.js';
-import { partidas } from './partidas.js';
+import { partidas, temJogos } from './partidas.js';
+import { gera } from './pessoal.js';
 
 export const nomeL = s => esc(s).replace(/[KQRBN](?=[a-h]{0,2}[1-8])/g, c => fig(c)); // letras de peça só em lances
-export const repertorio = () => json(basico() ? 'repertorio-base' : 'repertorio');
+// Dois repertórios: o modelo, com cada lance explicado, e o seu, montado a partir do que você joga.
+const curado = () => Object.keys(S.aber).some(k => !/^(x[wb]|mem:)/.test(k)); // quem já treinou o modelo continua nele até trocar
+export const modoRep = () => S.prefs.repmodo?.v || (curado() || (basico() && !temJogos()) ? 'modelo' : 'meu');
+export async function repertorio() {
+  if (modoRep() === 'modelo') return json(basico() ? 'repertorio-base' : 'repertorio');
+  let v = S.prefs.rep?.v; const n = (await partidas()).length; if (!v || (n >= 5 && n >= (v.n || 0) * 1.5 + 5)) v = await gera(); return { grupos: v.grupos, linhas: v.linhas.map(l => ({ ...l, n: Array(l.l.split(' ').length).fill(null) })) }; // com muitas partidas novas, ele se refaz; as linhas iguais guardam o progresso
+}
 const est = id => S.aber[id] || {};
 export const linhaVencida = id => est(id).n && (!est(id).venc || est(id).venc <= hoje());
 export const sabida = id => (est(id).passo ?? -1) >= 2;
-export async function proximaLinha() {
-  const { linhas } = await repertorio(), v = linhas.filter(l => linhaVencida(l.id)).sort((a, b) => est(a.id).venc < est(b.id).venc ? -1 : 1), novas = linhas.filter(l => !est(l.id).n).sort((a, b) => a.p - b.p);
+export async function proximaLinha(grupo) {
+  const r = await repertorio(), so = grupo ? r.linhas.filter(l => l.g === grupo) : [], linhas = so.length ? so : r.linhas, v = linhas.filter(l => linhaVencida(l.id)).sort((a, b) => est(a.id).venc < est(b.id).venc ? -1 : 1), novas = linhas.filter(l => !est(l.id).n).sort((a, b) => a.p - b.p);
   return v.length > 2 || !novas.length ? v[0] || linhas.filter(l => est(l.id).n).sort((a, b) => est(a.id).t - est(b.id).t)[0] : novas[0];
 }
 const chaveP = g => g.fen().split(' ').slice(0, 4).join(' ');
@@ -39,9 +45,9 @@ export async function abreLinha(l, tela, aoFim, { modo, sub } = {}) {
       ${fim ? '' : `<p class="pede">${ocupado ? 'O rival joga…' : aprende ? `<b>Jogue {S}.</b>`.replace('{S}', fig(esc(prox().san))) : '<b>Sua vez.</b> Qual é o lance do repertório?'}</p>`}
       ${aprende && !fim && !ocupado && nota ? `<p class="licao">${texto(nota)}</p>` : ''}<div class="msg ${cls}" role="status">${msg}</div>
       ${fim && ver && nota ? `<p class="licao">${texto(nota)}</p>` : ''}${fim ? `<div class="bloco"><p class="ideia"><b>Plano a partir daqui:</b> ${texto(l.f)}</p>${l.a ? `<p><b>Cuidado:</b> ${texto(l.a)}</p>` : ''}</div>` : ''}<div><p class="lances">${lista()}</p></div>
-      <div class="acoes">${fim ? (aprende ? '<button class="pri" id="lm">Agora de memória</button>' : '<button class="pri" id="lf">Continuar</button><button id="lr">Repetir</button>') + `<button id="lan">Analisar</button>${tela.sparring && !tela.emSessao() ? '<button id="ljd">Jogar daqui</button>' : ''}` : (!aprende ? '<button id="ld">Mostrar o lance</button>' : '')}<button id="lx">Sair</button></div>${fim ? `<div class="passos so-cel"><button data-k="0" aria-label="Início">|‹</button><button data-k="${Math.max(0, (ver ?? us.length) - 1)}" aria-label="Anterior">‹</button><button data-k="${Math.min(us.length, (ver ?? us.length) + 1)}" aria-label="Seguinte">›</button><button data-k="${us.length}" aria-label="Fim">›|</button></div>` : ''}`; sobePassos(painel);
-    const c = (q, f) => { const x = $(q, painel); if (x) x.onclick = f; }; c('#lm', () => { aoTopo(); abreLinha(l, tela, aoFim, { modo: 'lembrar', sub }); }); c('#lr', () => { aoTopo(); abreLinha(l, tela, aoFim, { modo: 'lembrar', sub }); }); c('#lf', () => aoFim(limpo)); c('#lx', () => aoFim(false, true)); const feitos = () => { const h = jogo(INI_FEN); return us.map(s => uci(h.move(s))); }; c('#lan', () => analisar(tela, { fen: INI_FEN, lances: feitos(), k: ver ?? us.length, lado: l.cor, titulo: l.nome })); c('#ljd', () => tela.sparring({ us: feitos(), cor: l.cor, titulo: `A partir de: ${l.nome}` }, () => aoFim(false, true)));
-    c('#ld', () => { limpo = false; seta(); msg = l.n[k] ? texto(l.n[k]) : 'Jogue o lance da seta.'; cls = 'mau'; des(); });
+      <div class="acoes">${fim ? (aprende ? '<button class="pri" id="lm">Agora de memória</button>' : '<button class="pri" id="lf">Continuar</button><button id="lr">Repetir</button>') + `${tela.sparring && !tela.emSessao() ? '<button id="ljd">Jogar daqui</button>' : ''}` : (!aprende ? '<button id="ld">Mostrar o lance</button>' : '')}<button id="lx">Sair</button></div>${fim ? `<div class="passos so-cel"><button data-k="0" aria-label="Início">|‹</button><button data-k="${Math.max(0, (ver ?? us.length) - 1)}" aria-label="Anterior">‹</button><button data-k="${Math.min(us.length, (ver ?? us.length) + 1)}" aria-label="Seguinte">›</button><button data-k="${us.length}" aria-label="Fim">›|</button></div>` : ''}`; sobePassos(painel);
+    const c = (q, f) => { const x = $(q, painel); if (x) x.onclick = f; }; c('#lm', () => { aoTopo(); abreLinha(l, tela, aoFim, { modo: 'lembrar', sub }); }); c('#lr', () => { aoTopo(); abreLinha(l, tela, aoFim, { modo: 'lembrar', sub }); }); c('#lf', () => aoFim(limpo)); c('#lx', () => aoFim(false, true)); const feitos = () => { const h = jogo(INI_FEN); return us.map(s => uci(h.move(s))); }; c('#ljd', () => tela.sparring({ us: feitos(), cor: l.cor, titulo: `A partir de: ${l.nome}` }, () => aoFim(false, true)));
+    c('#ld', () => { if (ocupado || k >= us.length) return; limpo = false; seta(); msg = l.n[k] ? texto(l.n[k]) : 'Jogue o lance da seta.'; cls = 'mau'; des(); });
     painel.querySelectorAll('[data-k]').forEach(b => b.onclick = () => { ver = +b.dataset.k; tab.mostra(fens[ver].fen, { lado: l.cor, ult: fens[ver].ult, seco: true }); des(); });
   };
   const seta = () => { const m = prox(); tab.setas([[m.from, m.to, 'ok']]); };
@@ -59,6 +65,6 @@ export async function abreLinha(l, tela, aoFim, { modo, sub } = {}) {
     if (u !== uci(certo)) { const h = jogo(g.fen()), m = joga(h, u); if (!aprende) limpo = false; msg = `${fig(esc(m.san))} não é o do repertório. ${aprende ? 'Siga a seta.' : texto(l.n[k] || '')}`; cls = 'mau'; tab.mostra(g.fen(), { lado: l.cor, seco: true, marcas: { [para]: 'ruim' } }); seta(); return des(); }
     const nota = l.n[k]; const m = joga(g, u); anda(m); tab.mostra(g.fen(), { lado: l.cor, ult: [m.from, m.to], seco: true }); msg = !aprende && nota ? texto(nota) : ''; cls = msg ? 'bom' : ''; ocupado = true; des(); await espera(aprende ? 420 : 520); segue();
   };
-  tela.motor?.({ livre: () => aprende || fim || !limpo, pronto: () => fim || !ocupado, usa: () => { limpo = false; }, volta: () => { msg = 'Com o Stockfish, a linha volta amanhã.'; cls = 'mau'; des(); }, onde: () => { const h = jogo(INI_FEN), l1 = us.map(s => uci(h.move(s))); return { fen: INI_FEN, lances: fim ? l1 : l1.slice(0, k), k: fim ? ver ?? us.length : k, lado: l.cor, titulo: l.nome }; } });
+  tela.motor?.({ fim: () => fim, livre: () => aprende || fim || !limpo, pronto: () => fim || !ocupado, usa: () => { limpo = false; }, volta: () => { msg = 'Com o Stockfish, a linha volta amanhã.'; cls = 'mau'; des(); }, onde: () => { const h = jogo(INI_FEN), l1 = us.map(s => uci(h.move(s))); return { fen: INI_FEN, lances: fim ? l1 : l1.slice(0, k), k: fim ? ver ?? us.length : k, lado: l.cor, titulo: l.nome }; } });
   des(); await espera(300); segue();
 }

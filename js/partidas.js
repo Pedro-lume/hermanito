@@ -1,11 +1,11 @@
 // Minhas partidas: os seus erros viram exercícios, cada um com a refutação e a melhor linha.
 import { $, esc, fig, json, jogo, joga, uci, legais, completaLance, motor, S, salva, marca, conta, hoje, maisDias, espera, aoTopo, APP, Chess, sobePassos, quem, jogosNuvem, INI_FEN } from './nucleo.js';
-import { analisar } from './analise.js';
+import { chanceB as chance } from './barra.js';
 import { texto } from './teoria.js';
 
 /* ---------- avaliação ---------- */
 // Chance prática de ganhar, em %, pela fórmula pública do Lichess (cp de quem interessa).
-export const chance = cp => 50 + 50 * (2 / (1 + Math.exp(-0.00368208 * Math.max(-1500, Math.min(1500, cp)))) - 1);
+export { chance };
 const VAL = { p: 1, n: 3, b: 3, r: 5, q: 9, k: 0 };
 const saldo = (g, cor) => g.board().flat().reduce((s, p) => p ? s + (p.color === cor ? 1 : -1) * VAL[p.type] : s, 0);
 // Joga uma linha e devolve os lances em notação, o saldo de material na última pausa e se acaba em mate.
@@ -30,7 +30,7 @@ export const TIPOS_ERRO = { material: 'Perder material', ganho: 'Deixar passar u
 const REGRA = { material: 'Antes de soltar a peça: o que o rival captura ou ataca depois deste lance?', ganho: 'Faça a ronda antes de cada lance: xeques, capturas, ameaças.', mate: 'A segurança do rei vem antes de qualquer plano.', posicao: 'Compare dois candidatos: qual é a melhor resposta do rival a cada um?' };
 
 /* ---------- dados: as partidas que vieram com a página e as importadas ---------- */
-const FAMILIA = [['Alekhine', 'Alekhine'], ['Ruy-Lopez', 'Rui Lopes'], ['Scandinavian', 'Escandinava'], ['Caro-Kann', 'Caro-Kann'], ['Sicilian', 'Siciliana'], ['French', 'Francesa'], ['Slav', 'Eslava'], ['Semi-Slav', 'Eslava'], ['Pirc', 'Pirc'], ['Owens', 'Owen'], ['Queens-Pawn', 'Peão da dama'], ['Indian-Game', 'Peão da dama'], ['Italian', 'Italiana'], ['Petrov', 'Petrov'], ['Kings-Pawn', 'Peão do rei'], ['Philidor', 'Philidor'], ['Russian-Game', 'Petrov'], ['Scotch', 'Escocesa'], ['Four-Knights', 'Quatro cavalos'], ['Vienna', 'Vienense'], ['English', 'Inglesa'], ['Dutch', 'Holandesa'], ['Indian', 'Defesas índias'], ['Queens-Gambit', 'Gambito da dama']];
+const FAMILIA = [['Alekhine', 'Alekhine'], ['Ruy-Lopez', 'Rui Lopes'], ['Scandinavian', 'Escandinava'], ['Caro-Kann', 'Caro-Kann'], ['Sicilian', 'Siciliana'], ['French', 'Francesa'], ['Slav', 'Eslava'], ['Semi-Slav', 'Eslava'], ['Pirc', 'Pirc'], ['Owens', 'Owen'], ['Queens-Pawn', 'Peão da dama'], ['Indian-Game', 'Peão da dama'], ['Italian', 'Italiana'], ['Petrov', 'Petrov'], ['Kings-Pawn', 'Peão do rei'], ['Philidor', 'Philidor'], ['Russian-Game', 'Petrov'], ['Scotch', 'Escocesa'], ['Four-Knights', 'Quatro cavalos'], ['Vienna', 'Vienense'], ['English', 'Inglesa'], ['Dutch', 'Holandesa'], ['Indian', 'Defesas índias'], ['Queens-Gambit', 'Gambito da dama'], ['Catalan', 'Catalã'], ['Grünfeld', 'Defesas índias'], ['Grunfeld', 'Defesas índias'], ['Benoni', 'Defesas índias'], ['Modern-Defense', 'Pirc'], ['Kings-Gambit', 'Gambito do rei'], ['Reti', 'Réti'], ['Réti', 'Réti'], ['Zukertort', 'Réti'], ['Kings-Knight', 'Peão do rei'], ['London', 'Peão da dama']];
 export const familia = url => (FAMILIA.find(([k]) => String(url).split('/').pop().replace(/['’]/g, '').replace(/\s+/g, '-').includes(k)) || [0, 'Outras'])[1];
 let base = null;
 export const SITES = { chess: { nome: 'chess.com', url: u => `https://www.chess.com/member/${u}` }, lichess: { nome: 'Lichess', url: u => `https://lichess.org/@/${u}` } };
@@ -66,12 +66,12 @@ export async function abreErro(p, m, tela, { aoFim, revisao, sub } = {}) {
   const vai = n => { const { f } = pos(); passo = Math.max(0, Math.min(f.length - 1, n)); tab.mostra(f[passo].fen, { lado: cor, ult: f[passo].ult }); des(); };
   const des = () => {
     const { sans } = pos(), n0 = +m.fen.split(' ')[5], b0 = cor === 'b';
-    painel.innerHTML = `<header><p class="sub">${esc(sub || (revisao ? 'Seu erro · revisão' : 'Seu erro'))} · contra ${esc(p.adv)}, ${ritmo(p.tc)}, lance ${n0}</p>${fim ? `<h2>${tent <= 1 && cls === 'bom' ? 'Certo' : 'Para rever'}</h2>` : `<p class="pede"><b>Jogam as ${cor === 'w' ? 'brancas' : 'pretas'}: você.</b> ${situacao(m.w)}. O lance da partida custou caro. O que é melhor?</p>`}</header>
+    painel.innerHTML = `<header><p class="sub">${esc(sub || (revisao ? 'Seu erro · revisão' : 'Seu erro'))} · contra ${esc(p.adv)}, ${ritmo(p.tc)}, lance ${n0}</p>${fim ? `<h2>${tent <= 1 && cls === 'bom' ? 'Certo' : 'Para rever'}</h2>` : `<p class="pede"><b>Jogam as ${cor === 'w' ? 'brancas' : 'pretas'}: você.</b> ${situacao(m.w)}. O lance da partida custou caro.${relTxt(relogioDe(p, m.k))} O que é melhor?</p>`}</header>
       <div class="msg ${cls}" role="status">${msg}</div>
       ${fim ? `<div class="bloco"><p class="licao">${texto(m.t || a.t)}</p><p class="ideia"><b>Para levar:</b> ${texto(m.r || REGRA[a.tipo])}</p><div class="chips" role="group"><button data-aba="pv" aria-pressed="${aba === 'pv'}">Melhor: ${fig(esc(sanM))}</button><button data-aba="ref" aria-pressed="${aba === 'ref'}">Na partida: ${fig(esc(sanJ))}</button></div>
       <p class="lances">${sans.map((s, i) => { const nn = n0 + ((i + (b0 ? 1 : 0)) >> 1), br = (i + (b0 ? 1 : 0)) % 2 === 0; return `${br ? `<b>${nn}.</b> ` : i ? '' : `<b>${nn}...</b> `}<button class="ln${i + 1 === passo ? ' on' : ''}" data-k="${i + 1}">${fig(esc(s))}</button>`; }).join(' ')}</p><div class="passos"><button data-k="0" aria-label="Início">|‹</button><button data-k="${passo - 1}" aria-label="Anterior">‹</button><button data-k="${passo + 1}" aria-label="Seguinte">›</button><button data-k="99" aria-label="Fim">›|</button></div></div>` : ''}
-      <div class="acoes">${fim ? '<button class="pri" id="ep">Próximo</button><button id="ean">Analisar</button>' : '<button id="es">Ver solução</button>'}${p.link && fim ? `<a class="bt" target="_blank" rel="noopener" href="${esc(p.link)}">Partida no ${noSite(p.link)}</a>` : ''}</div>`; sobePassos(painel);
-    const c = (q, f) => { const x = $(q, painel); if (x) x.onclick = f; }; c('#ep', () => aoFim(cls === 'bom')); c('#ean', () => analisar(tela, { fen: m.fen, lances: aba === 'pv' ? m.pv : [m.u, ...m.ref], k: passo, lado: cor, titulo: `Contra ${p.adv}, lance ${n0}` })); c('#es', () => { tent = 9; msg = 'Siga a linha abaixo, lance a lance.'; cls = 'mau'; fecha(); });
+      <div class="acoes">${fim ? '<button class="pri" id="ep">Próximo</button>' : '<button id="es">Ver solução</button>'}${p.link && fim ? `<a class="bt" target="_blank" rel="noopener" href="${esc(p.link)}">Partida no ${noSite(p.link)}</a>` : ''}</div>`; sobePassos(painel);
+    const c = (q, f) => { const x = $(q, painel); if (x) x.onclick = f; }; c('#ep', () => aoFim(cls === 'bom')); c('#es', () => { tent = 9; msg = 'Siga a linha abaixo, lance a lance.'; cls = 'mau'; fecha(); });
     painel.querySelectorAll('[data-k]').forEach(b => b.onclick = () => vai(+b.dataset.k)); painel.querySelectorAll('[data-aba]').forEach(b => b.onclick = () => { aba = b.dataset.aba; vai(1); });
   };
   const fecha = () => { fim = true; tab.aoJogar = null; const limpo = cls === 'bom' && tent <= 1; conta(limpo); anota(k, limpo); marca('erros_meus'); if (cls !== 'bom') { aba = 'pv'; vai(1); } else des(); };
@@ -87,7 +87,7 @@ export async function abreErro(p, m, tela, { aoFim, revisao, sub } = {}) {
     msg = u === m.u ? `${fig(esc(x.san))} foi o que você jogou na partida.` : `${fig(esc(x.san))} não resolve.`; cls = 'mau'; des();
     if (tent >= 2) return fecha(); msg += ' Mais uma tentativa: comece pelas ameaças do rival.'; des(); ocupado = true; await espera(650); if (!vivo()) return; ocupado = false; tab.mostra(m.fen, { lado: cor, seco: true, marcas: { [para]: 'ruim' } });
   };
-  tela.motor?.({ livre: () => fim || tent > 0, pronto: () => fim || !ocupado, usa: () => { tent = 1; }, volta: () => { msg = 'Com o Stockfish, este volta em 3 dias.'; cls = 'mau'; des(); }, onde: () => ({ fen: m.fen, lances: fim ? (aba === 'pv' ? m.pv : [m.u, ...m.ref]) : [], k: fim ? passo : 0, lado: cor, titulo: `Contra ${p.adv}, lance ${+m.fen.split(' ')[5]}` }) });
+  tela.motor?.({ fim: () => fim, livre: () => fim || tent > 0, pronto: () => fim || !ocupado, usa: () => { tent = 1; }, volta: () => { msg = 'Com o Stockfish, este volta em 3 dias.'; cls = 'mau'; des(); }, onde: () => ({ fen: m.fen, lances: fim ? (aba === 'pv' ? m.pv : [m.u, ...m.ref]) : [], k: fim ? passo : 0, lado: cor, titulo: `Contra ${p.adv}, lance ${+m.fen.split(' ')[5]}` }) });
   des(); tab.pinta();
 }
 
@@ -104,14 +104,14 @@ export async function abrePartida(p, tela, sair, { palpite } = {}) {
       ${fase === 'palpite' ? '' : `<svg class="graf" viewBox="0 0 100 40" preserveAspectRatio="none" role="img" aria-label="Sua chance de ganhar ao longo da partida"><path d="M0 20H100" class="meio"/><polyline points="${pts}"/><path d="M${(i / Math.max(1, W.length - 1) * 100).toFixed(1)} 0V40" class="cur"/></svg><p class="mini">Sua chance de ganhar${i < W.length ? `: ${Math.round(W[i])}%` : ''}. Os lances marcados viraram exercício.</p>`}
       <div class="msg ${msg ? 'bom' : ''}" role="status">${msg}</div>
       <div><p class="lances corre">${sans.map((s, k) => `${k % 2 ? '' : `<b>${k / 2 + 1}.</b> `}<button class="ln${k + 1 === i ? ' on' : ''}${fase === 'livre' && mom.has(k) ? ' err' : ''}" data-k="${k + 1}">${fig(esc(s))}</button>`).join(' ')}</p></div>
-      <div class="acoes">${fase === 'palpite' ? `<button class="pri" id="pv" ${i && ((i - 1) % 2 === 0) === (p.cor === 'w') ? '' : 'disabled'}>${i && ((i - 1) % 2 === 0) === (p.cor === 'w') ? `Virou em ${nl(i - 1)}` : 'Pare num lance seu'}</button>` : `<button class="pri" id="ptr" ${p.mom.length ? '' : 'disabled'}>${p.mom.length ? `Treinar ${p.mom.length === 1 ? 'o erro' : `os ${p.mom.length} erros`} desta partida` : 'Nenhum erro grave'}</button>`}${fase === 'livre' ? '<button id="pan">Analisar</button>' : ''}<button id="px">${sair[0]}</button></div>`;
-    painel.querySelectorAll('[data-k]').forEach(b => b.onclick = () => vai(+b.dataset.k)); const c = (q, h) => { const x = $(q, painel); if (x) x.onclick = h; }; c('#px', () => sair[1](false)); c('#pan', () => analisar(tela, { fen: INI_FEN, lances: us, k: i, lado: p.cor, titulo: `Contra ${p.adv}` }));
+      <div class="acoes">${fase === 'palpite' ? `<button class="pri" id="pv" ${i && ((i - 1) % 2 === 0) === (p.cor === 'w') ? '' : 'disabled'}>${i && ((i - 1) % 2 === 0) === (p.cor === 'w') ? `Virou em ${nl(i - 1)}` : 'Pare num lance seu'}</button>` : `<button class="pri" id="ptr" ${p.mom.length ? '' : 'disabled'}>${p.mom.length ? `Treinar ${p.mom.length === 1 ? 'o erro' : `os ${p.mom.length} erros`} desta partida` : 'Nenhum erro grave'}</button>`}<button id="px">${sair[0]}</button></div>`;
+    painel.querySelectorAll('[data-k]').forEach(b => b.onclick = () => vai(+b.dataset.k)); const c = (q, h) => { const x = $(q, painel); if (x) x.onclick = h; }; c('#px', () => sair[1](false));
     c('#pv', () => { const k = i - 1, perto = Math.abs(k - pior) <= 3; conta(perto && !aj); fase = 'livre'; msg = queda < 10 ? 'Nenhum lance seu foi decisivo sozinho: a posição piorou aos poucos.' : k === pior ? `Na mosca: ${nl(pior)} custou ${Math.round(queda)} pontos de chance.` : `O lance mais caro foi ${nl(pior)}: ${Math.round(queda)} pontos de chance. ${perto ? 'Você chegou perto.' : `O seu palpite, ${nl(k)}, custou ${Math.max(0, Math.round(W[k] - W[k + 1]))}.`}`; vai(pior + 1); });
     c('#ptr', () => { let n = 0; const roda = () => { if (n >= p.mom.length) return sair[1](true); const m = p.mom[n++]; aoTopo(); abreErro(p, m, tela, { aoFim: roda, sub: `Erro ${n} de ${p.mom.length}` }); }; roda(); });
     const on = $('.ln.on', painel), cx = $('.corre', painel); if (on) cx.scrollTop = on.offsetTop - cx.offsetTop - 40;
   };
   const vai = k => { i = Math.max(0, Math.min(sans.length, k)); tab.mostra(f[i].fen, { modo: 'normal', lado: p.cor, ult: f[i].ult }); des(); };
-  tela.motor?.({ livre: () => fase === 'livre' || aj, usa: () => { aj = true; }, onde: () => ({ fen: INI_FEN, lances: us, k: i, lado: p.cor, titulo: `Contra ${p.adv}` }) });
+  tela.motor?.({ fim: () => fase === 'livre', livre: () => fase === 'livre' || aj, usa: () => { aj = true; }, onde: () => ({ fen: INI_FEN, lances: us, k: i, lado: p.cor, titulo: `Contra ${p.adv}` }) });
   vai(palpite ? 0 : i);
 }
 // A derrota mais recente ainda não revista
@@ -120,9 +120,22 @@ export const marcaRevista = id => { S.prefs['revi:' + id] = { v: 1, t: Date.now(
 
 /* ---------- importar PGN ---------- */
 const eu = l => { const n = {}; l.forEach(h => ['White', 'Black'].forEach(c => n[h[c]] = (n[h[c]] || 0) + 1)); return Object.entries(n).sort((a, b) => b[1] - a[1])[0]?.[0]; };
-export const lePGN = txt => txt.replace(/\r/g, '').split(/\n(?=\[Event )/).filter(b => /\[White /.test(b)).map(b => { const h = Object.fromEntries([...b.matchAll(/^\[(\w+) "(.*)"\]$/gm)].map(x => [x[1], x[2]])), g = new Chess(); try { g.loadPgn(b); } catch { return null; } return (h.Variant && h.Variant !== 'Standard') || h.Rules || h.Result === '*' || (h.SetUp && h.FEN) ? null : { h, ms: g.history({ verbose: true }).map(uci) }; }).filter(Boolean);
+export const lePGN = txt => txt.replace(/\r/g, '').split(/\n(?=\[Event )/).filter(b => /\[White /.test(b)).map(b => { const h = Object.fromEntries([...b.matchAll(/^\[(\w+) "(.*)"\]$/gm)].map(x => [x[1], x[2]])), g = new Chess(); try { g.loadPgn(b); } catch { return null; } return (h.Variant && h.Variant !== 'Standard') || h.Rules || h.Result === '*' || (h.SetUp && h.FEN) ? null : { h, ms: g.history({ verbose: true }).map(uci), clk: [...b.matchAll(/%clk (\d+):(\d+):([\d.]+)/g)].map(x => +x[1] * 3600 + +x[2] * 60 + +x[3]) }; }).filter(Boolean);
+// Segundos que você gastou em cada lance seu, a partir do relógio que vem no arquivo.
+export function temposDe({ h, ms, clk }, cor) {
+  const [b, inc = 0] = String(h.TimeControl || '').split('/').pop().split('+').map(Number); if (!b || !clk?.length || Math.abs(clk.length - ms.length) > 1 || b >= 86400) return {}; const r = []; let ant = b;
+  for (let i = cor === 'w' ? 0 : 1; i < clk.length; i += 2) { r.push(Math.max(0, Math.round(ant - clk[i] + inc))); ant = clk[i]; } return { tp: r.join(','), ...(inc ? { inc } : {}) };
+}
+const medianaT = l => [...l].sort((a, b) => a - b)[l.length >> 1] || 0;
+// Como estava o relógio naquele erro: pressa, apuro de tempo ou erro com tempo de sobra.
+export function relogioDe(p, k) {
+  if (!p.tp) return null; const t = p.tp.split(',').map(Number), i = k >> 1, s = t[i]; if (s === undefined) return null; const resta = Math.round(p.tc + (p.inc || 0) * i - t.slice(0, i).reduce((a, b) => a + b, 0)), med = medianaT(t.slice(5)) || 5; if (resta < 0) return null;
+  return { s, resta, tipo: resta < Math.max(15, p.tc * .08) ? 'apuro' : s <= Math.max(2, med * .6) ? 'pressa' : s >= med * 2.5 ? 'pensou' : 'normal' };
+}
+export const TIPOS_REL = { pressa: 'Com pressa, tendo tempo', apuro: 'Já no apuro do relógio', normal: 'No ritmo normal', pensou: 'Depois de pensar bastante' };
+const relTxt = r => r ? ` Você gastou ${r.s} s neste lance, com ${r.resta >= 60 ? `${r.resta / 60 | 0} min` : `${r.resta} s`} no relógio.` : '';
 // Analisa uma partida e devolve o registro pronto. mot: qualquer motor com analisa(fen, {ms, so}). Devolve null se interrompida.
-export async function analisaPartida({ h, ms }, nome, mot, { rapido = 110, fundo = 20000, aviso = () => { }, vivo = () => true } = {}) {
+export async function analisaPartida({ h, ms, clk }, nome, mot, { rapido = 110, fundo = 20000, aviso = () => { }, vivo = () => true } = {}) {
   const cor = h.White === nome ? 'w' : 'b', g = new Chess(), ev = [], an = [];
   for (let k = 0; k <= ms.length; k++) {
     aviso((k >> 1) + 1); if (g.isGameOver()) { ev.push(g.isCheckmate() ? (g.turn() === 'w' ? -10000 : 10000) : 0); break; }
@@ -134,18 +147,19 @@ export async function analisaPartida({ h, ms }, nome, mot, { rapido = 110, fundo
     const f = an[x.k].fen, r = await mot.analisa(f, { prof: 20, ms: fundo }), j = await mot.analisa(f, { prof: 20, ms: fundo, so: [ms[x.k]] }); if (!vivo()) return null; const d = chance(r.cp) - chance(j.cp); if (d < 10) continue;
     top.push({ k: x.k, fen: f, a: ms[x.k - 1], u: ms[x.k], ok: [r.best], pv: (r.pv || r.best).split(' ').slice(0, 8), ref: (j.pv || '').split(' ').filter(Boolean).slice(1, 9), q: Math.round(d), w: Math.round(chance(r.cp)) });
   }
-  return { id: idDe(h), d: (h.UTCDate || h.Date || '').replace(/\./g, '-'), o: +(h.UTCTime || '').replace(/:/g, '') || 0, tc: h.TimeControl === '-' ? 86400 : +String(h.TimeControl).split('/').pop().split('+')[0] || 600, cor, adv: cor === 'w' ? h.Black : h.White, res: h.Result === '1/2-1/2' ? .5 : (h.Result === '1-0') === (cor === 'w') ? 1 : 0, fam: familia(h.ECOUrl || h.Opening), link: linkDe(h), elo: +(cor === 'w' ? h.WhiteElo : h.BlackElo) || 0, mv: ms.join(' '), ev: ev.map(c => Math.max(-1500, Math.min(1500, c))), mom: top.sort((a, b) => a.k - b.k) };
+  return { ...temposDe({ h, ms, clk }, cor), id: idDe(h), d: (h.UTCDate || h.Date || '').replace(/\./g, '-'), o: +(h.UTCTime || '').replace(/:/g, '') || 0, tc: h.TimeControl === '-' ? 86400 : +String(h.TimeControl).split('/').pop().split('+')[0] || 600, cor, adv: cor === 'w' ? h.Black : h.White, res: h.Result === '1/2-1/2' ? .5 : (h.Result === '1-0') === (cor === 'w') ? 1 : 0, fam: familia(h.ECOUrl || h.Opening), link: linkDe(h), elo: +(cor === 'w' ? h.WhiteElo : h.BlackElo) || 0, mv: ms.join(' '), ev: ev.map(c => Math.max(-1500, Math.min(1500, c))), mom: top.sort((a, b) => a.k - b.k) };
 }
 const guardaJogo = p => { S.jogos[p.id] = { ...p, t: Date.now() }; const v = Object.values(S.jogos).filter(x => x.mv).sort((a, b) => a.t - b.t); for (const x of v.slice(0, Math.max(0, v.length - 150))) S.jogos[x.id] = { t: Date.now() }; salva('jogos'); };
 export async function importa(txt, aviso, vivo, max = 25) {
   const lidas = lePGN(txt); if (!lidas.length) throw Error('Não encontrei partidas nesse texto. Ele precisa começar com [Event "..."].');
   const nome = lidas.flatMap(x => [x.h.White, x.h.Black]).find(n => contas().some(c => c.user === n.toLowerCase())) || (lidas.length > 1 ? eu(lidas.map(x => x.h)) : lidas[0].h.White), ja = new Set((await partidas()).map(p => p.id)), novas = lidas.filter(x => x.ms.length > 7 && !ja.has(idDe(x.h)) && ja.add(idDe(x.h))).sort((a, b) => (b.h.UTCDate + b.h.UTCTime > a.h.UTCDate + a.h.UTCTime ? 1 : -1)).slice(0, max); let n = 0;
+  let achou = 0; for (const x of lidas) { const k = idDe(x.h), y = S.jogos[k]; if (y?.mv && !y.tp) { const t = temposDe(x, y.cor); if (t.tp) { S.jogos[k] = { ...y, ...t, t: y.t + 1 }; achou++; } } } if (achou) salva('jogos'); // completa as antigas com o tempo por lance, sem analisar de novo
   for (const p of novas) { const r = await analisaPartida(p, nome, motor, { aviso: l => aviso(`Partida ${n + 1} de ${novas.length}: lance ${l}`), vivo }); if (!r) break; guardaJogo(r); n++; }
   return { n, nome };
 }
 /* Busca nos perfis ao abrir o app. No chess.com, um arquivo por mês; no Lichess, as últimas partidas. */
 export const mesPGN = (user, i = 0) => { const d = new Date(), x = new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth() - i, 1)); return `https://api.chess.com/pub/player/${encodeURIComponent(user)}/games/${x.getUTCFullYear()}/${String(x.getUTCMonth() + 1).padStart(2, '0')}/pgn`; };
-export const lichessPGN = (user, max = 12) => `https://lichess.org/api/games/user/${encodeURIComponent(user)}?max=${max}&perfType=bullet,blitz,rapid,classical,correspondence&opening=true&clocks=false&evals=false`;
+export const lichessPGN = (user, max = 12) => `https://lichess.org/api/games/user/${encodeURIComponent(user)}?max=${max}&perfType=bullet,blitz,rapid,classical,correspondence&opening=true&clocks=true&evals=false`;
 const texto1 = async (url, opts, vazio404) => { const r = await fetch(url, opts); if (r.status === 404 && vazio404) return ''; if (!r.ok) throw Error(r.status); return r.text(); };
 async function baixa({ site, user }) {
   if (site === 'lichess') return texto1(lichessPGN(user), { headers: { Accept: 'application/x-chess-pgn' } });

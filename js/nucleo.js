@@ -51,6 +51,7 @@ class Motor {
   // Devolve { best, cp } com cp do ponto de vista de quem joga (mate = ±10000).
   // Com prof, vai até essa profundidade, e ms vira só o limite de espera: quem julga um lance não pode parar no raso.
   analisa(fen, { ms = 500, so, elo, prof } = {}) {
+    this.corta?.(); // o exercício passa na frente da faixa de análise
     const tarefa = async () => {
       await this.liga();
       return new Promise((ok, erro) => {
@@ -70,8 +71,9 @@ class Motor {
   }
   // Análise ao vivo: avisa a cada profundidade com as melhores linhas ({ cp, pv }) e devolve a função que para.
   // Vai pelo menos até a profundidade min, demore o que demorar (até o teto), e segue aprofundando até completar ms.
-  aoVivo(fen, { multi = 3, min = 20, ms = 15000, teto = 90000, aviso }) {
+  aoVivo(fen, { multi = 3, min = 20, ms = 15000, teto = 90000, aviso, cortou }) {
     let parou = false, rodando = false; const n = Math.min(multi, jogo(fen).moves().length); if (!n) return () => { };
+    const corta = () => { if (parou) return; para(); this.corta = null; cortou?.(); };
     const tarefa = async () => {
       if (parou) return; await this.liga(); if (parou) return;
       await new Promise((ok, erro) => {
@@ -85,7 +87,7 @@ class Motor {
       });
     };
     this.fila = this.fila.catch(() => { }).then(tarefa); this.fila.catch(() => { });
-    return () => { if (!parou) { parou = true; if (rodando) this.w.postMessage('stop'); } };
+    const para = () => { if (!parou) { parou = true; if (this.corta === corta) this.corta = null; if (rodando) this.w.postMessage('stop'); } }; this.corta = corta; return para;
   }
 }
 export const motor = new Motor();
@@ -134,6 +136,23 @@ class Tabelas {
   }
 }
 export const tabelas = new Tabelas();
+export const nPecas = fen => fen.split(' ')[0].replace(/[^a-z]/gi, '').length;
+/* Resposta exata para qualquer posição de até 7 peças: a tabela do aparelho até 4, a base pública do Lichess daí em diante (precisa de internet).
+   Devolve { r: 1 | 0 | -1 de quem joga, mate, lances: { uci: r } } ou null. */
+const exatas = new Map(); let foraAte = 0; const RES = { win: 1, 'syzygy-win': 1, 'maybe-win': 1, 'cursed-win': 0, draw: 0, 'blessed-loss': 0, loss: -1, 'syzygy-loss': -1, 'maybe-loss': -1 };
+export async function exata(fen, ms = 2500) {
+  const n = nPecas(fen), f = completa(fen), k = f.split(' ').slice(0, 4).join(' '); if (n > 7 || /[KQkq]/.test(f.split(' ')[2])) return null; if (exatas.has(k)) return exatas.get(k);
+  if (n <= 4) {
+    try { await tabelas.carrega('base'); } catch { return null; } const r = tabelas.consulta(f); if (r === null) return null; const lances = {};
+    for (const m of jogo(f).moves({ verbose: true })) { const h = jogo(m.after), v = h.isCheckmate() ? -1 : h.isStalemate() || h.isInsufficientMaterial() ? 0 : tabelas.consulta(m.after); if (v !== null) lances[uci(m)] = -v || 0; }
+    const o = { r, lances, local: 1 }; exatas.set(k, o); return o;
+  }
+  if (navigator.onLine === false || Date.now() < foraAte || globalThis.HERMANITO_SEM_REDE) return null; const c = new AbortController(), t = setTimeout(() => c.abort(), ms);
+  try {
+    const x = await fetch('https://tablebase.lichess.ovh/standard?fen=' + encodeURIComponent(f.replace(/ /g, '_')).replace(/%2F/g, '/'), { signal: c.signal }); if (!x.ok) throw Error(x.status); const d = await x.json(); if (!(d.category in RES)) return null;
+    const o = { r: RES[d.category], mate: d.dtm ? Math.ceil(Math.abs(d.dtm) / 2) : 0, lances: Object.fromEntries(d.moves.map(m => [m.uci, -(RES[m.category] ?? 0) || 0])) }; exatas.set(k, o); return o;
+  } catch { foraAte = Date.now() + 30000; return null; } finally { clearTimeout(t); }
+}
 
 /* ---------- progresso: neste aparelho e sincronizado na conta ---------- */
 const vazio = () => ({ finais: {}, notas: {}, revisao: {}, dias: {}, vistos: {}, cegas: {}, prefs: {}, aber: {}, jogos: {}, erros: {} });
@@ -153,7 +172,7 @@ export function junta(k, a, b) {
   for (const i in b || {}) {
     const x = a[i], y = b[i];
     if (x === undefined) o[i] = y;
-    else if (k === 'dias') { o[i] = { ...x }; for (const m in y) o[i][m] = Math.max(x[m] || 0, y[m] || 0); if (o[i].durT) o[i].dur = (y.durT || 0) > (x.durT || 0) ? y.dur : x.dur; } // a duração vale a última escolhida, não a maior
+    else if (k === 'dias') { o[i] = { ...x }; for (const m in y) o[i][m] = Math.max(x[m] || 0, y[m] || 0); if (o[i].durT) o[i].dur = (y.durT || 0) > (x.durT || 0) ? y.dur : x.dur; if (o[i].troT) for (const m of ['tema', 'tema2']) { const v = ((y.troT || 0) > (x.troT || 0) ? y : x)[m]; if (v) o[i][m] = v; } } // a duração e o tema valem a última escolha, não o maior número
     else if (k === 'vistos') o[i] = [...new Set([...y, ...x])].slice(-600);
     else if (y && typeof y === 'object') o[i] = (y.t || 0) > (x.t || 0) ? y : x;
   }
@@ -224,7 +243,10 @@ export const feitoHoje = modo => S.dias[hoje()]?.[modo] || 0;
 /* nota por modo (Elo simples: anda mais no começo) */
 // Ponto de partida de cada habilidade, conforme a nota de partidas. As três colunas valem para 1000, 1400 e 1850; entre elas, proporcional.
 export const INICIO = { tatica: [1050, 1450, 1850], calculo: [1250, 1500, 1800], mates: [1000, 1400, 1750], ameacas: [1300, 1450, 1750], cegas: [850, 1000, 1200] };
-const parteDe = m => { const [a, b, c] = INICIO[m] || INICIO.tatica, n = minhaNota(), f = m === 'cegas' ? .4 : .8; return Math.round(Math.max(450, Math.min(2400, n <= 1000 ? a - (1000 - n) * f : n <= 1400 ? a + (b - a) * (n - 1000) / 400 : n <= 1850 ? b + (c - b) * (n - 1400) / 450 : c + (n - 1850) * f))); };
+export const FAMILIAS = { peoes: 'Peões', torre: 'Torre', torremenor: 'Torre com peça menor', menores: 'Peças menores', dama: 'Dama' }; // cada família de finais tem a própria nota, com o prefixo fin-
+const INI_FIN = [950, 1350, 1750];
+const parteDe = m => { const [a, b, c] = INICIO[m] || (m.startsWith('fin-') ? INI_FIN : INICIO.tatica), n = minhaNota(), f = m === 'cegas' ? .4 : .8; return Math.round(Math.max(400, Math.min(2700, n <= 1000 ? a - (1000 - n) * f : n <= 1400 ? a + (b - a) * (n - 1000) / 400 : n <= 1850 ? b + (c - b) * (n - 1400) / 450 : c + (n - 1850) * f))); };
+export const partida = parteDe;
 export const nota = m => S.notas[m]?.n ? S.notas[m] : { r: parteDe(m), n: 0, t: 0 };
 // Acertos e erros do dia e a maior sequência sem errar
 export function conta(ok) { marca(ok ? 'certos' : 'erros'); const x = S.prefs.seq || { v: 0, max: 0 }, v = ok ? x.v + 1 : 0; S.prefs.seq = { v, max: Math.max(x.max || 0, v), t: Date.now() }; salva('prefs'); }
@@ -241,7 +263,7 @@ export function pontua(modo, rating, acerto) {
   pontua.esp = Math.round(esp * 100); salva('notas'); return d;
 }
 export const placarNota = (modo, d, txt) => `<span class="rat"><b>${nota(modo).r}</b> <em class="${d >= 0 ? 'sobe' : 'desce'}">${d >= 0 ? '+' : '−'}${Math.abs(d)}</em></span> <small>${txt}</small>`;
-export const PASSOS = [2, 6, 15, 40, 90]; // finais
+export const PASSOS = [2, 6, 15, 40, 90, 180]; // finais: nunca saem da fila, só voltam mais espaçados
 export const PASSOS_P = [3, 14]; // problemas errados: voltam duas vezes e saem da fila
 // Revisão espaçada dos problemas: erro volta em 3 dias; acerto limpo, em 14; outro acerto encerra.
 export function agenda(chave, info, limpo) {
@@ -277,7 +299,7 @@ export class Tabuleiro {
       const s = this.b[c].lastElementChild; s.innerHTML = novo[c] ? `<svg><use href="#p-${novo[c]}"/></svg>` : ''; s.className = novo[c] ? 'pc ' + novo[c][0] : '';
       if (opts.ult && opts.ult[1] === c && this.modo !== 'vazio' && !semDeslizar) this.desliza(opts.ult[0], c);
     }
-    this.p = novo; if (pre && this.modo === 'normal' && novo[pre] === pecaPre) this.sel = pre; else this.pre = null; this.el.dataset.modo = this.modo; this.pinta();
+    this.p = novo; if (pre && this.modo === 'normal' && novo[pre] === pecaPre) this.sel = pre; else this.pre = null; this.el.dataset.modo = this.modo; this.pinta(); this.aoMostrar?.();
   }
   desliza(de, para) {
     const a = this.b[de].getBoundingClientRect(), b = this.b[para].getBoundingClientRect(), s = this.b[para].lastElementChild;

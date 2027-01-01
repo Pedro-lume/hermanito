@@ -1,6 +1,6 @@
 // Problemas do Lichess: tática, mates, ameaças, cálculo sem mover peças e relâmpago.
-import { analisar } from './analise.js';
-import { $, esc, fig, jogo, uci, joga, legais, completaLance, passaVez, csv, S, salva, marca, nota, pontua, placarNota, agenda, pendentes, espera, COLS, sobePassos, basico, inicial } from './nucleo.js';
+import { esperado, anotaTempo, relogio } from './tempo.js';
+import { $, esc, fig, jogo, uci, joga, legais, completaLance, passaVez, csv, S, salva, marca, nota, pontua, placarNota, agenda, pendentes, espera, COLS, sobePassos, basico, inicial, FAMILIAS, PASSOS, maisDias } from './nucleo.js';
 
 export const TEMAS = { fork: 'Garfo', pin: 'Cravada', skewer: 'Espeto', discoveredAttack: 'Ataque descoberto', doubleCheck: 'Xeque duplo', deflection: 'Desvio', attraction: 'Atração', interference: 'Interferência', intermezzo: 'Lance intermediário', capturingDefender: 'Eliminar o defensor', trappedPiece: 'Peça presa', xRayAttack: 'Raio X', clearance: 'Desobstrução', sacrifice: 'Sacrifício', hangingPiece: 'Peça solta', advancedPawn: 'Peão avançado', promotion: 'Promoção', underPromotion: 'Subpromoção', exposedKing: 'Rei exposto', kingsideAttack: 'Ataque ao roque', quietMove: 'Lance quieto', zugzwang: 'Zugzwang' };
 export const PADROES = { backRankMate: 'Última fila', smotheredMate: 'Sufocado', anastasiaMate: 'Anastasia', arabianMate: 'Árabe', bodenMate: 'Boden', operaMate: 'Ópera', hookMate: 'Gancho', doubleBishopMate: 'Dois bispos', cornerMate: 'Canto', dovetailMate: 'Cauda de andorinha (Cozio)', swallowstailMate: 'Guéridon', epauletteMate: 'Dragonas', morphysMate: 'Morphy', pillsburysMate: 'Pillsbury', vukovicMate: 'Vukovic', killBoxMate: 'Caixa', triangleMate: 'Triângulo', blindSwineMate: 'Torres na sétima', balestraMate: 'Balestra' };
@@ -32,11 +32,20 @@ const SINAL = {
   backRankMate: 'Mate na última fila: o rei está preso pelos próprios peões. Sinal: nenhuma casa de fuga e poucos defensores na fila.',
   smotheredMate: 'Mate sufocado: o rei está cercado pelas próprias peças e só o cavalo alcança.'
 };
+// As ideias de cada família de finais: nome e o sinal que as anuncia.
+export const IDEIAS = {
+  quadrado: ['Regra do quadrado', 'Quadrado: se o rei rival não entra no quadrado do peão, ele passa sozinho.'], rei: ['Rei ativo', 'Rei ativo: no final, o rei é peça de ataque. Veja primeiro para onde ele pode ir.'], corrida: ['Corrida de peões', 'Corrida: conte os lances dos dois até a promoção e veja quem promove com xeque.'],
+  afastado: ['Passado afastado', 'Passado afastado: ele atrai o rei rival, e o seu rei come os peões do outro lado.'], defesa: ['Defesa', 'Defesa: aqui se trata de não perder. Procure o único lance que segura.'], ruptura: ['Ruptura', 'Ruptura: um peão se entrega para outro passar.'], zugzwang: ['Zugzwang', 'Zugzwang: quem tem de jogar piora. Procure passar a vez.'],
+  tecnica: ['Técnica', 'Técnica: a vantagem existe; o trabalho é não a devolver.'], mate: ['Mate no final', 'Mesmo com poucas peças há mate: rei na borda e uma peça que corta.'], troca: ['Qual troca fazer', 'Troca: antes de trocar, avalie o final que sobra.'], passado: ['Peão passado', 'Peão passado: apoie, empurre e obrigue o rival a parar tudo para detê-lo.'], setima: ['Sétima fila', 'Sétima: a torre ali prende o rei e ataca os peões por trás.'],
+  espeto: ['Espeto', SINAL.skewer], garfo: ['Garfo', SINAL.fork], presa: ['Peça presa', SINAL.trappedPiece], bxn: ['Bispo contra cavalo', 'Bispo contra cavalo: o bispo gosta de peões dos dois lados; o cavalo, de alvos fixos de um lado só.'], bispos: ['Bispos da mesma cor', 'Bispos da mesma cor: ataque os peões que estão na cor deles.'], cavalos: ['Cavalos', 'Final de cavalos lembra o de peões: passado afastado e rei ativo decidem.'], opostos: ['Bispos opostos', 'Bispos opostos: quem ataca precisa de dois alvos; quem defende bloqueia na cor do próprio bispo.'],
+  igual: ['Mesma peça menor', 'Torre e peça iguais dos dois lados: manda quem tem a torre mais ativa.'], desigual: ['Torre e bispo contra torre e cavalo', 'Peças diferentes: procure a estrutura que ajuda a sua e atrapalha a do rival.'], txp: ['Torre contra peça', 'Torre contra peça menor: abra linhas para a torre, ou faça uma barreira contra ela.']
+};
+const ideiaDe = p => p.temas.split(' ').filter(t => IDEIAS[t]);
 const ORD = ['underPromotion', 'zugzwang', 'smotheredMate', 'backRankMate', 'doubleCheck', 'interference', 'intermezzo', 'xRayAttack', 'clearance', 'trappedPiece', 'capturingDefender', 'attraction', 'deflection', 'discoveredAttack', 'skewer', 'pin', 'fork', 'hangingPiece', 'quietMove', 'defensiveMove', 'promotion', 'advancedPawn', 'sacrifice', 'exposedKing', 'kingsideAttack'];
-export const explicaTema = temas => { const t = temas.split(' '); return SINAL[ORD.find(x => t.includes(x))] || (/mate/i.test(temas) ? 'Mate: comece pelos xeques e veja quais casas de fuga sobram para o rei.' : 'Sem tema único: o ganho vem de calcular cada resposta até o fim.'); };
-const nomes = t => t.split(' ').map(x => TEMAS[x] ? ['t:' + x, TEMAS[x]] : PADROES[x] ? ['m:' + x, PADROES[x]] : /^mateIn/.test(x) ? ['', 'Mate em ' + x.slice(6)] : null).filter(Boolean);
-export const lancesMeus = p => p.lances.split(' ').length / 2;
-const ARQ = { tatica: 'taticas', calculo: 'calculo', mates: 'mates', ameacas: 'ameacas', cegas: 'cegas' };
+export const explicaTema = temas => { const t = temas.split(' '), i = t.filter(x => IDEIAS[x]).sort((a, b) => (a === 'tecnica') - (b === 'tecnica')); if (i.length) return IDEIAS[i[0]][1]; return SINAL[ORD.find(x => t.includes(x))] || (/mate/i.test(temas) ? 'Mate: comece pelos xeques e veja quais casas de fuga sobram para o rei.' : 'Sem tema único: o ganho vem de calcular cada resposta até o fim.'); };
+const nomes = t => t.split(' ').map(x => IDEIAS[x] ? ['', IDEIAS[x][0]] : TEMAS[x] ? ['t:' + x, TEMAS[x]] : PADROES[x] ? ['m:' + x, PADROES[x]] : /^mateIn/.test(x) ? ['', 'Mate em ' + x.slice(6)] : null).filter(Boolean);
+export const lancesMeus = p => p.lances.split(' ').length / 2 | 0;
+const ARQ = { tatica: 'taticas', calculo: 'calculo', mates: 'mates', ameacas: 'ameacas', cegas: 'cegas', ...Object.fromEntries(Object.keys(FAMILIAS).map(f => ['fin-' + f, 'fin-' + f])) };
 /* Problemas ao vivo do Lichess (no aplicativo). A posição vem como partida até o lance do rival. */
 export const ANGULOS = [['mix', 'Misto'], ['Ruy_Lopez', 'Rui Lopes'], ['Sicilian_Defense_Alapin_Variation', 'Siciliana com c3'], ['Caro-Kann_Defense', 'Caro-Kann'], ['French_Defense', 'Francesa'], ['Queens_Pawn_Game', 'Peão da dama'], ['endgame', 'Finais'], ['middlegame', 'Meio-jogo'], ['defensiveMove', 'Defesa']];
 export function leVivo(d) {
@@ -56,6 +65,8 @@ export const achar = async (modo, id) => (await csv(ARQ[modo])).find(p => p.id =
 export const DIF = { leve: -190, justa: 0, puxada: 110 };
 // Nota por tema de tática: cada problema mexe em todos os temas que ele tem.
 function pontuaTemas(p, acerto, base) { for (const t of p.temas.split(' ')) if (TEMAS[t]) { const x = S.notas['t:' + t] || { r: base, n: 0 }, d = (x.n < 15 ? 32 : 16) * (acerto - 1 / (1 + 10 ** ((p.rating - x.r) / 400))); S.notas['t:' + t] = { r: Math.round(x.r + d), n: x.n + 1, t: Date.now() }; } salva('notas'); }
+function pontuaIdeias(p, modo, acerto, base) { for (const t of ideiaDe(p)) { const k = `t:${modo.slice(4)}.${t}`, x = S.notas[k] || { r: base, n: 0 }; S.notas[k] = { r: Math.round(x.r + (x.n < 15 ? 32 : 16) * (acerto - 1 / (1 + 10 ** ((p.rating - x.r) / 400)))), n: x.n + 1, t: Date.now() }; } salva('notas'); }
+export const notaIdeia = (fam, t) => S.notas[`t:${fam}.${t}`] || null;
 export const temasNota = () => Object.keys(TEMAS).map(t => ({ ...S.notas['t:' + t], t })).filter(x => x.n >= 3).sort((a, b) => a.r - b.r);
 export const temasFracos = () => temasNota().filter(x => x.r < nota('tatica').r - 25).slice(0, 3);
 // Escolhe perto da sua nota, sem repetir os últimos vistos.
@@ -69,14 +80,15 @@ const visto = (modo, id) => { S.vistos[modo] = [...(S.vistos[modo] || []).filter
 const numera = (g0, sans) => { let n = +g0.fen().split(' ')[5] || 1, b = g0.turn() === 'b'; return sans.map((s, i) => { const t = (!b ? `<b>${n}.</b> ` : i === 0 ? `<b>${n}...</b> ` : '') + s; if (b) n++; b = !b; return t; }).join(' '); };
 
 /* Um problema do começo ao fim. tipo: normal | parado (cálculo: as peças não andam) | defender | criar */
-export async function abreProblema(modo, p, tela, { aoFim, revisao, titulo, tipo = 'normal', aoVivo } = {}) {
+export async function abreProblema(modo, p, tela, { aoFim, revisao, titulo, tipo = 'normal', aoVivo, famosa } = {}) {
   const { tab, painel } = tela, vez = tela.vez(), vivo = () => tela.vale(vez), seq = p.lances.split(' ');
-  const g = jogo(p.fen), lado = g.turn() === 'w' ? 'b' : 'w'; tab.mostra(p.fen, { lado, modo: 'normal' });
-  const t0 = Date.now(); let i = 0, limpo = true, fim = false, espiou = 0, fase = tipo === 'defender' ? 'ameaca' : 'joga', ocupado = true, msg = '', cls = '', passo = null; const sans = [], fens = [];
+  const g = jogo(p.fen), lado = (g.turn() === 'w') === (seq[0] === '-') ? 'w' : 'b'; tab.mostra(p.fen, { lado, modo: 'normal' });
+  const t0 = Date.now(); let aj = false, i = 0, limpo = true, fim = false, espiou = 0, fase = tipo === 'defender' ? 'ameaca' : 'joga', ocupado = true, msg = '', cls = '', passo = null; const sans = [], fens = [];
   if (!aoVivo) painel.innerHTML = `<header><p class="sub">${esc(titulo || '')}</p></header>`;
   tab.pre = null; tab.livre = false; tab.semDicas = null; tab.destinos = () => []; tab.aoJogar = () => { }; tab.bloq = () => ocupado && !fim && tipo !== 'parado';
-  await espera(aoVivo ? 150 : 320); if (!vivo()) return; const m0 = joga(g, seq[0]); const ini = g.fen(), base = jogo(ini); let ult = [m0.from, m0.to]; tab.mostra(ini, { lado, ult }); i = 1; ocupado = false;
-  const total = lancesMeus(p), quem = lado === 'w' ? 'brancas' : 'pretas', matesDe = f => { const h = jogo(f); return h.moves({ verbose: true }).filter(x => jogo(x.after).isCheckmate()); };
+  await espera(aoVivo ? 150 : 320); if (!vivo()) return; const m0 = seq[0] === '-' ? null : joga(g, seq[0]); const ini = g.fen(), base = jogo(ini); const ult0 = m0 ? [m0.from, m0.to] : null; let ult = ult0; tab.mostra(ini, { lado, ult }); i = 1; ocupado = false;
+  const total = lancesMeus(p), minhaN = nota(modo).r, esp = esperado(modo, p.rating, total, minhaN), rel = aoVivo || famosa ? 0 : relogio(), limite = esp * 2; let gasto = 0;
+  const quem = lado === 'w' ? 'brancas' : 'pretas', matesDe = f => { const h = jogo(f); return h.moves({ verbose: true }).filter(x => jogo(x.after).isCheckmate()); };
   const pede = () => fase === 'ameaca' ? `<b>Qual mate o rival ameaça?</b> Imagine que é a vez das ${lado === 'w' ? 'pretas' : 'brancas'} e faça o lance de mate.`
     : fase === 'qual' ? '<b>Certo. E qual mate você ameaça agora?</b> Faça o lance como se o rival tivesse passado a vez.'
       : tipo === 'parado' ? `<b>${total} lances seus, sem mover as peças.</b> Toque na casa de origem e na de destino como se a posição já tivesse mudado. As respostas do rival aparecem na lista.`
@@ -84,25 +96,28 @@ export async function abreProblema(modo, p, tela, { aoFim, revisao, titulo, tipo
           : tipo === 'defender' && i === 1 ? '<b>Agora jogue o melhor lance,</b> levando a ameaça em conta.' : `<b>Jogam as ${quem}.</b> ${modo === 'mates' ? `Mate em ${total}.` : 'Ache o melhor lance.'}`;
   const desenha = () => {
     if (!vivo() || aoVivo) return; const f = fim && passo !== null;
-    painel.innerHTML = `<header><p class="sub">${esc(titulo || '')}${revisao ? ' · revisão' : ''}</p>${fim ? `<h2>${limpo ? 'Certo' : 'Para rever'}</h2>` : `<p class="pede">${pede()}</p>`}</header>
+    painel.innerHTML = `<header><p class="sub">${esc(titulo || '')}${revisao ? ' · revisão' : ''}${rel && !fim ? ' · <span id="rel"></span>' : ''}</p>${fim ? `<h2>${famosa ? esc(famosa.nome) : limpo ? 'Certo' : 'Para rever'}</h2>` : `<p class="pede">${pede()}</p>`}</header>
       <div class="msg ${cls}" role="status">${msg}</div>
       <p class="lances">${sans.length ? numera(base, sans.map((s, k) => f ? `<button class="ln${k + 1 === passo ? ' on' : ''}" data-k="${k + 1}">${fig(esc(s))}</button>` : fig(esc(s)))) : ''}</p>
-      ${fim ? `<p class="temas">${nomes(p.temas).map(([k, t]) => k && tela.tutorial ? `<button data-tema="${k}">${esc(t)}</button>` : `<span>${esc(t)}</span>`).join('')}</p><p class="ideia">${esc(explicaTema(p.temas))}</p><div class="passos"><button data-k="0" aria-label="Início">|‹</button><button id="ant" aria-label="Anterior">‹</button><button id="seg" aria-label="Seguinte">›</button><button data-k="${sans.length}" aria-label="Fim">›|</button></div>` : ''}
-      <div class="acoes">${fim ? `<button id="prox" class="pri">Próximo</button>${tela.desvio ? '<button id="anl">Analisar</button>' : ''}` : ''}${!fim && tipo === 'parado' && sans.length ? '<button id="espia">Espiar 3 s</button>' : ''}${!fim ? '<button id="sol">Ver solução</button>' : `<a class="bt" target="_blank" rel="noopener" href="https://lichess.org/training/${encodeURIComponent(p.id)}">Abrir no Lichess</a>`}</div>`; sobePassos(painel);
+      ${fim && famosa ? `<p class="ideia">${esc(famosa.txt)}</p><p class="mini">${esc(famosa.quem)}${famosa.ano ? ', ' + famosa.ano : ''}</p><div class="passos"><button data-k="0" aria-label="Início">|‹</button><button id="ant" aria-label="Anterior">‹</button><button id="seg" aria-label="Seguinte">›</button><button data-k="${sans.length}" aria-label="Fim">›|</button></div>` : fim ? `<p class="temas">${nomes(p.temas).map(([k, t]) => k && tela.tutorial ? `<button data-tema="${k}">${esc(t)}</button>` : `<span>${esc(t)}</span>`).join('')}</p><p class="ideia">${esc(explicaTema(p.temas))}</p><div class="passos"><button data-k="0" aria-label="Início">|‹</button><button id="ant" aria-label="Anterior">‹</button><button id="seg" aria-label="Seguinte">›</button><button data-k="${sans.length}" aria-label="Fim">›|</button></div>` : ''}
+      <div class="acoes">${fim ? `<button id="prox" class="pri">Próximo</button>` : ''}${!fim && tipo === 'parado' && sans.length ? '<button id="espia">Espiar 3 s</button>' : ''}${!fim ? '<button id="sol">Ver solução</button>' : famosa ? '' : `<a class="bt" target="_blank" rel="noopener" href="https://lichess.org/training/${encodeURIComponent(p.id)}">Abrir no Lichess</a>`}</div>`; sobePassos(painel);
     const c = (q, h) => { const x = $(q, painel); if (x) x.onclick = h; };
-    c('#anl', () => analisar(tela, { fen: ini, lances: seq.slice(1), k: passo || 0, lado, titulo: `Problema ${p.rating}` })); painel.querySelectorAll('[data-tema]').forEach(b => b.onclick = () => tela.desvio(v => tela.tutorial(b.dataset.tema, ['Voltar ao problema', v], ['Fechar', v])));
+    painel.querySelectorAll('[data-tema]').forEach(b => b.onclick = () => tela.desvio(v => tela.tutorial(b.dataset.tema, ['Voltar ao problema', v], ['Fechar', v])));
     c('#prox', () => aoFim?.(limpo)); c('#sol', () => { limpo = false; msg = 'Refaça a linha passo a passo abaixo.'; cls = 'mau'; encerra(); });
-    c('#espia', async () => { espiou++; ocupado = true; tab.mostra(g.fen(), { lado, ult, seco: true }); await espera(3000); if (!vivo()) return; tab.mostra(ini, { lado, ult: [m0.from, m0.to], seco: true }); ocupado = false; });
+    c('#espia', async () => { espiou++; ocupado = true; tab.mostra(g.fen(), { lado, ult, seco: true }); await espera(3000); if (!vivo()) return; tab.mostra(ini, { lado, ult: ult0, seco: true }); ocupado = false; });
     c('#ant', () => vai(passo - 1)); c('#seg', () => vai(passo + 1)); painel.querySelectorAll('[data-k]').forEach(b => b.onclick = () => vai(+b.dataset.k));
   };
   const vai = k => { passo = Math.max(0, Math.min(sans.length, k)); const f = fens[passo]; tab.mostra(f.fen, { lado, ult: f.ult }); desenha(); };
   const encerra = () => {
-    fim = true; ocupado = true; const h = jogo(ini); sans.length = 0; fens.length = 0; fens.push({ fen: ini, ult: [m0.from, m0.to] });
+    if (fim) return; fim = true; ocupado = true; clearInterval(bate); gasto = Math.round((Date.now() - t0) / 1000); const h = jogo(ini); sans.length = 0; fens.length = 0; fens.push({ fen: ini, ult: ult0 });
     for (const u of seq.slice(1)) { const m = joga(h, u); if (!m) break; sans.push(m.san); fens.push({ fen: h.fen(), ult: [m.from, m.to] }); }
-    const base = nota(modo).r, d = pontua(modo, p.rating, limpo ? (espiou ? .5 : 1) : 0); if (modo === 'tatica') pontuaTemas(p, limpo ? (espiou ? .5 : 1) : 0, base); visto(modo, p.id); marca(modo); agenda(modo + ':' + p.id, { modo, id: p.id, tipo, ...(p.vivo ? { p } : {}) }, limpo && !espiou);
-    const s = Math.round((Date.now() - t0) / 1000); msg = `${msg ? msg + '<br>' : ''}${placarNota(modo, d, `Problema ${p.rating}: você tinha ${pontua.esp}% de chance. ${s} s${limpo && espiou ? ', com espiada' : ''}.${!limpo ? ' Volta em 3 dias na revisão.' : ''}`)}`; if (limpo) cls = 'bom';
+    if (famosa) { marca('famosas'); const x = { ...(S.finais['f:' + p.id] || {}) }; x.n = (x.n || 0) + 1; x.t = Date.now(); x.acertos = limpo ? (x.acertos || 0) + 1 : 0; x.passo = limpo ? Math.min(PASSOS.length - 1, (x.passo ?? 0) + 1) : 0; x.venc = maisDias(PASSOS[x.passo]); S.finais['f:' + p.id] = x; salva('finais'); msg = limpo ? `Achou. Volta em ${PASSOS[x.passo]} dias.` : msg || 'Veja a linha.'; cls = limpo ? 'bom' : 'mau'; return vai(limpo ? sans.length : 0); }
+    const base = nota(modo).r, d = pontua(modo, p.rating, limpo ? (espiou ? .5 : 1) : 0); if (modo === 'tatica') pontuaTemas(p, limpo ? (espiou ? .5 : 1) : 0, base); if (modo.startsWith('fin-')) pontuaIdeias(p, modo, limpo ? 1 : 0, base); const noTempo = revisao || espiou || aj ? '' : anotaTempo(modo, gasto, esp, limpo); visto(modo, p.id); marca(modo); agenda(modo + ':' + p.id, { modo, id: p.id, tipo, ...(p.vivo ? { p } : {}) }, limpo && !espiou);
+    const s = gasto; msg = `${msg ? msg + '<br>' : ''}${placarNota(modo, d, `Problema ${p.rating}: você tinha ${pontua.esp}% de chance. Levou ${s} s; o esperado era ${esp}${limpo && espiou ? ', com espiada' : ''}. ${noTempo || ''}${!limpo ? ' Volta em 3 dias na revisão.' : ''}`)}`; if (limpo) cls = 'bom';
     vai(limpo && tipo !== 'parado' ? sans.length : 0);
   };
+  // Relógio opcional: só mostra, ou também limita ao dobro do tempo esperado.
+  const bate = rel ? setInterval(() => { if (!vivo() && !tela.emEspera?.(vez) || fim) return clearInterval(bate); if (!vivo()) return; const s = (Date.now() - t0) / 1000 | 0, x = $('#rel', painel), f = v => `${v / 60 | 0}:${String(v % 60).padStart(2, '0')}`; if (x) { x.textContent = rel === 2 ? `faltam ${f(Math.max(0, limite - s))}` : `${f(s)} de ${f(esp)}`; x.className = s > esp ? 'desce' : ''; } if (rel === 2 && s >= limite && !document.hidden) { limpo = false; msg = 'Acabou o tempo.'; cls = 'mau'; encerra(); } }, 250) : 0;
   const errou = async txt => { if (aoVivo) return aoFim(false); limpo = false; msg = txt; cls = 'mau'; if (tipo === 'parado') return encerra(); desenha(); };
   tab.livre = tipo === 'parado'; tab.semDicas = () => tipo === 'parado' && i > 1; // no cálculo, só o primeiro lance mostra opções
   tab.destinos = c => ocupado || fim ? [] : fase !== 'joga' ? legais(jogo(passaVez(g.fen())))(c) : legais(g)(c);
@@ -117,7 +132,7 @@ export async function abreProblema(modo, p, tela, { aoFim, revisao, titulo, tipo
     const u = await completaLance(tab, g, de, para); if (!vivo()) return;
     if (!u) { if (tipo === 'parado') { msg = `${de}–${para} não é possível na posição imaginada.`; cls = 'mau'; desenha(); } return; }
     const m = joga(g, u); if (u !== seq[i] && !(g.isCheckmate())) {
-      const t = `${fig(esc(m.san))} não é o melhor.`; g.undo(); tab.mostra(tipo === 'parado' ? ini : g.fen(), { lado, ult: tipo === 'parado' ? [m0.from, m0.to] : ult, marcas: { [para]: 'ruim' }, seco: true }); return errou(tipo === 'parado' ? `${t} Compare com a linha:` : t + ' Tente de novo.');
+      const t = `${fig(esc(m.san))} não é o melhor.`; g.undo(); tab.mostra(tipo === 'parado' ? ini : g.fen(), { lado, ult: tipo === 'parado' ? ult0 : ult, marcas: { [para]: 'ruim' }, seco: true }); return errou(tipo === 'parado' ? `${t} Compare com a linha:` : t + ' Tente de novo.');
     }
     msg = ''; cls = ''; sans.push(m.san); if (tipo !== 'parado') { ult = [m.from, m.to]; tab.mostra(g.fen(), { lado, ult, seco: true }); } i++;
     if (i >= seq.length || g.isCheckmate()) return aoVivo ? aoFim(true) : encerra();
@@ -128,9 +143,12 @@ export async function abreProblema(modo, p, tela, { aoFim, revisao, titulo, tipo
     ocupado = true; if (tipo !== 'parado') await espera(aoVivo ? 110 : 200); if (!vivo()) return; const m = joga(g, seq[i]); i++; sans.push(m.san); ult = [m.from, m.to];
     if (tipo !== 'parado') tab.mostra(g.fen(), { lado, ult }); ocupado = false; tab.pinta(); desenha();
   };
-  if (!aoVivo) tela.motor?.({ custo: 'erro', livre: () => fim || !limpo, pronto: () => fim || !ocupado, usa: () => { limpo = false; }, volta: () => { msg = 'Com o Stockfish, este conta como erro. Termine a linha.'; cls = 'mau'; desenha(); }, onde: () => fim ? { fen: ini, lances: seq.slice(1), k: passo || 0, lado, titulo: `Problema ${p.rating}` } : { fen: ini, lances: seq.slice(1, i), k: i - 1, lado, titulo: `Problema ${p.rating}` } });
+  if (!aoVivo) tela.motor?.({ fim: () => fim, custo: 'erro', livre: () => fim || !limpo, pronto: () => fim || !ocupado, usa: () => { limpo = false; aj = true; }, volta: () => { msg = 'Com o Stockfish, este conta como erro. Termine a linha.'; cls = 'mau'; desenha(); }, onde: () => fim ? { fen: ini, lances: seq.slice(1), k: passo || 0, lado, titulo: famosa?.nome || `Problema ${p.rating}` } : { fen: ini, lances: seq.slice(1, i), k: i - 1, lado, titulo: `Problema ${p.rating}` } });
   tab.pinta(); desenha();
 }
+
+/* Posições famosas e estudos: mesma mecânica, sem mexer na nota, e com revisão espaçada própria. */
+export const abreFamosa = (x, tela, aoFim) => abreProblema('famosas', { id: x.id, fen: x.ant ? x.ant[0] : x.fen, lances: [x.ant ? x.ant[1] : '-', ...x.sol].join(' '), rating: x.nv, temas: '' }, tela, { aoFim, famosa: x, titulo: `${x.g === 'Estudos' ? 'Estudo ou problema' : 'Posição de uma partida famosa'} · nível ${x.nv}` });
 
 /* Relâmpago: 3 minutos, problemas curtos que ficam mais difíceis; três erros encerram. */
 export async function relampago(tela, aoFim) {
